@@ -6,8 +6,9 @@ documentos académicos mediante Inferencia de Lenguaje Natural.**
 Caso de estudio de la carrera de Ingeniería de Software de la Universidad Estatal
 de Milagro (UNEMI).
 
-**Aplicativo publicado:** [checkurref.vercel.app](https://checkurref.vercel.app),
-con una cuenta institucional de la UNEMI.
+**Demostración:** [checkurref.vercel.app](https://checkurref.vercel.app), sin cuenta.
+Muestra los tres roles con trabajos ficticios e informes generados por el motor de
+análisis; la subida de archivos está desactivada.
 
 ## Qué hace
 
@@ -84,6 +85,10 @@ npm run dev                           # http://localhost:3000
 ```
 
 En Linux o macOS, cambiar `./.venv/Scripts/` por `./.venv/bin/`.
+
+**Solo la demostración** (sin backend ni Supabase): en `frontend/.env.local`, definir
+`NEXT_PUBLIC_DEMO_MODE=true` y ejecutar el paso 3. Sus datos están en
+`frontend/public/demo/`.
 
 ## Seguridad
 

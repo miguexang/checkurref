@@ -1,4 +1,5 @@
 import { Suspense, type ReactNode } from "react";
+import { DemoNotice } from "@/shared/demo/demo-notice";
 import { AppSidebar, AppSidebarSkeleton } from "./app-sidebar";
 
 /**
@@ -31,6 +32,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         tabIndex={-1}
         className="flex min-w-0 flex-1 flex-col bg-surface pb-nav short-screen:pb-nav-compact desktop-nav:pb-0 print:pb-0"
       >
+        <DemoNotice />
         {children}
       </main>
     </div>

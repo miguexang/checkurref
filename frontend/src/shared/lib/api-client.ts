@@ -1,3 +1,5 @@
+import { demoRequest } from "@/shared/demo/api";
+import { isDemo } from "@/shared/demo/mode";
 import { getApiUrl } from "@/shared/lib/env";
 import { createSupabaseBrowserClient } from "@/shared/lib/supabase/client";
 
@@ -43,6 +45,8 @@ async function apiRequest(
   init: { method?: string; headers?: Record<string, string>; body?: string },
   onSlow: () => void,
 ): Promise<ApiResponse | ApiFailure> {
+  if (isDemo()) return demoRequest(path, init.method, init.body);
+
   const controller = new AbortController();
   const slowTimer = setTimeout(onSlow, SLOW_RESPONSE_MS);
   const abortTimer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
@@ -117,5 +121,6 @@ export function apiDelete(
 
 /** Despierta al backend antes de una subida; si no responde, no pasa nada. */
 export function wakeApi(): void {
+  if (isDemo()) return;
   fetch(`${getApiUrl()}/health`).catch(() => undefined);
 }

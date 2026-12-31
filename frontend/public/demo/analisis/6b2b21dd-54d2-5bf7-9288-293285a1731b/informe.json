@@ -1,0 +1,1266 @@
+{
+  "analysis_id": "6b2b21dd-54d2-5bf7-9288-293285a1731b",
+  "document_id": "ac70c388-4103-5f19-8219-4974227e83b1",
+  "file_name": "Trabajo_final_grupo_3.pdf",
+  "created_at": "2026-12-15T10:03:00Z",
+  "finished_at": "2026-12-15T10:03:05.466000Z",
+  "duration_ms": 5466,
+  "norm": "APA",
+  "engine": "anystyle",
+  "total_references": 7,
+  "index": 50.0,
+  "index_level": "bajo",
+  "counts": {
+    "verificada": 3,
+    "discrepancia": 3,
+    "contradiccion": 0,
+    "sin_respaldo": 0,
+    "no_verificable": 1,
+    "error_consulta": 0
+  },
+  "most_different_fields": [
+    {
+      "field": "anio",
+      "references": 1
+    },
+    {
+      "field": "titulo",
+      "references": 1
+    },
+    {
+      "field": "volumen",
+      "references": 1
+    }
+  ],
+  "references": [
+    {
+      "order": 1,
+      "page": 3,
+      "norm": "APA",
+      "text": "Casquete Baidal, N. E., Mejía Flores, O. G. y Alvarado Barrera, L. F. (2022). El comercio exterior y la nueva tendencia del comercio electrónico internacional. AlfaPublicaciones, 4(1.1), 473–484. https://doi.org/10.33262/ap.v4i1.1.175",
+      "segments": [
+        {
+          "text": "Casquete Baidal, N. E., Mejía Flores, O. G. y Alvarado Barrera, L. F.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "El comercio exterior y la nueva tendencia del comercio electrónico internacional",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "AlfaPublicaciones",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 4(1.1), 473–484. https://doi.org/10.33262/ap.v4i1.1.175",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "El comercio exterior y la nueva tendencia del comercio electrónico internacional",
+          "official": "El comercio exterior y la nueva tendencia del comercio electrónico internacional",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Casquete Baidal; Mejía Flores; Alvarado Barrera",
+          "official": "Casquete Baidal; Mejía Flores; Alvarado Barrera",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2022",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9691,
+          "neutral": 0.0152,
+          "contradiction": 0.0157
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9891,
+          "neutral": 0.0073,
+          "contradiction": 0.0037
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9833,
+          "neutral": 0.0126,
+          "contradiction": 0.004
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9866,
+          "neutral": 0.0103,
+          "contradiction": 0.0031
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Casquete Baidal, N. E., Mejía Flores, O. G. y Alvarado Barrera, L. F. (2022). El comercio exterior y la nueva tendencia del comercio electrónico internacional. AlfaPublicaciones, 4(1.1), 473–484. https://doi.org/10.33262/ap.v4i1.1.175",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Casquete Baidal, N. E., Mejía Flores, O. G. y Alvarado Barrera, L. F.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2022",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "El comercio exterior y la nueva tendencia del comercio electrónico internacional",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "AlfaPublicaciones",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "4",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1.1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "473–484",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.33262/ap.v4i1.1.175",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 2,
+      "page": 3,
+      "norm": "APA",
+      "text": "Corrales-Liévano, J. D., Ruiz-Medina, C. J. y Angulo-Camargo, M. F. (2019). Evaluación de impacto del comercio electrónico en las ventas de las pymes en colombia: un análisis econométrico. Clío América, 13(26), 328–339. https://doi.org/10.21676/23897848.3558",
+      "segments": [
+        {
+          "text": "Corrales-Liévano, J. D., Ruiz-Medina, C. J. y Angulo-Camargo, M. F.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2019",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Evaluación de impacto del comercio electrónico en las ventas de las pymes en colombia: un análisis econométrico",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Clío América",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 13(26), 328–339. https://doi.org/10.21676/23897848.3558",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Evaluación de impacto del comercio electrónico en las ventas de las pymes en colombia: un análisis econométrico",
+          "official": "Evaluación de impacto del comercio electrónico en las ventas de las pymes en colombia: un análisis econométrico",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Corrales-Liévano; Ruiz-Medina; Angulo-Camargo",
+          "official": "Corrales-Liévano; Ruiz-Medina; Angulo-Camargo",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2019",
+          "official": "2019",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9846,
+          "neutral": 0.0092,
+          "contradiction": 0.0062
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9882,
+          "neutral": 0.0084,
+          "contradiction": 0.0034
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9789,
+          "neutral": 0.0154,
+          "contradiction": 0.0057
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9833,
+          "neutral": 0.0109,
+          "contradiction": 0.0058
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Corrales-Liévano, J. D., Ruiz-Medina, C. J. y Angulo-Camargo, M. F. (2019). Evaluación de impacto del comercio electrónico en las ventas de las pymes en colombia: un análisis econométrico. Clío América, 13(26), 328–339. https://doi.org/10.21676/23897848.3558",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Corrales-Liévano, J. D., Ruiz-Medina, C. J. y Angulo-Camargo, M. F.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2019",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Evaluación de impacto del comercio electrónico en las ventas de las pymes en colombia: un análisis econométrico",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Clío América",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "13",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "26",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "328–339",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.21676/23897848.3558",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 3,
+      "page": 3,
+      "norm": "APA",
+      "text": "González-Rodríguez, V. y Pacheco-Jaramillo, A. (2022). Posicionamiento web de empresas de comercio electrónico en el Ecuador 2021. 593 Digital Publisher CEIT, 7(5-2), 50–60. https://doi.org/10.33386/593dp.2022.5-2.1402",
+      "segments": [
+        {
+          "text": "González-Rodríguez, V. y Pacheco-Jaramillo, A.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Posicionamiento web de empresas de comercio electrónico en el Ecuador 2021",
+          "field": "titulo"
+        },
+        {
+          "text": ". 593 Digital Publisher CEIT, 7(5-2), 50–60. https://doi.org/10.33386/593dp.2022.5-2.1402",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Posicionamiento web de empresas de comercio electrónico en el Ecuador 2021",
+          "official": "Posicionamiento web de empresas de comercio electrónico en el Ecuador 2021: Caso: Estudio de siete empresas finalistas del concurso de comercio electrónico en la categoría retail (ventas al por menor) en el Ecuador 2021",
+          "matches": false,
+          "similarity": 0.512
+        },
+        {
+          "field": "autores",
+          "given": "González-Rodríguez; Pacheco-Jaramillo",
+          "official": "González-Rodríguez; Pacheco-Jaramillo",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2022",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9811,
+          "neutral": 0.0098,
+          "contradiction": 0.0091
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9861,
+          "neutral": 0.0091,
+          "contradiction": 0.0048
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9705,
+          "neutral": 0.0197,
+          "contradiction": 0.0098
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "TITULO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El título no coincide con el registro de Crossref.",
+          "field": "titulo",
+          "given": "Posicionamiento web de empresas de comercio electrónico en el Ecuador 2021",
+          "official": "Posicionamiento web de empresas de comercio electrónico en el Ecuador 2021: Caso: Estudio de siete empresas finalistas del concurso de comercio electrónico en la categoría retail (ventas al por menor) en el Ecuador 2021"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "González-Rodríguez, V. y Pacheco-Jaramillo, A. (2022). Posicionamiento web de empresas de comercio electrónico en el Ecuador 2021: Caso: Estudio de siete empresas finalistas del concurso de comercio electrónico en la categoría retail (ventas al por menor) en el Ecuador 2021. 593 Digital Publisher CEIT, 7(5-2), 50–60. https://doi.org/10.33386/593dp.2022.5-2.1402",
+        "changed_fields": ["titulo"],
+        "segments": [
+          {
+            "text": "González-Rodríguez, V. y Pacheco-Jaramillo, A.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2022",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Posicionamiento web de empresas de comercio electrónico en el Ecuador 2021: Caso: Estudio de siete empresas finalistas del concurso de comercio electrónico en la categoría retail (ventas al por menor) en el Ecuador 2021",
+            "field": "titulo",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "593 Digital Publisher CEIT",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "7",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "5-2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "50–60",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.33386/593dp.2022.5-2.1402",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "page": 3,
+      "norm": "APA",
+      "text": "Hernández Mendoza, S. L., Hernández Mendoza, J. M. y Guzmán, E. O. (2018). Comercio electrónico como herramienta complementaria en las pymes en México. Etic@net. Revista científica electrónica de Educación y Comunicación en la Sociedad del Conocimiento, 18(2), 245–273. https://doi.org/10.30827/eticanet.v2i18.11891",
+      "segments": [
+        {
+          "text": "Hernández Mendoza, S. L., Hernández Mendoza, J. M. y Guzmán, E. O.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2018",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Comercio electrónico como herramienta complementaria en las pymes en México",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Etic@net. Revista científica electrónica de Educación y Comunicación en la Sociedad del Conocimiento",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 18(2), 245–273. https://doi.org/10.30827/eticanet.v2i18.11891",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Comercio electrónico como herramienta complementaria en las pymes en México",
+          "official": "Comercio electrónico como herramienta complementaria en las pymes en México",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Hernández Mendoza; Hernández Mendoza; Guzmán",
+          "official": "Hernández Mendoza; Hernández Mendoza; Guzmán",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2018",
+          "official": "2018",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9795,
+          "neutral": 0.0136,
+          "contradiction": 0.0068
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9822,
+          "neutral": 0.0123,
+          "contradiction": 0.0055
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9671,
+          "neutral": 0.0266,
+          "contradiction": 0.0063
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.988,
+          "neutral": 0.0096,
+          "contradiction": 0.0024
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Hernández Mendoza, S. L., Hernández Mendoza, J. M. y Guzmán, E. O. (2018). Comercio electrónico como herramienta complementaria en las pymes en México. Etic@net. Revista científica electrónica de Educación y Comunicación en la Sociedad del Conocimiento, 18(2), 245–273. https://doi.org/10.30827/eticanet.v2i18.11891",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Hernández Mendoza, S. L., Hernández Mendoza, J. M. y Guzmán, E. O.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2018",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Comercio electrónico como herramienta complementaria en las pymes en México",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Etic@net. Revista científica electrónica de Educación y Comunicación en la Sociedad del Conocimiento",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "18",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "245–273",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.30827/eticanet.v2i18.11891",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "page": 3,
+      "norm": "APA",
+      "text": "Izaguirre, J. y Rangel, E. (2024). Incidencia de la Transformación Digital en las Estrategias de Comercio Electrónico de las PYMES en Guayaquil. REVISTA EDUSER, 12(1), 19–28. https://doi.org/10.18050/eduser.v12n1a3",
+      "segments": [
+        {
+          "text": "Izaguirre, J. y Rangel, E.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Incidencia de la Transformación Digital en las Estrategias de Comercio Electrónico de las PYMES en Guayaquil",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "REVISTA EDUSER",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 12(1), 19–28. https://doi.org/10.18050/eduser.v12n1a3",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Incidencia de la Transformación Digital en las Estrategias de Comercio Electrónico de las PYMES en Guayaquil",
+          "official": "Incidencia de la Transformación Digital en las Estrategias de Comercio Electrónico de las PYMES en Guayaquil",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Izaguirre; Rangel",
+          "official": "Izaguirre; Rangel",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2025",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9869,
+          "neutral": 0.0092,
+          "contradiction": 0.0039
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9878,
+          "neutral": 0.0084,
+          "contradiction": 0.0038
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0013,
+          "neutral": 0.0041,
+          "contradiction": 0.9946
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9818,
+          "neutral": 0.0106,
+          "contradiction": 0.0076
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2024",
+          "official": "2025"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Izaguirre, J. y Rangel, E. (2025). Incidencia de la Transformación Digital en las Estrategias de Comercio Electrónico de las PYMES en Guayaquil. REVISTA EDUSER, 12(1), 19–28. https://doi.org/10.18050/eduser.v12n1a3",
+        "changed_fields": ["anio"],
+        "segments": [
+          {
+            "text": "Izaguirre, J. y Rangel, E.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2025",
+            "field": "anio",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Incidencia de la Transformación Digital en las Estrategias de Comercio Electrónico de las PYMES en Guayaquil",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "REVISTA EDUSER",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "12",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "19–28",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.18050/eduser.v12n1a3",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 6,
+      "page": 3,
+      "norm": "APA",
+      "text": "Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos. (2002). Registro Oficial Suplemento 557, Congreso Nacional del Ecuador.",
+      "segments": [
+        {
+          "text": "Ley de Comercio Electrónico",
+          "field": "autores"
+        },
+        {
+          "text": ", ",
+          "field": null
+        },
+        {
+          "text": "Firmas Electrónicas y Mensajes de Datos",
+          "field": "titulo"
+        },
+        {
+          "text": ". (",
+          "field": null
+        },
+        {
+          "text": "2002",
+          "field": "anio"
+        },
+        {
+          "text": "). Registro Oficial Suplemento 557, Congreso Nacional del Ecuador.",
+          "field": null
+        }
+      ],
+      "verdict": "no_verificable",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [],
+      "nli": [],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": null
+    },
+    {
+      "order": 7,
+      "page": 3,
+      "norm": "APA",
+      "text": "Quispe Fernández, G. M., Arellano Cepeda, O. E., Rodríguez, E. A. y Cruz Parra, J. F. (2023). La rentabilidad y el comercio electrónico en las PYMES en el Ecuador. Caso emprendimientos en empresas de alimentos y bebidas. Ciencia Digital, 12(2), 82–94. https://doi.org/10.33262/cienciadigital.v7i2.2541",
+      "segments": [
+        {
+          "text": "Quispe Fernández, G. M., Arellano Cepeda, O. E., Rodríguez, E. A. y Cruz Parra, J. F.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2023",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "La rentabilidad y el comercio electrónico en las PYMES en el Ecuador. Caso emprendimientos en empresas de alimentos y bebidas",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Ciencia Digital",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 12(2), 82–94. https://doi.org/10.33262/cienciadigital.v7i2.2541",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "La rentabilidad y el comercio electrónico en las PYMES en el Ecuador. Caso emprendimientos en empresas de alimentos y bebidas",
+          "official": "La rentabilidad y el comercio electrónico en las PYMES en el Ecuador. Caso emprendimientos en empresas de alimentos y bebidas",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Quispe Fernández; Arellano Cepeda; Rodríguez; Cruz Parra",
+          "official": "Quispe Fernández; Arellano Cepeda; Rodríguez; Cruz Parra",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2023",
+          "official": "2023",
+          "matches": true,
+          "similarity": null
+        },
+        {
+          "field": "volumen",
+          "given": "12",
+          "official": "7",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9759,
+          "neutral": 0.0149,
+          "contradiction": 0.0092
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9882,
+          "neutral": 0.0088,
+          "contradiction": 0.0031
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9759,
+          "neutral": 0.0193,
+          "contradiction": 0.0048
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9828,
+          "neutral": 0.0125,
+          "contradiction": 0.0047
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "VOLUMEN_DISTINTO",
+          "severity": "advertencia",
+          "message": "El volumen no coincide con el registro de Crossref.",
+          "field": "volumen",
+          "given": "12",
+          "official": "7"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Quispe Fernández, G. M., Arellano Cepeda, O. E., Rodríguez, E. A. y Cruz Parra, J. F. (2023). La rentabilidad y el comercio electrónico en las PYMES en el Ecuador. Caso emprendimientos en empresas de alimentos y bebidas. Ciencia Digital, 7(2), 82–94. https://doi.org/10.33262/cienciadigital.v7i2.2541",
+        "changed_fields": ["volumen"],
+        "segments": [
+          {
+            "text": "Quispe Fernández, G. M., Arellano Cepeda, O. E., Rodríguez, E. A. y Cruz Parra, J. F.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2023",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "La rentabilidad y el comercio electrónico en las PYMES en el Ecuador. Caso emprendimientos en empresas de alimentos y bebidas",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Ciencia Digital",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "7",
+            "field": "volumen",
+            "italic": true,
+            "changed": true
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "82–94",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.33262/cienciadigital.v7i2.2541",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    }
+  ]
+}

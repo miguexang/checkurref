@@ -1,0 +1,2114 @@
+{
+  "analysis_id": "a0b8ab24-dc97-5dd8-90c7-7b3f40d68c78",
+  "document_id": "3c8f889a-d331-59bc-bee7-a5b9cda39bd2",
+  "file_name": "Ensayo_mineria_de_datos.pdf",
+  "created_at": "2026-12-14T15:20:00Z",
+  "finished_at": "2026-12-14T15:20:08.037000Z",
+  "duration_ms": 8037,
+  "norm": "APA",
+  "engine": "anystyle",
+  "total_references": 12,
+  "index": 45.45,
+  "index_level": "bajo",
+  "counts": {
+    "verificada": 5,
+    "discrepancia": 4,
+    "contradiccion": 1,
+    "sin_respaldo": 1,
+    "no_verificable": 1,
+    "error_consulta": 0
+  },
+  "most_different_fields": [
+    {
+      "field": "anio",
+      "references": 3
+    },
+    {
+      "field": "autores",
+      "references": 2
+    },
+    {
+      "field": "volumen",
+      "references": 2
+    },
+    {
+      "field": "contenedor",
+      "references": 1
+    },
+    {
+      "field": "paginas",
+      "references": 1
+    },
+    {
+      "field": "titulo",
+      "references": 1
+    }
+  ],
+  "references": [
+    {
+      "order": 1,
+      "page": 3,
+      "norm": "APA",
+      "text": "Carvajal, C. M. (2020). Evaluación de accesibilidad web de las universidades chilenas. Formación universitaria, 13(5), 69–76. https://doi.org/10.4067/s0718-50062020000500069",
+      "segments": [
+        {
+          "text": "Carvajal, C. M.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2020",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Evaluación de accesibilidad web de las universidades chilenas",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Formación universitaria",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 13(5), 69–76. https://doi.org/10.4067/s0718-50062020000500069",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Evaluación de accesibilidad web de las universidades chilenas",
+          "official": "Evaluación de accesibilidad web de las universidades chilenas",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Carvajal",
+          "official": "Carvajal",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2020",
+          "official": "2020",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9732,
+          "neutral": 0.0149,
+          "contradiction": 0.0119
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9903,
+          "neutral": 0.0062,
+          "contradiction": 0.0035
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9845,
+          "neutral": 0.012,
+          "contradiction": 0.0034
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9891,
+          "neutral": 0.0085,
+          "contradiction": 0.0024
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Carvajal, C. M. (2020). Evaluación de accesibilidad web de las universidades chilenas. Formación universitaria, 13(5), 69–76. https://doi.org/10.4067/s0718-50062020000500069",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Carvajal, C. M.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2020",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Evaluación de accesibilidad web de las universidades chilenas",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Formación universitaria",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "13",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "5",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "69–76",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.4067/s0718-50062020000500069",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 2,
+      "page": 3,
+      "norm": "APA",
+      "text": "Castrillón, O. D. (2024). La preferencia de un docente por parte de los estudiantes: análisis de su elección desde la minería de datos. Formación universitaria, 17(5), 161–170. https://doi.org/10.21676/23897848.3558",
+      "segments": [
+        {
+          "text": "Castrillón, O. D.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "La preferencia de un docente por parte de los estudiantes: análisis de su elección desde la minería de datos",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Formación universitaria",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 17(5), 161–170. https://doi.org/10.21676/23897848.3558",
+          "field": null
+        }
+      ],
+      "verdict": "contradiccion",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "La preferencia de un docente por parte de los estudiantes: análisis de su elección desde la minería de datos",
+          "official": "Evaluación de impacto del comercio electrónico en las ventas de las pymes en colombia: un análisis econométrico",
+          "matches": false,
+          "similarity": 0.452
+        },
+        {
+          "field": "autores",
+          "given": "Castrillón",
+          "official": "Corrales-Liévano; Ruiz-Medina; Angulo-Camargo",
+          "matches": false,
+          "similarity": 0.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2019",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "contenedor",
+          "given": "Formación universitaria",
+          "official": "Clío América",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "volumen",
+          "given": "17",
+          "official": "13",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "paginas",
+          "given": "161–170",
+          "official": "328-339",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.0009,
+          "neutral": 0.014,
+          "contradiction": 0.9852
+        },
+        {
+          "field": "autores",
+          "entailment": 0.0029,
+          "neutral": 0.0016,
+          "contradiction": 0.9954
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0007,
+          "neutral": 0.0023,
+          "contradiction": 0.997
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.019,
+          "neutral": 0.0171,
+          "contradiction": 0.9639
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "OTRA_OBRA",
+          "severity": "critico",
+          "message": "El DOI citado corresponde a otra obra en Crossref.",
+          "field": "doi",
+          "given": "10.21676/23897848.3558",
+          "official": "Evaluación de impacto del comercio electrónico en las ventas de las pymes en colombia: un análisis econométrico"
+        },
+        {
+          "code": "TITULO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El título no coincide con el registro de Crossref.",
+          "field": "titulo",
+          "given": "La preferencia de un docente por parte de los estudiantes: análisis de su elección desde la minería de datos",
+          "official": "Evaluación de impacto del comercio electrónico en las ventas de las pymes en colombia: un análisis econométrico"
+        },
+        {
+          "code": "AUTORES_DISTINTOS",
+          "severity": "advertencia",
+          "message": "Uno o más autores citados no figuran en el registro de Crossref.",
+          "field": "autores",
+          "given": "Castrillón",
+          "official": "Corrales-Liévano; Ruiz-Medina; Angulo-Camargo"
+        },
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2024",
+          "official": "2019"
+        },
+        {
+          "code": "CONTENEDOR_DISTINTO",
+          "severity": "advertencia",
+          "message": "La revista, el libro o el congreso no coincide con el registro de Crossref.",
+          "field": "contenedor",
+          "given": "Formación universitaria",
+          "official": "Clío América"
+        },
+        {
+          "code": "VOLUMEN_DISTINTO",
+          "severity": "advertencia",
+          "message": "El volumen no coincide con el registro de Crossref.",
+          "field": "volumen",
+          "given": "17",
+          "official": "13"
+        },
+        {
+          "code": "PAGINAS_DISTINTAS",
+          "severity": "advertencia",
+          "message": "Las páginas no coinciden con el registro de Crossref.",
+          "field": "paginas",
+          "given": "161–170",
+          "official": "328-339"
+        }
+      ],
+      "format_findings": [],
+      "corrected": null
+    },
+    {
+      "order": 3,
+      "page": 3,
+      "norm": "APA",
+      "text": "Castrillón, O. D., Arango, J. A. y Castillo, L. F. (2022). Análisis de la fertilidad por medio de técnicas de minería datos. Información tecnológica, 33(3), 203–212. https://doi.org/10.4067/s0718-07642022000300203",
+      "segments": [
+        {
+          "text": "Castrillón, O. D., Arango, J. A. y Castillo, L. F.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Análisis de la fertilidad por medio de técnicas de minería datos",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Información tecnológica",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 33(3), 203–212. https://doi.org/10.4067/s0718-07642022000300203",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Análisis de la fertilidad por medio de técnicas de minería datos",
+          "official": "Análisis de la fertilidad por medio de técnicas de minería datos",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Castrillón; Arango; Castillo",
+          "official": "Castrillón; Arango; Castillo",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2022",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.981,
+          "neutral": 0.0114,
+          "contradiction": 0.0076
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9895,
+          "neutral": 0.0069,
+          "contradiction": 0.0036
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9517,
+          "neutral": 0.0429,
+          "contradiction": 0.0054
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9873,
+          "neutral": 0.0093,
+          "contradiction": 0.0034
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Castrillón, O. D., Arango, J. A. y Castillo, L. F. (2022). Análisis de la fertilidad por medio de técnicas de minería datos. Información tecnológica, 33(3), 203–212. https://doi.org/10.4067/s0718-07642022000300203",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Castrillón, O. D., Arango, J. A. y Castillo, L. F.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2022",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Análisis de la fertilidad por medio de técnicas de minería datos",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Información tecnológica",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "33",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "203–212",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.4067/s0718-07642022000300203",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "page": 3,
+      "norm": "APA",
+      "text": "Cedillo Arce, J. M., Beltrán Abreo, H. M., Saltos Arce, M. I. y Soriano Barzola, F. R. (2022). Explorando la minería de datos en la gestión educativa superior: desafíos y oportunidades en la era digital. Reincisol., 3(5), 1367–1385. https://doi.org/10.59282/reincisol.v3(5)1367-1385",
+      "segments": [
+        {
+          "text": "Cedillo Arce, J. M., Beltrán Abreo, H. M., Saltos Arce, M. I. y Soriano Barzola, F. R.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Explorando la minería de datos en la gestión educativa superior: desafíos y oportunidades en la era digital",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Reincisol",
+          "field": "contenedor"
+        },
+        {
+          "text": "., 3(5), 1367–1385. https://doi.org/10.59282/reincisol.v3(5)1367-1385",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Explorando la minería de datos en la gestión educativa superior: desafíos y oportunidades en la era digital",
+          "official": "Explorando la minería de datos en la gestión educativa superior: desafíos y oportunidades en la era digital",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Cedillo Arce; Beltrán Abreo; Saltos Arce; Soriano Barzola",
+          "official": "Cedillo Arce; Beltrán Abreo; Saltos Arce; Soriano Barzola",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2024",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9862,
+          "neutral": 0.0092,
+          "contradiction": 0.0046
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9884,
+          "neutral": 0.0074,
+          "contradiction": 0.0043
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0009,
+          "neutral": 0.0028,
+          "contradiction": 0.9963
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9852,
+          "neutral": 0.0102,
+          "contradiction": 0.0047
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2022",
+          "official": "2024"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Cedillo Arce, J. M., Beltrán Abreo, H. M., Saltos Arce, M. I. y Soriano Barzola, F. R. (2024). Explorando la minería de datos en la gestión educativa superior: desafíos y oportunidades en la era digital. Reincisol., 3(5), 1367–1385. https://doi.org/10.59282/reincisol.v3(5)1367-1385",
+        "changed_fields": ["anio"],
+        "segments": [
+          {
+            "text": "Cedillo Arce, J. M., Beltrán Abreo, H. M., Saltos Arce, M. I. y Soriano Barzola, F. R.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2024",
+            "field": "anio",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Explorando la minería de datos en la gestión educativa superior: desafíos y oportunidades en la era digital",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Reincisol.",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "5",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1367–1385",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.59282/reincisol.v3(5)1367-1385",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "page": 3,
+      "norm": "APA",
+      "text": "Contreras, L. E., Fuentes, H. J. y Rodríguez, J. I. (2020). Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático. Formación universitaria, 13(5), 233–246. https://doi.org/10.4067/s0718-50062020000500233",
+      "segments": [
+        {
+          "text": "Contreras, L. E., Fuentes, H. J. y Rodríguez, J. I.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2020",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Formación universitaria",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 13(5), 233–246. https://doi.org/10.4067/s0718-50062020000500233",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático",
+          "official": "Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Contreras; Fuentes; Rodríguez",
+          "official": "Contreras; Fuentes; Rodríguez",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2020",
+          "official": "2020",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9838,
+          "neutral": 0.0109,
+          "contradiction": 0.0053
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9883,
+          "neutral": 0.0081,
+          "contradiction": 0.0036
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9777,
+          "neutral": 0.0172,
+          "contradiction": 0.005
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9836,
+          "neutral": 0.0112,
+          "contradiction": 0.0052
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Contreras, L. E., Fuentes, H. J. y Rodríguez, J. I. (2020). Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático. Formación universitaria, 13(5), 233–246. https://doi.org/10.4067/s0718-50062020000500233",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Contreras, L. E., Fuentes, H. J. y Rodríguez, J. I.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2020",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Formación universitaria",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "13",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "5",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "233–246",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.4067/s0718-50062020000500233",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 6,
+      "page": 3,
+      "norm": "APA",
+      "text": "Del Carpio-Mendoza, R. (2024). Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura. 593 Digital Publisher CEIT, 14(6), 1038–1054. https://doi.org/10.33386/593dp.2024.6.2797",
+      "segments": [
+        {
+          "text": "Del Carpio-Mendoza, R.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "593 Digital Publisher CEIT",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 14(6), 1038–1054. https://doi.org/10.33386/593dp.2024.6.2797",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura",
+          "official": "Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Del Carpio-Mendoza",
+          "official": "Del Carpio-Mendoza",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2024",
+          "matches": true,
+          "similarity": null
+        },
+        {
+          "field": "volumen",
+          "given": "14",
+          "official": "9",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9789,
+          "neutral": 0.0156,
+          "contradiction": 0.0055
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9857,
+          "neutral": 0.0093,
+          "contradiction": 0.0049
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9783,
+          "neutral": 0.017,
+          "contradiction": 0.0047
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9876,
+          "neutral": 0.0099,
+          "contradiction": 0.0025
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "VOLUMEN_DISTINTO",
+          "severity": "advertencia",
+          "message": "El volumen no coincide con el registro de Crossref.",
+          "field": "volumen",
+          "given": "14",
+          "official": "9"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Del Carpio-Mendoza, R. (2024). Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura. 593 Digital Publisher CEIT, 9(6), 1038–1054. https://doi.org/10.33386/593dp.2024.6.2797",
+        "changed_fields": ["volumen"],
+        "segments": [
+          {
+            "text": "Del Carpio-Mendoza, R.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2024",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "593 Digital Publisher CEIT",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "9",
+            "field": "volumen",
+            "italic": true,
+            "changed": true
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "6",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1038–1054",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.33386/593dp.2024.6.2797",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 7,
+      "page": 3,
+      "norm": "APA",
+      "text": "Ley Orgánica de Protección de Datos Personales. (2021). Registro Oficial Suplemento 459, Asamblea Nacional del Ecuador.",
+      "segments": [
+        {
+          "text": "Ley Orgánica de Protección de Datos Personales",
+          "field": "autores"
+        },
+        {
+          "text": ". (",
+          "field": null
+        },
+        {
+          "text": "2021",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Registro Oficial Suplemento 459",
+          "field": "titulo"
+        },
+        {
+          "text": ", Asamblea Nacional del Ecuador.",
+          "field": null
+        }
+      ],
+      "verdict": "no_verificable",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [],
+      "nli": [],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": null
+    },
+    {
+      "order": 8,
+      "page": 3,
+      "norm": "APA",
+      "text": "Moyao Martínez, Y. (2025). Minería de datos educativa con Weka: aplicaciones y modelado predictivo. Ciencia Latina Revista Científica Multidisciplinar, 9(5), 16853–16865. https://doi.org/10.37811/cl_rcm.v9i5.21172",
+      "segments": [
+        {
+          "text": "Moyao Martínez, Y.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2025",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Minería de datos educativa con Weka: aplicaciones y modelado predictivo",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Ciencia Latina Revista Científica Multidisciplinar",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 9(5), 16853–16865. https://doi.org/10.37811/cl_rcm.v9i5.21172",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Minería de datos educativa con Weka: aplicaciones y modelado predictivo",
+          "official": "Minería de datos educativa con Weka: aplicaciones y modelado predictivo",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Moyao Martínez",
+          "official": "Moyao Martínez",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2025",
+          "official": "2025",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9757,
+          "neutral": 0.0156,
+          "contradiction": 0.0087
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9897,
+          "neutral": 0.008,
+          "contradiction": 0.0023
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9795,
+          "neutral": 0.0168,
+          "contradiction": 0.0037
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9837,
+          "neutral": 0.0127,
+          "contradiction": 0.0036
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Moyao Martínez, Y. (2025). Minería de datos educativa con Weka: aplicaciones y modelado predictivo. Ciencia Latina Revista Científica Multidisciplinar, 9(5), 16853–16865. https://doi.org/10.37811/cl_rcm.v9i5.21172",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Moyao Martínez, Y.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2025",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Minería de datos educativa con Weka: aplicaciones y modelado predictivo",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Ciencia Latina Revista Científica Multidisciplinar",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "9",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "5",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "16853–16865",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.37811/cl_rcm.v9i5.21172",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 9,
+      "page": 3,
+      "norm": "APA",
+      "text": "Pham, T. T., Lobos, G. A. y Vidal-Silva, C. L. (2019). Innovación en Minería de Datos para el Tratamiento de Imágenes: Agrupamiento K-media para Conjuntos de Datos de Forma Alargada y su Aplicación en la Agroindustria. Información tecnológica, 30(2), 135–142.",
+      "segments": [
+        {
+          "text": "Pham, T. T., Lobos, G. A. y Vidal-Silva, C. L.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2019",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Innovación en Minería de Datos para el Tratamiento de Imágenes: Agrupamiento K-media para Conjuntos de Datos de Forma Alargada y su Aplicación en la Agroindustria",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Información tecnológica",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 30(2), 135–142.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Innovación en Minería de Datos para el Tratamiento de Imágenes: Agrupamiento K-media para Conjuntos de Datos de Forma Alargada y su Aplicación en la Agroindustria",
+          "official": "Innovación en Minería de Datos para el Tratamiento de Imágenes: Agrupamiento K-media para Conjuntos de Datos de Forma Alargada y su Aplicación en la Agroindustria",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Pham; Lobos; Vidal-Silva",
+          "official": "Pham; Lobos; Vidal-Silva",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2019",
+          "official": "2019",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9843,
+          "neutral": 0.0114,
+          "contradiction": 0.0043
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9862,
+          "neutral": 0.0084,
+          "contradiction": 0.0054
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9812,
+          "neutral": 0.0146,
+          "contradiction": 0.0042
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9866,
+          "neutral": 0.0087,
+          "contradiction": 0.0047
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [
+        {
+          "code": "APA_DOI_FALTANTE",
+          "severity": "advertencia",
+          "message": "La obra tiene un DOI registrado y la referencia no lo incluye.",
+          "field": "doi",
+          "given": "Sin DOI",
+          "official": "https://doi.org/10.4067/s0718-07642019000200135"
+        }
+      ],
+      "corrected": {
+        "text": "Pham, T. T., Lobos, G. A. y Vidal-Silva, C. L. (2019). Innovación en Minería de Datos para el Tratamiento de Imágenes: Agrupamiento K-media para Conjuntos de Datos de Forma Alargada y su Aplicación en la Agroindustria. Información tecnológica, 30(2), 135–142. https://doi.org/10.4067/s0718-07642019000200135",
+        "changed_fields": ["doi"],
+        "segments": [
+          {
+            "text": "Pham, T. T., Lobos, G. A. y Vidal-Silva, C. L.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2019",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Innovación en Minería de Datos para el Tratamiento de Imágenes: Agrupamiento K-media para Conjuntos de Datos de Forma Alargada y su Aplicación en la Agroindustria",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Información tecnológica",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "30",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "135–142",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.4067/s0718-07642019000200135",
+            "field": "doi",
+            "italic": false,
+            "changed": true
+          }
+        ]
+      }
+    },
+    {
+      "order": 10,
+      "page": 3,
+      "norm": "APA",
+      "text": "Quimbiulco, P. y Zárate, L. (2022). Tableros analíticos para la alerta temprana de bajo rendimiento en institutos rurales. Revista Horizonte Analítico, 6(2), 71–88.",
+      "segments": [
+        {
+          "text": "Quimbiulco, P. y Zárate, L.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Tableros analíticos para la alerta temprana de bajo rendimiento en institutos rurales",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Revista Horizonte Analítico",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 6(2), 71–88.",
+          "field": null
+        }
+      ],
+      "verdict": "sin_respaldo",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [],
+      "nli": [],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": null
+    },
+    {
+      "order": 11,
+      "page": 3,
+      "norm": "APA",
+      "text": "Ruiz Martínez, W. (2021). El aprendizaje automático en la educación superior como herramienta para optimizar los índices de deserción y detectar los factores que la ocasionan. #ashtag, 1(16), 8–16. https://doi.org/10.52143/2346139x.808",
+      "segments": [
+        {
+          "text": "Ruiz Martínez, W.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2021",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "El aprendizaje automático en la educación superior como herramienta para optimizar los índices de deserción y detectar los factores que la ocasionan",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "#ashtag",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 1(16), 8–16. https://doi.org/10.52143/2346139x.808",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "El aprendizaje automático en la educación superior como herramienta para optimizar los índices de deserción y detectar los factores que la ocasionan",
+          "official": "El aprendizaje automático en la educación superior como herramienta para optimizar los índices de deserción y detectar los factores que la ocasionan",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Ruiz Martínez",
+          "official": "Ruiz Martínez",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2021",
+          "official": "2020",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9863,
+          "neutral": 0.0107,
+          "contradiction": 0.003
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9913,
+          "neutral": 0.0067,
+          "contradiction": 0.002
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0175,
+          "neutral": 0.051,
+          "contradiction": 0.9315
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9843,
+          "neutral": 0.0099,
+          "contradiction": 0.0058
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2021",
+          "official": "2020"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Ruiz Martínez, W. (2020). El aprendizaje automático en la educación superior como herramienta para optimizar los índices de deserción y detectar los factores que la ocasionan. #ashtag, 1(16), 8–16. https://doi.org/10.52143/2346139x.808",
+        "changed_fields": ["anio"],
+        "segments": [
+          {
+            "text": "Ruiz Martínez, W.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2020",
+            "field": "anio",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "El aprendizaje automático en la educación superior como herramienta para optimizar los índices de deserción y detectar los factores que la ocasionan",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "#ashtag",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "16",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "8–16",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.52143/2346139x.808",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 12,
+      "page": 4,
+      "norm": "APA",
+      "text": "Villacís, R., Castillo, L. F. y Castaño, C. E. (2022). Minería de datos aplicada a la detección de cáncer gástrico. Información tecnológica, 33(4), 151–160. https://doi.org/10.4067/s0718-07642022000400151",
+      "segments": [
+        {
+          "text": "Villacís, R., Castillo, L. F. y Castaño, C. E.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Minería de datos aplicada a la detección de cáncer gástrico",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Información tecnológica",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 33(4), 151–160. https://doi.org/10.4067/s0718-07642022000400151",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Minería de datos aplicada a la detección de cáncer gástrico",
+          "official": "Minería de datos aplicada a la detección de cáncer gástrico",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Villacís; Castillo; Castaño",
+          "official": "Castrillón; Castillo; Castaño",
+          "matches": false,
+          "similarity": 0.667
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2022",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.98,
+          "neutral": 0.0126,
+          "contradiction": 0.0074
+        },
+        {
+          "field": "autores",
+          "entailment": 0.7684,
+          "neutral": 0.0143,
+          "contradiction": 0.2173
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9681,
+          "neutral": 0.027,
+          "contradiction": 0.0049
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9885,
+          "neutral": 0.0084,
+          "contradiction": 0.0031
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "AUTORES_DISTINTOS",
+          "severity": "advertencia",
+          "message": "Uno o más autores citados no figuran en el registro de Crossref.",
+          "field": "autores",
+          "given": "Villacís; Castillo; Castaño",
+          "official": "Castrillón; Castillo; Castaño"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Castillo, O. D., Castillo, L. F. y Castaño, C. E. (2022). Minería de datos aplicada a la detección de cáncer gástrico. Información tecnológica, 33(4), 151–160. https://doi.org/10.4067/s0718-07642022000400151",
+        "changed_fields": ["autores"],
+        "segments": [
+          {
+            "text": "Castillo, O. D., Castillo, L. F. y Castaño, C. E.",
+            "field": "autores",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2022",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Minería de datos aplicada a la detección de cáncer gástrico",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Información tecnológica",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "33",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "4",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "151–160",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.4067/s0718-07642022000400151",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    }
+  ]
+}

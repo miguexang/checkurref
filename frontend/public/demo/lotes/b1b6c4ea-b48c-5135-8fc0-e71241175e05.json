@@ -1,0 +1,144 @@
+{
+  "id": "b1b6c4ea-b48c-5135-8fc0-e71241175e05",
+  "name": "Ingeniería de Software II · Trabajo final",
+  "period": "2026-2S",
+  "created_at": "2026-12-15T10:01:00Z",
+  "total_works": 6,
+  "finished": 5,
+  "in_progress": 0,
+  "failed": 1,
+  "high_risk": 3,
+  "references": 32,
+  "counts": {
+    "verificada": 17,
+    "discrepancia": 8,
+    "contradiccion": 3,
+    "sin_respaldo": 3,
+    "no_verificable": 1,
+    "error_consulta": 0
+  },
+  "most_different_fields": [
+    {
+      "field": "anio",
+      "references": 7
+    },
+    {
+      "field": "volumen",
+      "references": 5
+    },
+    {
+      "field": "autores",
+      "references": 4
+    },
+    {
+      "field": "titulo",
+      "references": 4
+    },
+    {
+      "field": "contenedor",
+      "references": 3
+    },
+    {
+      "field": "paginas",
+      "references": 3
+    }
+  ],
+  "works": [
+    {
+      "analysis_id": "f5e2927e-ea65-557d-b62c-5bc10c3ce81f",
+      "document_id": "dcb2dbf8-3c9f-504a-aff3-7efc86f94453",
+      "file_name": "Trabajo_final_grupo_1.pdf",
+      "authors": ["Camila Ordóñez Rivas", "Diego Salvatierra Peña"],
+      "created_at": "2026-12-15T10:02:00Z",
+      "status": "completado",
+      "progress": 100,
+      "total_references": 6,
+      "norm": "APA",
+      "index": 100.0,
+      "contradictions": 0,
+      "alerts": 0,
+      "risk": "bajo",
+      "error_message": null
+    },
+    {
+      "analysis_id": "c6f80ae0-76c7-5536-a663-7b534ace0d15",
+      "document_id": "8fb0458f-5285-5a63-9abd-b2b3fb7de845",
+      "file_name": "Trabajo_final_grupo_2.pdf",
+      "authors": ["Lucía Benavides Mora", "Tomás Echeverría Luna"],
+      "created_at": "2026-12-15T10:03:00Z",
+      "status": "completado",
+      "progress": 100,
+      "total_references": 7,
+      "norm": "APA",
+      "index": 28.57,
+      "contradictions": 1,
+      "alerts": 4,
+      "risk": "alto",
+      "error_message": null
+    },
+    {
+      "analysis_id": "6b2b21dd-54d2-5bf7-9288-293285a1731b",
+      "document_id": "ac70c388-4103-5f19-8219-4974227e83b1",
+      "file_name": "Trabajo_final_grupo_3.pdf",
+      "authors": ["Andrea Figueroa Solís"],
+      "created_at": "2026-12-15T10:03:00Z",
+      "status": "completado",
+      "progress": 100,
+      "total_references": 7,
+      "norm": "APA",
+      "index": 50.0,
+      "contradictions": 0,
+      "alerts": 3,
+      "risk": "alto",
+      "error_message": null
+    },
+    {
+      "analysis_id": "4e224aee-0bc7-5943-81b5-15f0d3de8949",
+      "document_id": "3de1f597-23f1-5c9b-8c0f-632f8ec56c63",
+      "file_name": "Trabajo_final_grupo_4.pdf",
+      "authors": ["Bruno Carrasco Vela", "Emilia Navas Toro"],
+      "created_at": "2026-12-15T10:04:00Z",
+      "status": "completado",
+      "progress": 100,
+      "total_references": 6,
+      "norm": "IEEE",
+      "index": 83.33,
+      "contradictions": 0,
+      "alerts": 1,
+      "risk": "medio",
+      "error_message": null
+    },
+    {
+      "analysis_id": "bf4916e2-1d3a-5370-aa52-64e2a20d1e48",
+      "document_id": "5c64da06-e059-530e-a1ac-f415f094cccc",
+      "file_name": "Trabajo_final_grupo_5.pdf",
+      "authors": ["Nicolás Andrade Ruano", "Paula Yépez Cueva"],
+      "created_at": "2026-12-15T10:05:00Z",
+      "status": "completado",
+      "progress": 100,
+      "total_references": 6,
+      "norm": "APA",
+      "index": 16.67,
+      "contradictions": 2,
+      "alerts": 3,
+      "risk": "alto",
+      "error_message": null
+    },
+    {
+      "analysis_id": "a0efa735-9c9b-5cc9-a560-80ec6460bcac",
+      "document_id": "28b7fbfc-ebc6-5be6-b464-881de7ee2f3c",
+      "file_name": "Trabajo_final_grupo_6.pdf",
+      "authors": [],
+      "created_at": "2026-12-15T10:06:00Z",
+      "status": "error",
+      "progress": 0,
+      "total_references": null,
+      "norm": null,
+      "index": null,
+      "contradictions": 0,
+      "alerts": 0,
+      "risk": null,
+      "error_message": "El PDF no tiene texto seleccionable (parece escaneado). Expórtalo desde Word o el editor original para que se pueda leer."
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { isDemo } from "@/shared/demo/mode";
 import { createSupabaseBrowserClient } from "@/shared/lib/supabase/client";
 import { fetchAnalysis, type AnalysisOutcome } from "./api";
 import { isFinished, mergeSnapshot, snapshotFromRow, type AnalysisSnapshot } from "./progress";
@@ -7,6 +8,9 @@ export type ProgressState = { kind: "loading"; slow: boolean } | AnalysisOutcome
 
 /** Consulta de respaldo por si Realtime se corta; Realtime avisa al instante. */
 export const POLL_MS = 10_000;
+
+/** En la demostración no hay Realtime: el avance se consulta más seguido. */
+const DEMO_POLL_MS = 400;
 
 /** Cada suscripción tiene su canal: uno que se está cerrando no se reutiliza. */
 let channelCount = 0;
@@ -65,6 +69,12 @@ export function useAnalysisProgress(analysisId: string): ProgressState {
       if (active) setSlowId(analysisId);
     });
 
+    if (isDemo()) {
+      return () => {
+        active = false;
+      };
+    }
+
     channelCount += 1;
     const supabase = createSupabaseBrowserClient();
     const channel = supabase
@@ -98,11 +108,14 @@ export function useAnalysisProgress(analysisId: string): ProgressState {
   useEffect(() => {
     if (finished) return;
     let active = true;
-    const timer = setInterval(() => {
-      fetchAnalysis(analysisId, () => undefined).then((polled) => {
-        if (active) applyOutcome(polled);
-      });
-    }, POLL_MS);
+    const timer = setInterval(
+      () => {
+        fetchAnalysis(analysisId, () => undefined).then((polled) => {
+          if (active) applyOutcome(polled);
+        });
+      },
+      isDemo() ? DEMO_POLL_MS : POLL_MS,
+    );
     return () => {
       active = false;
       clearInterval(timer);

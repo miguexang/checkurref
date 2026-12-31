@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "id": "b1b6c4ea-b48c-5135-8fc0-e71241175e05",
+      "name": "Ingeniería de Software II · Trabajo final",
+      "period": "2026-2S",
+      "created_at": "2026-12-15T10:01:00Z",
+      "total_works": 6,
+      "finished": 5,
+      "in_progress": 0,
+      "failed": 1,
+      "high_risk": 3
+    },
+    {
+      "id": "21ec0ae3-fb72-542a-9da2-fd6b063038c5",
+      "name": "Seguridad Informática · Primer avance",
+      "period": "2026-2S",
+      "created_at": "2026-12-04T16:29:00Z",
+      "total_works": 3,
+      "finished": 3,
+      "in_progress": 0,
+      "failed": 0,
+      "high_risk": 1
+    }
+  ],
+  "page": 1,
+  "page_size": 20,
+  "total": 2,
+  "total_pages": 1
+}

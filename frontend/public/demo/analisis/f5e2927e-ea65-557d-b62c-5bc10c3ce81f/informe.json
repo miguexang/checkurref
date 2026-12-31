@@ -1,0 +1,1203 @@
+{
+  "analysis_id": "f5e2927e-ea65-557d-b62c-5bc10c3ce81f",
+  "document_id": "dcb2dbf8-3c9f-504a-aff3-7efc86f94453",
+  "file_name": "Trabajo_final_grupo_1.pdf",
+  "created_at": "2026-12-15T10:02:00Z",
+  "finished_at": "2026-12-15T10:02:05.265000Z",
+  "duration_ms": 5265,
+  "norm": "APA",
+  "engine": "anystyle",
+  "total_references": 6,
+  "index": 100.0,
+  "index_level": "alto",
+  "counts": {
+    "verificada": 6,
+    "discrepancia": 0,
+    "contradiccion": 0,
+    "sin_respaldo": 0,
+    "no_verificable": 0,
+    "error_consulta": 0
+  },
+  "most_different_fields": [],
+  "references": [
+    {
+      "order": 1,
+      "page": 3,
+      "norm": "APA",
+      "text": "Guzmán Preciado, J. C., Ramírez Ozua, W. P., Martínez Ramírez, Y. y Ramírez Noriega, A. (2025). Adopción de metodologías ágiles en estudiantes de Ingeniería de Software. BUIYYA TIERRA, 2(4), 88–100. https://doi.org/10.62457/y91ms932",
+      "segments": [
+        {
+          "text": "Guzmán Preciado, J. C., Ramírez Ozua, W. P., Martínez Ramírez, Y. y Ramírez Noriega, A.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2025",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Adopción de metodologías ágiles en estudiantes de Ingeniería de Software",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "BUIYYA TIERRA",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 2(4), 88–100. https://doi.org/10.62457/y91ms932",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Adopción de metodologías ágiles en estudiantes de Ingeniería de Software",
+          "official": "Adopción de metodologías ágiles en estudiantes de Ingeniería de Software",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Guzmán Preciado; Ramírez Ozua; Martínez Ramírez; Ramírez Noriega",
+          "official": "Guzmán Preciado; Ramírez Ozua; Martínez Ramírez; Ramírez Noriega",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2025",
+          "official": "2025",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9795,
+          "neutral": 0.0135,
+          "contradiction": 0.007
+        },
+        {
+          "field": "autores",
+          "entailment": 0.987,
+          "neutral": 0.0086,
+          "contradiction": 0.0043
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9827,
+          "neutral": 0.0144,
+          "contradiction": 0.003
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9775,
+          "neutral": 0.0174,
+          "contradiction": 0.0051
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Guzmán Preciado, J. C., Ramírez Ozua, W. P., Martínez Ramírez, Y. y Ramírez Noriega, A. (2025). Adopción de metodologías ágiles en estudiantes de Ingeniería de Software. BUIYYA TIERRA, 2(4), 88–100. https://doi.org/10.62457/y91ms932",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Guzmán Preciado, J. C., Ramírez Ozua, W. P., Martínez Ramírez, Y. y Ramírez Noriega, A.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2025",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Adopción de metodologías ágiles en estudiantes de Ingeniería de Software",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "BUIYYA TIERRA",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "4",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "88–100",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.62457/y91ms932",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 2,
+      "page": 3,
+      "norm": "APA",
+      "text": "Merchán-Narváez, N. J., Palma-Peralta, E. E. y Poma-Japón, D. X. (2024). Comparación de metodologías ágiles para el desarrollo de software. MQRInvestigar, 8(1), 5052–5074. https://doi.org/10.56048/mqr20225.8.1.2024.5052-5074",
+      "segments": [
+        {
+          "text": "Merchán-Narváez, N. J., Palma-Peralta, E. E. y Poma-Japón, D. X.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Comparación de metodologías ágiles para el desarrollo de software",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "MQRInvestigar",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 8(1), 5052–5074. https://doi.org/10.56048/mqr20225.8.1.2024.5052-5074",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Comparación de metodologías ágiles para el desarrollo de software",
+          "official": "Comparación de metodologías ágiles para el desarrollo de software",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Merchán-Narváez; Palma-Peralta; Poma-Japón",
+          "official": "Merchán-Narváez; Palma-Peralta; Poma-Japón",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2024",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9719,
+          "neutral": 0.0171,
+          "contradiction": 0.011
+        },
+        {
+          "field": "autores",
+          "entailment": 0.96,
+          "neutral": 0.0158,
+          "contradiction": 0.0242
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9782,
+          "neutral": 0.0185,
+          "contradiction": 0.0034
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9846,
+          "neutral": 0.0116,
+          "contradiction": 0.0038
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Merchán-Narváez, N. J., Palma-Peralta, E. E. y Poma-Japón, D. X. (2024). Comparación de metodologías ágiles para el desarrollo de software. MQRInvestigar, 8(1), 5052–5074. https://doi.org/10.56048/mqr20225.8.1.2024.5052-5074",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Merchán-Narváez, N. J., Palma-Peralta, E. E. y Poma-Japón, D. X.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2024",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Comparación de metodologías ágiles para el desarrollo de software",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "MQRInvestigar",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "8",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "5052–5074",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.56048/mqr20225.8.1.2024.5052-5074",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 3,
+      "page": 3,
+      "norm": "APA",
+      "text": "Quitian Monroy, J. S., Martínez Padua, J. V. y Castiblanco Jiménez, I. A. (2022). Caracterización y comparación de metodologías ágiles y tradicionales de desarrollo de producto. Ciencia e Ingeniería Neogranadina, 32(2), 9–26. https://doi.org/10.18359/rcin.5168",
+      "segments": [
+        {
+          "text": "Quitian Monroy, J. S., Martínez Padua, J. V. y Castiblanco Jiménez, I. A.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Caracterización y comparación de metodologías ágiles y tradicionales de desarrollo de producto",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Ciencia e Ingeniería Neogranadina",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 32(2), 9–26. https://doi.org/10.18359/rcin.5168",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Caracterización y comparación de metodologías ágiles y tradicionales de desarrollo de producto",
+          "official": "Caracterización y comparación de metodologías ágiles y tradicionales de desarrollo de producto",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Quitian Monroy; Martínez Padua; Castiblanco Jiménez",
+          "official": "Quitian Monroy; Martínez Padua; Castiblanco Jiménez",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2022",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9883,
+          "neutral": 0.0075,
+          "contradiction": 0.0042
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9855,
+          "neutral": 0.0087,
+          "contradiction": 0.0058
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9803,
+          "neutral": 0.0162,
+          "contradiction": 0.0035
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9864,
+          "neutral": 0.011,
+          "contradiction": 0.0026
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Quitian Monroy, J. S., Martínez Padua, J. V. y Castiblanco Jiménez, I. A. (2022). Caracterización y comparación de metodologías ágiles y tradicionales de desarrollo de producto. Ciencia e Ingeniería Neogranadina, 32(2), 9–26. https://doi.org/10.18359/rcin.5168",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Quitian Monroy, J. S., Martínez Padua, J. V. y Castiblanco Jiménez, I. A.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2022",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Caracterización y comparación de metodologías ágiles y tradicionales de desarrollo de producto",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Ciencia e Ingeniería Neogranadina",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "32",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "9–26",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.18359/rcin.5168",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "page": 3,
+      "norm": "APA",
+      "text": "Ulloa-Ulloa, D. y Baquero-Valladares, M. (2025). Metodologías ágiles: Scrum para la innovación en los procesos crediticios. 593 Digital Publisher CEIT, 10(3), 1612– 1627.",
+      "segments": [
+        {
+          "text": "Ulloa-Ulloa, D. y Baquero-Valladares, M.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2025",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Metodologías ágiles: Scrum para la innovación en los procesos crediticios",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "593 Digital Publisher CEIT",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 10(3), 1612– 1627.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Metodologías ágiles: Scrum para la innovación en los procesos crediticios",
+          "official": "Metodologías ágiles: Scrum para la innovación en los procesos crediticios",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Ulloa-Ulloa; Baquero-Valladares",
+          "official": "Ulloa-Ulloa; Baquero-Valladares",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2025",
+          "official": "2025",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9823,
+          "neutral": 0.0107,
+          "contradiction": 0.007
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9886,
+          "neutral": 0.0078,
+          "contradiction": 0.0035
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9808,
+          "neutral": 0.0149,
+          "contradiction": 0.0042
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9863,
+          "neutral": 0.0109,
+          "contradiction": 0.0028
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [
+        {
+          "code": "APA_DOI_FALTANTE",
+          "severity": "advertencia",
+          "message": "La obra tiene un DOI registrado y la referencia no lo incluye.",
+          "field": "doi",
+          "given": "Sin DOI",
+          "official": "https://doi.org/10.33386/593dp.2025.3.3289"
+        }
+      ],
+      "corrected": {
+        "text": "Ulloa-Ulloa, D. y Baquero-Valladares, M. (2025). Metodologías ágiles: Scrum para la innovación en los procesos crediticios. 593 Digital Publisher CEIT, 10(3), 1612–1627. https://doi.org/10.33386/593dp.2025.3.3289",
+        "changed_fields": ["doi"],
+        "segments": [
+          {
+            "text": "Ulloa-Ulloa, D. y Baquero-Valladares, M.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2025",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Metodologías ágiles: Scrum para la innovación en los procesos crediticios",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "593 Digital Publisher CEIT",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "10",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1612–1627",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.33386/593dp.2025.3.3289",
+            "field": "doi",
+            "italic": false,
+            "changed": true
+          }
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "page": 3,
+      "norm": "APA",
+      "text": "Valderrama Herrera, G. G. y Herrera Quispe, J. A. (2024). Un Marco de Trabajo para el Desarrollo de Software Web Seguro con Metodologías Ágiles. Revista peruana de computación y sistemas, 6(1), 47–60. https://doi.org/10.15381/rpcs.v6i1.27402",
+      "segments": [
+        {
+          "text": "Valderrama Herrera, G. G. y Herrera Quispe, J. A.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Un Marco de Trabajo para el Desarrollo de Software Web Seguro con Metodologías Ágiles",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Revista peruana de computación y sistemas",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 6(1), 47–60. https://doi.org/10.15381/rpcs.v6i1.27402",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Un Marco de Trabajo para el Desarrollo de Software Web Seguro con Metodologías Ágiles",
+          "official": "Un Marco de Trabajo para el Desarrollo de Software Web Seguro con Metodologías Ágiles",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Valderrama Herrera; Herrera Quispe",
+          "official": "Valderrama Herrera; Herrera Quispe",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2024",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9838,
+          "neutral": 0.013,
+          "contradiction": 0.0032
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9856,
+          "neutral": 0.0089,
+          "contradiction": 0.0055
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9827,
+          "neutral": 0.0152,
+          "contradiction": 0.0021
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.987,
+          "neutral": 0.01,
+          "contradiction": 0.003
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Valderrama Herrera, G. G. y Herrera Quispe, J. A. (2024). Un Marco de Trabajo para el Desarrollo de Software Web Seguro con Metodologías Ágiles. Revista peruana de computación y sistemas, 6(1), 47–60. https://doi.org/10.15381/rpcs.v6i1.27402",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Valderrama Herrera, G. G. y Herrera Quispe, J. A.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2024",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Un Marco de Trabajo para el Desarrollo de Software Web Seguro con Metodologías Ágiles",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista peruana de computación y sistemas",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "6",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "47–60",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.15381/rpcs.v6i1.27402",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 6,
+      "page": 3,
+      "norm": "APA",
+      "text": "Zumba, J. P. (2018). Evolución de las Metodologías y Modelos utilizados en el Desarrollo de Software. INNOVA Research Journal, 3(10), 20–33. https://doi.org/10.33890/innova.v3.n10.2018.651",
+      "segments": [
+        {
+          "text": "Zumba, J. P.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2018",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Evolución de las Metodologías y Modelos utilizados en el Desarrollo de Software",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "INNOVA Research Journal",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 3(10), 20–33. https://doi.org/10.33890/innova.v3.n10.2018.651",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Evolución de las Metodologías y Modelos utilizados en el Desarrollo de Software",
+          "official": "Evolución de las Metodologías y Modelos utilizados en el Desarrollo de Software",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Zumba",
+          "official": "Zumba",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2018",
+          "official": "2018",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9773,
+          "neutral": 0.016,
+          "contradiction": 0.0066
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9855,
+          "neutral": 0.0069,
+          "contradiction": 0.0076
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9733,
+          "neutral": 0.0202,
+          "contradiction": 0.0065
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9842,
+          "neutral": 0.0107,
+          "contradiction": 0.0051
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Zumba, J. P. (2018). Evolución de las Metodologías y Modelos utilizados en el Desarrollo de Software. INNOVA Research Journal, 3(10), 20–33. https://doi.org/10.33890/innova.v3.n10.2018.651",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Zumba, J. P.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2018",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Evolución de las Metodologías y Modelos utilizados en el Desarrollo de Software",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "INNOVA Research Journal",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "20–33",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.33890/innova.v3.n10.2018.651",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    }
+  ]
+}

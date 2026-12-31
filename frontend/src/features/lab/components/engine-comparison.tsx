@@ -8,6 +8,8 @@ import { comparedFieldsOf } from "../comparison-mapper";
 import { ENGINE_LABELS, type EngineOutput, type LabComparison } from "../types";
 import { Notice, WakingNotice } from "@/shared/components/ui/notice";
 import { cardStyles } from "@/shared/components/ui/card-styles";
+import { isDemo } from "@/shared/demo/mode";
+import { DemoReferences } from "./demo-references";
 
 /** Los mismos límites del backend: fuera de ellos ya no es una referencia. */
 const MIN_REFERENCE_LENGTH = 10;
@@ -107,6 +109,13 @@ export function EngineComparison() {
 
   const canCompare = reference.trim().length >= MIN_REFERENCE_LENGTH && !comparing;
 
+  function changeReference(value: string) {
+    setReference(value);
+    // Un resultado solo vale para el texto con el que se obtuvo.
+    setComparison(null);
+    setError(null);
+  }
+
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!canCompare) return;
@@ -123,6 +132,7 @@ export function EngineComparison() {
 
   return (
     <div className="flex flex-col gap-4">
+      {isDemo() ? <DemoReferences onChoose={changeReference} /> : null}
       <form onSubmit={(event) => void handleSubmit(event)} className="flex flex-col gap-4">
         <label className="flex flex-col gap-1.5 text-small">
           Referencia de prueba
@@ -133,12 +143,7 @@ export function EngineComparison() {
             rows={3}
             maxLength={MAX_REFERENCE_LENGTH}
             disabled={comparing}
-            onChange={(event) => {
-              setReference(event.target.value);
-              // Un resultado solo vale para el texto con el que se obtuvo.
-              setComparison(null);
-              setError(null);
-            }}
+            onChange={(event) => changeReference(event.target.value)}
             placeholder="Ej.: Pérez, M. y López, J. (2021). Redes neuronales en la educación superior. Revista Ciencia y Tecnología, 14(2), 45–60."
             className="rounded-control border border-hairline-strong bg-surface px-4 py-3 text-small text-ink outline-none placeholder:text-muted focus:border-ink"
           />

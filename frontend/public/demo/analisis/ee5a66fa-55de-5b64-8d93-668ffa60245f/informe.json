@@ -1,0 +1,1017 @@
+{
+  "analysis_id": "ee5a66fa-55de-5b64-8d93-668ffa60245f",
+  "document_id": "91172835-d34a-571f-907a-f4e7f318b625",
+  "file_name": "Avance_equipo_C.pdf",
+  "created_at": "2026-12-04T16:32:00Z",
+  "finished_at": "2026-12-04T16:32:02.754000Z",
+  "duration_ms": 2754,
+  "norm": "APA",
+  "engine": "anystyle",
+  "total_references": 5,
+  "index": 60.0,
+  "index_level": "medio",
+  "counts": {
+    "verificada": 3,
+    "discrepancia": 1,
+    "contradiccion": 1,
+    "sin_respaldo": 0,
+    "no_verificable": 0,
+    "error_consulta": 0
+  },
+  "most_different_fields": [
+    {
+      "field": "volumen",
+      "references": 2
+    },
+    {
+      "field": "anio",
+      "references": 1
+    },
+    {
+      "field": "autores",
+      "references": 1
+    },
+    {
+      "field": "contenedor",
+      "references": 1
+    },
+    {
+      "field": "paginas",
+      "references": 1
+    },
+    {
+      "field": "titulo",
+      "references": 1
+    }
+  ],
+  "references": [
+    {
+      "order": 1,
+      "page": 3,
+      "norm": "APA",
+      "text": "Alcaraz Martínez, R. y Massaguer Busqueta, L. (2021). ¿Qué papel juega el diseño gráfico en la accesibilidad web?. grafica, 9(18), 95–104. https://doi.org/10.35564/jmbe.2023.0025",
+      "segments": [
+        {
+          "text": "Alcaraz Martínez, R. y Massaguer Busqueta, L.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2021",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "¿Qué papel juega el diseño gráfico en la accesibilidad web?",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "grafica",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 9(18), 95–104. https://doi.org/10.35564/jmbe.2023.0025",
+          "field": null
+        }
+      ],
+      "verdict": "contradiccion",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "¿Qué papel juega el diseño gráfico en la accesibilidad web?",
+          "official": "Integración de las presentaciones Pecha Kucha en las metodologías ágiles",
+          "matches": false,
+          "similarity": 0.419
+        },
+        {
+          "field": "autores",
+          "given": "Alcaraz Martínez; Massaguer Busqueta",
+          "official": "Aragonés-Jericó; Canales-Ronda",
+          "matches": false,
+          "similarity": 0.0
+        },
+        {
+          "field": "anio",
+          "given": "2021",
+          "official": "2023",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "contenedor",
+          "given": "grafica",
+          "official": "Journal of Management and Business Education",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "volumen",
+          "given": "9",
+          "official": "6",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "paginas",
+          "given": "95–104",
+          "official": "471-487",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.0089,
+          "neutral": 0.1706,
+          "contradiction": 0.8205
+        },
+        {
+          "field": "autores",
+          "entailment": 0.0032,
+          "neutral": 0.0046,
+          "contradiction": 0.9922
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0008,
+          "neutral": 0.0034,
+          "contradiction": 0.9958
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.0815,
+          "neutral": 0.0625,
+          "contradiction": 0.8559
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "OTRA_OBRA",
+          "severity": "critico",
+          "message": "El DOI citado corresponde a otra obra en Crossref.",
+          "field": "doi",
+          "given": "10.35564/jmbe.2023.0025",
+          "official": "Integración de las presentaciones Pecha Kucha en las metodologías ágiles"
+        },
+        {
+          "code": "TITULO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El título no coincide con el registro de Crossref.",
+          "field": "titulo",
+          "given": "¿Qué papel juega el diseño gráfico en la accesibilidad web?",
+          "official": "Integración de las presentaciones Pecha Kucha en las metodologías ágiles"
+        },
+        {
+          "code": "AUTORES_DISTINTOS",
+          "severity": "advertencia",
+          "message": "Uno o más autores citados no figuran en el registro de Crossref.",
+          "field": "autores",
+          "given": "Alcaraz Martínez; Massaguer Busqueta",
+          "official": "Aragonés-Jericó; Canales-Ronda"
+        },
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2021",
+          "official": "2023"
+        },
+        {
+          "code": "CONTENEDOR_DISTINTO",
+          "severity": "advertencia",
+          "message": "La revista, el libro o el congreso no coincide con el registro de Crossref.",
+          "field": "contenedor",
+          "given": "grafica",
+          "official": "Journal of Management and Business Education"
+        },
+        {
+          "code": "VOLUMEN_DISTINTO",
+          "severity": "advertencia",
+          "message": "El volumen no coincide con el registro de Crossref.",
+          "field": "volumen",
+          "given": "9",
+          "official": "6"
+        },
+        {
+          "code": "PAGINAS_DISTINTAS",
+          "severity": "advertencia",
+          "message": "Las páginas no coinciden con el registro de Crossref.",
+          "field": "paginas",
+          "given": "95–104",
+          "official": "471-487"
+        }
+      ],
+      "format_findings": [],
+      "corrected": null
+    },
+    {
+      "order": 2,
+      "page": 3,
+      "norm": "APA",
+      "text": "Bellido Santa María, J. B. (2022). Automatización de pruebas de accesibilidad en la web. Ciencia Latina Revista Científica Multidisciplinar, 6(4), 3671–3688. https://doi.org/10.37811/cl_rcm.v6i4.2878",
+      "segments": [
+        {
+          "text": "Bellido Santa María, J. B.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Automatización de pruebas de accesibilidad en la web",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Ciencia Latina Revista Científica Multidisciplinar",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 6(4), 3671–3688. https://doi.org/10.37811/cl_rcm.v6i4.2878",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Automatización de pruebas de accesibilidad en la web",
+          "official": "Automatización de pruebas de accesibilidad en la web",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Bellido Santa María",
+          "official": "Bellido Santa María",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2022",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9748,
+          "neutral": 0.0157,
+          "contradiction": 0.0095
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9882,
+          "neutral": 0.0094,
+          "contradiction": 0.0024
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9791,
+          "neutral": 0.0173,
+          "contradiction": 0.0036
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9848,
+          "neutral": 0.0122,
+          "contradiction": 0.003
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Bellido Santa María, J. B. (2022). Automatización de pruebas de accesibilidad en la web. Ciencia Latina Revista Científica Multidisciplinar, 6(4), 3671–3688. https://doi.org/10.37811/cl_rcm.v6i4.2878",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Bellido Santa María, J. B.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2022",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Automatización de pruebas de accesibilidad en la web",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Ciencia Latina Revista Científica Multidisciplinar",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "6",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "4",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "3671–3688",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.37811/cl_rcm.v6i4.2878",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 3,
+      "page": 3,
+      "norm": "APA",
+      "text": "García, G., Maldonado Vásquez, A. M. y Morales-Trujillo, M. E. (2021). Eva-Web: una herramienta para evaluar la accesibilidad de sitios web. SAHUARUS. REVISTA ELECTRÓNICA DE MATEMÁTICAS. ISSN: 2448-5365, 8(2), 45–57. https://doi.org/10.36788/sah.v5i2.103",
+      "segments": [
+        {
+          "text": "García, G., Maldonado Vásquez, A. M. y Morales-Trujillo, M. E.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2021",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Eva-Web: una herramienta para evaluar la accesibilidad de sitios web. SAHUARUS. REVISTA ELECTRÓNICA DE MATEMÁTICAS",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "ISSN",
+          "field": "contenedor"
+        },
+        {
+          "text": ": 2448-5365, 8(2), 45–57. https://doi.org/10.36788/sah.v5i2.103",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Eva-Web: una herramienta para evaluar la accesibilidad de sitios web. SAHUARUS. REVISTA ELECTRÓNICA DE MATEMÁTICAS",
+          "official": "Eva-Web: una herramienta para evaluar la accesibilidad de sitios web. SAHUARUS. REVISTA ELECTRÓNICA DE MATEMÁTICAS",
+          "matches": true,
+          "similarity": 0.753
+        },
+        {
+          "field": "autores",
+          "given": "García; Maldonado Vásquez; Morales-Trujillo",
+          "official": "García; Maldonado Vásquez; Morales-Trujillo",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2021",
+          "official": "2021",
+          "matches": true,
+          "similarity": null
+        },
+        {
+          "field": "volumen",
+          "given": "8",
+          "official": "5",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.0221,
+          "neutral": 0.9158,
+          "contradiction": 0.0621
+        },
+        {
+          "field": "autores",
+          "entailment": 0.983,
+          "neutral": 0.0099,
+          "contradiction": 0.007
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9795,
+          "neutral": 0.0174,
+          "contradiction": 0.0031
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.8509,
+          "neutral": 0.0236,
+          "contradiction": 0.1254
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "VOLUMEN_DISTINTO",
+          "severity": "advertencia",
+          "message": "El volumen no coincide con el registro de Crossref.",
+          "field": "volumen",
+          "given": "8",
+          "official": "5"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "García, G., Maldonado Vásquez, A. M. y Morales-Trujillo, M. E. (2021). Eva-Web: una herramienta para evaluar la accesibilidad de sitios web. SAHUARUS. REVISTA ELECTRÓNICA DE MATEMÁTICAS. ISSN: 2448-5365, 5(2), 45–57. https://doi.org/10.36788/sah.v5i2.103",
+        "changed_fields": ["volumen"],
+        "segments": [
+          {
+            "text": "García, G., Maldonado Vásquez, A. M. y Morales-Trujillo, M. E.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2021",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Eva-Web: una herramienta para evaluar la accesibilidad de sitios web",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "SAHUARUS. REVISTA ELECTRÓNICA DE MATEMÁTICAS. ISSN: 2448-5365",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "5",
+            "field": "volumen",
+            "italic": true,
+            "changed": true
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "45–57",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.36788/sah.v5i2.103",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "page": 3,
+      "norm": "APA",
+      "text": "Noriega Armendáriz, R., Balderrama Armendáriz, C. O. y Maldonado Macias, A. A. (2024). Estrategias de accesibilidad web para personas mayores. MADGU. Mundo, Arquitectura, Diseño Gráfico y Urbanismo, 7(13), 71–92. https://doi.org/10.36800/madgu.v7i13.117",
+      "segments": [
+        {
+          "text": "Noriega Armendáriz, R., Balderrama Armendáriz, C. O. y Maldonado Macias, A. A.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Estrategias de accesibilidad web para personas mayores",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "MADGU. Mundo, Arquitectura, Diseño Gráfico y Urbanismo",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 7(13), 71–92. https://doi.org/10.36800/madgu.v7i13.117",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Estrategias de accesibilidad web para personas mayores",
+          "official": "Estrategias de accesibilidad web para personas mayores",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Noriega Armendáriz; Balderrama Armendáriz; Maldonado Macias",
+          "official": "Noriega Armendáriz; Balderrama Armendáriz; Maldonado Macias",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2024",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9837,
+          "neutral": 0.0094,
+          "contradiction": 0.0069
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9891,
+          "neutral": 0.0071,
+          "contradiction": 0.0038
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9821,
+          "neutral": 0.0156,
+          "contradiction": 0.0023
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9862,
+          "neutral": 0.0098,
+          "contradiction": 0.004
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Noriega Armendáriz, R., Balderrama Armendáriz, C. O. y Maldonado Macias, A. A. (2024). Estrategias de accesibilidad web para personas mayores. MADGU. Mundo, Arquitectura, Diseño Gráfico y Urbanismo, 7(13), 71–92. https://doi.org/10.36800/madgu.v7i13.117",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Noriega Armendáriz, R., Balderrama Armendáriz, C. O. y Maldonado Macias, A. A.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2024",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Estrategias de accesibilidad web para personas mayores",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "MADGU. Mundo, Arquitectura, Diseño Gráfico y Urbanismo",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "7",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "13",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "71–92",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.36800/madgu.v7i13.117",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "page": 3,
+      "norm": "APA",
+      "text": "Pagnoni, V. y Mariño, S. I. (2019). Calidad de contenidos en dominios de educación. Evaluación de la Accesibilidad Web mediada por validadores automáticos. EDMETIC, 8(1), 107–127. https://doi.org/10.21071/edmetic.v8i1.10221",
+      "segments": [
+        {
+          "text": "Pagnoni, V. y Mariño, S. I.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2019",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Calidad de contenidos en dominios de educación. Evaluación de la Accesibilidad Web mediada por validadores automáticos",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "EDMETIC",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 8(1), 107–127. https://doi.org/10.21071/edmetic.v8i1.10221",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Calidad de contenidos en dominios de educación. Evaluación de la Accesibilidad Web mediada por validadores automáticos",
+          "official": "Calidad de contenidos en dominios de educación. Evaluación de la Accesibilidad Web mediada por validadores automáticos",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Pagnoni; Mariño",
+          "official": "Pagnoni; Mariño",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2019",
+          "official": "2019",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.978,
+          "neutral": 0.0135,
+          "contradiction": 0.0086
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9896,
+          "neutral": 0.0065,
+          "contradiction": 0.0039
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9836,
+          "neutral": 0.0108,
+          "contradiction": 0.0056
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9866,
+          "neutral": 0.0085,
+          "contradiction": 0.0049
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Pagnoni, V. y Mariño, S. I. (2019). Calidad de contenidos en dominios de educación. Evaluación de la Accesibilidad Web mediada por validadores automáticos. EDMETIC, 8(1), 107–127. https://doi.org/10.21071/edmetic.v8i1.10221",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Pagnoni, V. y Mariño, S. I.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2019",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Calidad de contenidos en dominios de educación. Evaluación de la Accesibilidad Web mediada por validadores automáticos",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "EDMETIC",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "8",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "107–127",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.21071/edmetic.v8i1.10221",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    }
+  ]
+}

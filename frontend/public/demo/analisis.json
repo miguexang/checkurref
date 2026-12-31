@@ -1,0 +1,47 @@
+{
+  "items": [
+    {
+      "analysis_id": "a0b8ab24-dc97-5dd8-90c7-7b3f40d68c78",
+      "document_id": "3c8f889a-d331-59bc-bee7-a5b9cda39bd2",
+      "file_name": "Ensayo_mineria_de_datos.pdf",
+      "created_at": "2026-12-14T15:20:00Z",
+      "status": "completado",
+      "progress": 100,
+      "total_references": 12,
+      "norm": "APA",
+      "index": 45.45,
+      "index_level": "bajo",
+      "error_message": null
+    },
+    {
+      "analysis_id": "9962f88f-f9c2-5226-8f6a-1270d1d7746d",
+      "document_id": "47d47a55-428f-57f6-adb8-9f7c47a60add",
+      "file_name": "Proyecto_riego_IoT.pdf",
+      "created_at": "2026-12-09T18:41:00Z",
+      "status": "completado",
+      "progress": 100,
+      "total_references": 7,
+      "norm": "IEEE",
+      "index": 71.43,
+      "index_level": "medio",
+      "error_message": null
+    },
+    {
+      "analysis_id": "5404ce7d-9f0a-5edd-a950-f66b5186aef2",
+      "document_id": "18305546-a9f7-56ee-aa19-37752e672751",
+      "file_name": "Gamificacion_en_el_aula.pdf",
+      "created_at": "2026-12-02T09:12:00Z",
+      "status": "completado",
+      "progress": 100,
+      "total_references": 8,
+      "norm": "APA",
+      "index": 62.5,
+      "index_level": "medio",
+      "error_message": null
+    }
+  ],
+  "page": 1,
+  "page_size": 20,
+  "total": 3,
+  "total_pages": 1
+}

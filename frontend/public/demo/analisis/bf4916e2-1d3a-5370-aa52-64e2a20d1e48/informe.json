@@ -1,0 +1,895 @@
+{
+  "analysis_id": "bf4916e2-1d3a-5370-aa52-64e2a20d1e48",
+  "document_id": "5c64da06-e059-530e-a1ac-f415f094cccc",
+  "file_name": "Trabajo_final_grupo_5.pdf",
+  "created_at": "2026-12-15T10:05:00Z",
+  "finished_at": "2026-12-15T10:05:05.234000Z",
+  "duration_ms": 5234,
+  "norm": "APA",
+  "engine": "anystyle",
+  "total_references": 6,
+  "index": 16.67,
+  "index_level": "bajo",
+  "counts": {
+    "verificada": 1,
+    "discrepancia": 1,
+    "contradiccion": 2,
+    "sin_respaldo": 2,
+    "no_verificable": 0,
+    "error_consulta": 0
+  },
+  "most_different_fields": [
+    {
+      "field": "anio",
+      "references": 3
+    },
+    {
+      "field": "autores",
+      "references": 2
+    },
+    {
+      "field": "contenedor",
+      "references": 2
+    },
+    {
+      "field": "paginas",
+      "references": 2
+    },
+    {
+      "field": "titulo",
+      "references": 2
+    },
+    {
+      "field": "volumen",
+      "references": 2
+    }
+  ],
+  "references": [
+    {
+      "order": 1,
+      "page": 3,
+      "norm": "APA",
+      "text": "Beller Taboada, W. (2024). Universidad, racionalidad algorítmica y nuevas lógicas: una reflexión crítica sobre la educación superior en la era de la inteligencia artificial. Reencuentro. Análisis de problemas universitarios, 36(88), 13–26. https://doi.org/10.4067/s0718-07052019000300115",
+      "segments": [
+        {
+          "text": "Beller Taboada, W.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Universidad, racionalidad algorítmica y nuevas lógicas: una reflexión crítica sobre la educación superior en la era de la inteligencia artificial",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Reencuentro. Análisis de problemas universitarios",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 36(88), 13–26. https://doi.org/10.4067/s0718-07052019000300115",
+          "field": null
+        }
+      ],
+      "verdict": "contradiccion",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Universidad, racionalidad algorítmica y nuevas lógicas: una reflexión crítica sobre la educación superior en la era de la inteligencia artificial",
+          "official": "Gamificación como estrategia de aprendizaje en la formación de estudiantes de Ingeniería",
+          "matches": false,
+          "similarity": 0.459
+        },
+        {
+          "field": "autores",
+          "given": "Beller Taboada",
+          "official": "Martínez Villalobos; Ríos Herrera",
+          "matches": false,
+          "similarity": 0.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2019",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "contenedor",
+          "given": "Reencuentro. Análisis de problemas universitarios",
+          "official": "Estudios pedagógicos (Valdivia)",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "volumen",
+          "given": "36",
+          "official": "45",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "paginas",
+          "given": "13–26",
+          "official": "115-125",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.0006,
+          "neutral": 0.0021,
+          "contradiction": 0.9973
+        },
+        {
+          "field": "autores",
+          "entailment": 0.0017,
+          "neutral": 0.0017,
+          "contradiction": 0.9966
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0007,
+          "neutral": 0.002,
+          "contradiction": 0.9974
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.0115,
+          "neutral": 0.0127,
+          "contradiction": 0.9758
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "OTRA_OBRA",
+          "severity": "critico",
+          "message": "El DOI citado corresponde a otra obra en Crossref.",
+          "field": "doi",
+          "given": "10.4067/s0718-07052019000300115",
+          "official": "Gamificación como estrategia de aprendizaje en la formación de estudiantes de Ingeniería"
+        },
+        {
+          "code": "TITULO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El título no coincide con el registro de Crossref.",
+          "field": "titulo",
+          "given": "Universidad, racionalidad algorítmica y nuevas lógicas: una reflexión crítica sobre la educación superior en la era de la inteligencia artificial",
+          "official": "Gamificación como estrategia de aprendizaje en la formación de estudiantes de Ingeniería"
+        },
+        {
+          "code": "AUTORES_DISTINTOS",
+          "severity": "advertencia",
+          "message": "Uno o más autores citados no figuran en el registro de Crossref.",
+          "field": "autores",
+          "given": "Beller Taboada",
+          "official": "Martínez Villalobos; Ríos Herrera"
+        },
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2024",
+          "official": "2019"
+        },
+        {
+          "code": "CONTENEDOR_DISTINTO",
+          "severity": "advertencia",
+          "message": "La revista, el libro o el congreso no coincide con el registro de Crossref.",
+          "field": "contenedor",
+          "given": "Reencuentro. Análisis de problemas universitarios",
+          "official": "Estudios pedagógicos (Valdivia)"
+        },
+        {
+          "code": "VOLUMEN_DISTINTO",
+          "severity": "advertencia",
+          "message": "El volumen no coincide con el registro de Crossref.",
+          "field": "volumen",
+          "given": "36",
+          "official": "45"
+        },
+        {
+          "code": "PAGINAS_DISTINTAS",
+          "severity": "advertencia",
+          "message": "Las páginas no coinciden con el registro de Crossref.",
+          "field": "paginas",
+          "given": "13–26",
+          "official": "115-125"
+        }
+      ],
+      "format_findings": [],
+      "corrected": null
+    },
+    {
+      "order": 2,
+      "page": 3,
+      "norm": "APA",
+      "text": "Freire, D. (2023). Ética algorítmica para docentes principiantes. Boletín Andino de Tecnología Educativa, 7(2), 88–97.",
+      "segments": [
+        {
+          "text": "Freire, D.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2023",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Ética algorítmica para docentes principiantes",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Boletín Andino de Tecnología Educativa",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 7(2), 88–97.",
+          "field": null
+        }
+      ],
+      "verdict": "sin_respaldo",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [],
+      "nli": [],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": null
+    },
+    {
+      "order": 3,
+      "page": 3,
+      "norm": "APA",
+      "text": "Rodriguez Acosta, M. A. (2021). La inteligencia artificial en la educación superior. Revista Científica, 32(2), 1–15. https://doi.org/10.54495/rev.cientifica.v32i2.406",
+      "segments": [
+        {
+          "text": "Rodriguez Acosta, M. A.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2021",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "La inteligencia artificial en la educación superior",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Revista Científica",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 32(2), 1–15. https://doi.org/10.54495/rev.cientifica.v32i2.406",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "La inteligencia artificial en la educación superior",
+          "official": "La inteligencia artificial en la educación superior",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Rodriguez Acosta",
+          "official": "Rodriguez Acosta",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2021",
+          "official": "2025",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9585,
+          "neutral": 0.0181,
+          "contradiction": 0.0235
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9907,
+          "neutral": 0.0067,
+          "contradiction": 0.0027
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0009,
+          "neutral": 0.0035,
+          "contradiction": 0.9956
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9837,
+          "neutral": 0.0122,
+          "contradiction": 0.0041
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2021",
+          "official": "2025"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Rodriguez Acosta, M. A. (2025). La inteligencia artificial en la educación superior. Revista Científica, 32(2), 1–15. https://doi.org/10.54495/rev.cientifica.v32i2.406",
+        "changed_fields": ["anio"],
+        "segments": [
+          {
+            "text": "Rodriguez Acosta, M. A.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2025",
+            "field": "anio",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "La inteligencia artificial en la educación superior",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista Científica",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "32",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1–15",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.54495/rev.cientifica.v32i2.406",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "page": 3,
+      "norm": "APA",
+      "text": "Sandoval, H. y Ibarra, N. (2024). Tutores conversacionales y pensamiento crítico: evidencia en cinco facultades. Revista Nexo Universitario, 11(1), 40–63.",
+      "segments": [
+        {
+          "text": "Sandoval, H. y Ibarra, N.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Tutores conversacionales y pensamiento crítico: evidencia en cinco facultades",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Revista Nexo Universitario",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 11(1), 40–63.",
+          "field": null
+        }
+      ],
+      "verdict": "sin_respaldo",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [],
+      "nli": [],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": null
+    },
+    {
+      "order": 5,
+      "page": 3,
+      "norm": "APA",
+      "text": "Suarez Gomez, J. (2024). El futuro de la educación superior. Una mirada desde la inteligencia artificial. Fedumar Pedagogía y Educación, 10(1), 109–117. https://doi.org/10.31948/rev.fedumar10-1.art-10",
+      "segments": [
+        {
+          "text": "Suarez Gomez, J.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "El futuro de la educación superior. Una mirada desde la inteligencia artificial",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Fedumar Pedagogía y Educación",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 10(1), 109–117. https://doi.org/10.31948/rev.fedumar10-1.art-10",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "El futuro de la educación superior. Una mirada desde la inteligencia artificial",
+          "official": "El futuro de la educación superior. Una mirada desde la inteligencia artificial",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Suarez Gomez",
+          "official": "Suarez Gomez",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2024",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.984,
+          "neutral": 0.0106,
+          "contradiction": 0.0054
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9852,
+          "neutral": 0.0095,
+          "contradiction": 0.0053
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9839,
+          "neutral": 0.0135,
+          "contradiction": 0.0026
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9848,
+          "neutral": 0.0124,
+          "contradiction": 0.0028
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Suarez Gomez, J. (2024). El futuro de la educación superior. Una mirada desde la inteligencia artificial. Fedumar Pedagogía y Educación, 10(1), 109–117. https://doi.org/10.31948/rev.fedumar10-1.art-10",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Suarez Gomez, J.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2024",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "El futuro de la educación superior. Una mirada desde la inteligencia artificial",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Fedumar Pedagogía y Educación",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "10",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "109–117",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.31948/rev.fedumar10-1.art-10",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 6,
+      "page": 3,
+      "norm": "APA",
+      "text": "Sánchez Osorio, I. A. (2023). Inteligencia Artificial en la Educación Superior: Un Análisis Bibliométrico. Revista Educación Superior y Sociedad (ESS), 35(2), 156– 173. https://doi.org/10.26871/killkana_tecnica.v3i2.533",
+      "segments": [
+        {
+          "text": "Sánchez Osorio, I. A.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2023",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Inteligencia Artificial en la Educación Superior: Un Análisis Bibliométrico",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Revista Educación Superior y Sociedad (ESS",
+          "field": "contenedor"
+        },
+        {
+          "text": "), 35(2), 156– 173. https://doi.org/10.26871/killkana_tecnica.v3i2.533",
+          "field": null
+        }
+      ],
+      "verdict": "contradiccion",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Inteligencia Artificial en la Educación Superior: Un Análisis Bibliométrico",
+          "official": "La perfecta combinación de la internet de las cosas y la agricultura de precisión",
+          "matches": false,
+          "similarity": 0.387
+        },
+        {
+          "field": "autores",
+          "given": "Sánchez Osorio",
+          "official": "Espinoza-Garcia; Álvarez-Martínez; Chora-García",
+          "matches": false,
+          "similarity": 0.0
+        },
+        {
+          "field": "anio",
+          "given": "2023",
+          "official": "2019",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "contenedor",
+          "given": "Revista Educación Superior y Sociedad (ESS",
+          "official": "Killkana Técnica",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "volumen",
+          "given": "35",
+          "official": "3",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "paginas",
+          "given": "156– 173",
+          "official": "31-38",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.0006,
+          "neutral": 0.0039,
+          "contradiction": 0.9955
+        },
+        {
+          "field": "autores",
+          "entailment": 0.0023,
+          "neutral": 0.0017,
+          "contradiction": 0.996
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0006,
+          "neutral": 0.0017,
+          "contradiction": 0.9977
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.0439,
+          "neutral": 0.0999,
+          "contradiction": 0.8562
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "OTRA_OBRA",
+          "severity": "critico",
+          "message": "El DOI citado corresponde a otra obra en Crossref.",
+          "field": "doi",
+          "given": "10.26871/killkana_tecnica.v3i2.533",
+          "official": "La perfecta combinación de la internet de las cosas y la agricultura de precisión"
+        },
+        {
+          "code": "TITULO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El título no coincide con el registro de Crossref.",
+          "field": "titulo",
+          "given": "Inteligencia Artificial en la Educación Superior: Un Análisis Bibliométrico",
+          "official": "La perfecta combinación de la internet de las cosas y la agricultura de precisión"
+        },
+        {
+          "code": "AUTORES_DISTINTOS",
+          "severity": "advertencia",
+          "message": "Uno o más autores citados no figuran en el registro de Crossref.",
+          "field": "autores",
+          "given": "Sánchez Osorio",
+          "official": "Espinoza-Garcia; Álvarez-Martínez; Chora-García"
+        },
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2023",
+          "official": "2019"
+        },
+        {
+          "code": "CONTENEDOR_DISTINTO",
+          "severity": "advertencia",
+          "message": "La revista, el libro o el congreso no coincide con el registro de Crossref.",
+          "field": "contenedor",
+          "given": "Revista Educación Superior y Sociedad (ESS",
+          "official": "Killkana Técnica"
+        },
+        {
+          "code": "VOLUMEN_DISTINTO",
+          "severity": "advertencia",
+          "message": "El volumen no coincide con el registro de Crossref.",
+          "field": "volumen",
+          "given": "35",
+          "official": "3"
+        },
+        {
+          "code": "PAGINAS_DISTINTAS",
+          "severity": "advertencia",
+          "message": "Las páginas no coinciden con el registro de Crossref.",
+          "field": "paginas",
+          "given": "156– 173",
+          "official": "31-38"
+        }
+      ],
+      "format_findings": [
+        {
+          "code": "APA_ORDEN_ALFABETICO",
+          "severity": "advertencia",
+          "message": "En APA 7, la lista se ordena alfabéticamente por el apellido del primer autor.",
+          "field": null,
+          "given": "Sánchez Osorio aparece después de Suarez Gomez",
+          "official": "Sánchez Osorio antes de Suarez Gomez"
+        }
+      ],
+      "corrected": null
+    }
+  ]
+}

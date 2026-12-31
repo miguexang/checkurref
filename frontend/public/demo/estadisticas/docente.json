@@ -1,0 +1,15 @@
+{
+  "role": "docente",
+  "batches": 2,
+  "works": 8,
+  "references": 47,
+  "counts": {
+    "verificada": 28,
+    "discrepancia": 11,
+    "contradiccion": 4,
+    "sin_respaldo": 3,
+    "no_verificable": 1,
+    "error_consulta": 0
+  },
+  "high_risk_works": 4
+}
