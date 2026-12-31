@@ -1,3 +1,5 @@
+import { DEMO_UNAVAILABLE } from "@/shared/demo/api";
+import { isDemo } from "@/shared/demo/mode";
 import { SESSION_TIMEOUT_MS, withTimeout } from "@/shared/lib/api-client";
 import { getApiUrl } from "@/shared/lib/env";
 import { createSupabaseBrowserClient } from "@/shared/lib/supabase/client";
@@ -77,6 +79,8 @@ export async function uploadPdf(
   file: File,
   onSlow: () => void,
 ): Promise<UploadOutcome> {
+  if (isDemo()) return { kind: "error", message: DEMO_UNAVAILABLE, rejected: true };
+
   const controller = new AbortController();
   const slowTimer = setTimeout(onSlow, SLOW_UPLOAD_MS);
   const abortTimer = setTimeout(() => controller.abort(), UPLOAD_TIMEOUT_MS);

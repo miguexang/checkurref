@@ -1,0 +1,19 @@
+{
+  "role": "admin",
+  "users": {
+    "todos": 12,
+    "estudiante": 9,
+    "docente": 2,
+    "admin": 1
+  },
+  "documents": 12,
+  "references": 74,
+  "counts": {
+    "verificada": 43,
+    "discrepancia": 18,
+    "contradiccion": 6,
+    "sin_respaldo": 5,
+    "no_verificable": 2,
+    "error_consulta": 0
+  }
+}

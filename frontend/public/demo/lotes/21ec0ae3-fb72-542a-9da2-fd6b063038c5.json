@@ -1,0 +1,96 @@
+{
+  "id": "21ec0ae3-fb72-542a-9da2-fd6b063038c5",
+  "name": "Seguridad Informática · Primer avance",
+  "period": "2026-2S",
+  "created_at": "2026-12-04T16:29:00Z",
+  "total_works": 3,
+  "finished": 3,
+  "in_progress": 0,
+  "failed": 0,
+  "high_risk": 1,
+  "references": 15,
+  "counts": {
+    "verificada": 11,
+    "discrepancia": 3,
+    "contradiccion": 1,
+    "sin_respaldo": 0,
+    "no_verificable": 0,
+    "error_consulta": 0
+  },
+  "most_different_fields": [
+    {
+      "field": "anio",
+      "references": 2
+    },
+    {
+      "field": "titulo",
+      "references": 2
+    },
+    {
+      "field": "volumen",
+      "references": 2
+    },
+    {
+      "field": "autores",
+      "references": 1
+    },
+    {
+      "field": "contenedor",
+      "references": 1
+    },
+    {
+      "field": "paginas",
+      "references": 1
+    }
+  ],
+  "works": [
+    {
+      "analysis_id": "4de4c14c-896d-5400-9af3-c4e34e4d0ae3",
+      "document_id": "a07848e7-3420-5295-bce6-15f5351fd534",
+      "file_name": "Avance_equipo_A.pdf",
+      "authors": ["Sofía Granda Molina", "Joaquín Paredes Silva"],
+      "created_at": "2026-12-04T16:30:00Z",
+      "status": "completado",
+      "progress": 100,
+      "total_references": 5,
+      "norm": "APA",
+      "index": 80.0,
+      "contradictions": 0,
+      "alerts": 1,
+      "risk": "medio",
+      "error_message": null
+    },
+    {
+      "analysis_id": "38c057f0-b05a-5020-bf6e-0f98caba0b9c",
+      "document_id": "69b11951-9166-5e73-80f7-aa4f0170087e",
+      "file_name": "Avance_equipo_B.pdf",
+      "authors": ["Renata Cifuentes Oña"],
+      "created_at": "2026-12-04T16:31:00Z",
+      "status": "completado",
+      "progress": 100,
+      "total_references": 5,
+      "norm": "IEEE",
+      "index": 80.0,
+      "contradictions": 0,
+      "alerts": 1,
+      "risk": "medio",
+      "error_message": null
+    },
+    {
+      "analysis_id": "ee5a66fa-55de-5b64-8d93-668ffa60245f",
+      "document_id": "91172835-d34a-571f-907a-f4e7f318b625",
+      "file_name": "Avance_equipo_C.pdf",
+      "authors": ["Martín Useche Bravo", "Daniela Rosero Paz"],
+      "created_at": "2026-12-04T16:32:00Z",
+      "status": "completado",
+      "progress": 100,
+      "total_references": 5,
+      "norm": "APA",
+      "index": 60.0,
+      "contradictions": 1,
+      "alerts": 2,
+      "risk": "alto",
+      "error_message": null
+    }
+  ]
+}

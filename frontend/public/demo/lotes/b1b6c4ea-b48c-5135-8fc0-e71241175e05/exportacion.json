@@ -1,0 +1,244 @@
+{
+  "name": "Ingeniería de Software II · Trabajo final",
+  "works": [
+    {
+      "file_name": "Trabajo_final_grupo_1.pdf",
+      "authors": ["Camila Ordóñez Rivas", "Diego Salvatierra Peña"],
+      "status": "completado",
+      "error_message": null,
+      "references": [
+        {
+          "order": 1,
+          "text": "Guzmán Preciado, J. C., Ramírez Ozua, W. P., Martínez Ramírez, Y. y Ramírez Noriega, A. (2025). Adopción de metodologías ágiles en estudiantes de Ingeniería de Software. BUIYYA TIERRA, 2(4), 88–100. https://doi.org/10.62457/y91ms932",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 2,
+          "text": "Merchán-Narváez, N. J., Palma-Peralta, E. E. y Poma-Japón, D. X. (2024). Comparación de metodologías ágiles para el desarrollo de software. MQRInvestigar, 8(1), 5052–5074. https://doi.org/10.56048/mqr20225.8.1.2024.5052-5074",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 3,
+          "text": "Quitian Monroy, J. S., Martínez Padua, J. V. y Castiblanco Jiménez, I. A. (2022). Caracterización y comparación de metodologías ágiles y tradicionales de desarrollo de producto. Ciencia e Ingeniería Neogranadina, 32(2), 9–26. https://doi.org/10.18359/rcin.5168",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 4,
+          "text": "Ulloa-Ulloa, D. y Baquero-Valladares, M. (2025). Metodologías ágiles: Scrum para la innovación en los procesos crediticios. 593 Digital Publisher CEIT, 10(3), 1612– 1627.",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 5,
+          "text": "Valderrama Herrera, G. G. y Herrera Quispe, J. A. (2024). Un Marco de Trabajo para el Desarrollo de Software Web Seguro con Metodologías Ágiles. Revista peruana de computación y sistemas, 6(1), 47–60. https://doi.org/10.15381/rpcs.v6i1.27402",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 6,
+          "text": "Zumba, J. P. (2018). Evolución de las Metodologías y Modelos utilizados en el Desarrollo de Software. INNOVA Research Journal, 3(10), 20–33. https://doi.org/10.33890/innova.v3.n10.2018.651",
+          "verdict": "verificada",
+          "different_fields": []
+        }
+      ]
+    },
+    {
+      "file_name": "Trabajo_final_grupo_2.pdf",
+      "authors": ["Lucía Benavides Mora", "Tomás Echeverría Luna"],
+      "status": "completado",
+      "error_message": null,
+      "references": [
+        {
+          "order": 1,
+          "text": "Carvajal, C. M. (2020). Evaluación de accesibilidad web de las universidades chilenas. Formación universitaria, 13(5), 69–76. https://doi.org/10.4067/s0718-50062020000500069",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 2,
+          "text": "Castellanos, P. N. (2020). Accesibilidad Digital para páginas web universitarias del Ecuador. ComHumanitas: revista científica de comunicación, 14(2), 127–154. https://doi.org/10.31207/rch.v14i2.408",
+          "verdict": "discrepancia",
+          "different_fields": ["anio"]
+        },
+        {
+          "order": 3,
+          "text": "Chiriboga Casanova, W., Medina Medina, N. y Paderewski Rodriguez, P. (2024). Análisis de accesibilidad en los sitios web de las universidades ecuatorianas. Revista InGenio, 7(2), 137–157. https://doi.org/10.30827/eticanet.v2i18.11891",
+          "verdict": "contradiccion",
+          "different_fields": ["titulo", "autores", "anio", "contenedor", "volumen", "paginas"]
+        },
+        {
+          "order": 4,
+          "text": "Cortés Fandiño, J. E. y Solano Salinas, R. (2022). Accesibilidad en los sitios web de las entidades públicas colombianas. Revista Española de Discapacidad, 10(1), 147– 183. https://doi.org/10.5569/2340-5104.10.01.07",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 5,
+          "text": "Escobar, D. A., Montoya, J. A. y Moncada, C. A. (2019). Estudio de la Localización Espacial de Universidades mediante un Análisis de Accesibilidad Geográfica. El Caso de Manizales y Villamaría, en Colombia. Información tecnológica, 41(6), 325–336. https://doi.org/10.4067/s0718-07642019000600325",
+          "verdict": "discrepancia",
+          "different_fields": ["volumen"]
+        },
+        {
+          "order": 6,
+          "text": "Larrea, B. y Valverde, L. (2019). Análisis de la accesibilidad de los portales web de las instituciones educativas en la ciudad de Cuenca, Ecuador. Cátedra, 2(2), 55–75. https://doi.org/10.29166/catedra.v2i2.1646",
+          "verdict": "discrepancia",
+          "different_fields": ["autores"]
+        },
+        {
+          "order": 7,
+          "text": "Pazmiño, R. (2023). Lectores de pantalla y trámites en línea: un diagnóstico inédito. Revista Interfaz Abierta, 2(3), 5–19.",
+          "verdict": "sin_respaldo",
+          "different_fields": []
+        }
+      ]
+    },
+    {
+      "file_name": "Trabajo_final_grupo_3.pdf",
+      "authors": ["Andrea Figueroa Solís"],
+      "status": "completado",
+      "error_message": null,
+      "references": [
+        {
+          "order": 1,
+          "text": "Casquete Baidal, N. E., Mejía Flores, O. G. y Alvarado Barrera, L. F. (2022). El comercio exterior y la nueva tendencia del comercio electrónico internacional. AlfaPublicaciones, 4(1.1), 473–484. https://doi.org/10.33262/ap.v4i1.1.175",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 2,
+          "text": "Corrales-Liévano, J. D., Ruiz-Medina, C. J. y Angulo-Camargo, M. F. (2019). Evaluación de impacto del comercio electrónico en las ventas de las pymes en colombia: un análisis econométrico. Clío América, 13(26), 328–339. https://doi.org/10.21676/23897848.3558",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 3,
+          "text": "González-Rodríguez, V. y Pacheco-Jaramillo, A. (2022). Posicionamiento web de empresas de comercio electrónico en el Ecuador 2021. 593 Digital Publisher CEIT, 7(5-2), 50–60. https://doi.org/10.33386/593dp.2022.5-2.1402",
+          "verdict": "discrepancia",
+          "different_fields": ["titulo"]
+        },
+        {
+          "order": 4,
+          "text": "Hernández Mendoza, S. L., Hernández Mendoza, J. M. y Guzmán, E. O. (2018). Comercio electrónico como herramienta complementaria en las pymes en México. Etic@net. Revista científica electrónica de Educación y Comunicación en la Sociedad del Conocimiento, 18(2), 245–273. https://doi.org/10.30827/eticanet.v2i18.11891",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 5,
+          "text": "Izaguirre, J. y Rangel, E. (2024). Incidencia de la Transformación Digital en las Estrategias de Comercio Electrónico de las PYMES en Guayaquil. REVISTA EDUSER, 12(1), 19–28. https://doi.org/10.18050/eduser.v12n1a3",
+          "verdict": "discrepancia",
+          "different_fields": ["anio"]
+        },
+        {
+          "order": 6,
+          "text": "Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos. (2002). Registro Oficial Suplemento 557, Congreso Nacional del Ecuador.",
+          "verdict": "no_verificable",
+          "different_fields": []
+        },
+        {
+          "order": 7,
+          "text": "Quispe Fernández, G. M., Arellano Cepeda, O. E., Rodríguez, E. A. y Cruz Parra, J. F. (2023). La rentabilidad y el comercio electrónico en las PYMES en el Ecuador. Caso emprendimientos en empresas de alimentos y bebidas. Ciencia Digital, 12(2), 82–94. https://doi.org/10.33262/cienciadigital.v7i2.2541",
+          "verdict": "discrepancia",
+          "different_fields": ["volumen"]
+        }
+      ]
+    },
+    {
+      "file_name": "Trabajo_final_grupo_4.pdf",
+      "authors": ["Bruno Carrasco Vela", "Emilia Navas Toro"],
+      "status": "completado",
+      "error_message": null,
+      "references": [
+        {
+          "order": 1,
+          "text": "[1] M. F. Estupiñán, C. Dussan, F. Rojas y J. González, “Telemedicina en cáncer: nuevas alternativas,” Investigaciones en Seguridad Social y Salud, vol. 21, no. 1, pp. 32–44, 2019, doi: 10.56085/20277970.15.",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 2,
+          "text": "[2] S. Villarroel y S. Medina, “Telemedicina en Chile: uso, desarrollo y controversias en una red de salud pública del sur del país,” Revista Chilena de Salud Pública, vol. 26, no. 1, pp. 48–57, 2022, doi: 10.5354/0719-5281.2022.69151.",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 3,
+          "text": "[3] S. Abente, P. Galvan y C. A. Arbo, “Telemedicina aplicada a la epilepsia,” Revista de salud publica del Paraguay, vol. 13, no. 2, pp. 29–33, 2023, doi: 10.18004/rspp.2023.agost.06.",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 4,
+          "text": "[4] E. I. Badell Madrid, C. E. Hernández Rivero y F. Cárdenas Rojas, “Telemedicina como herramienta de apoyo a la lactancia: Telelactancia,” Revista de Salud Pública, vol. 25, no. 1, pp. 1–8, 2021, doi: 10.15446/rsap.v25n1.104258.",
+          "verdict": "discrepancia",
+          "different_fields": ["anio"]
+        },
+        {
+          "order": 5,
+          "text": "[5] A. Zamora-Ilarionov y E. Galán-Rodas, “Funcionalidades organizacionales esenciales para la adopción de la telemedicina en la práctica clínica,” Revista Hispanoamericana de Ciencias de la Salud, vol. 8, no. 2, pp. 41–43, 2022, doi:10.56239/rhcs.2022.82.546.",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 6,
+          "text": "[6] S. Sevilla-Fuentes y M. L. Hernández Medel, “Telemedicina y humanización de la atención médica en la pandemia Covid-19,” Salud Pública de México, vol. 62, no. 5, sep-oct, pp. 459–461, 2020.",
+          "verdict": "verificada",
+          "different_fields": []
+        }
+      ]
+    },
+    {
+      "file_name": "Trabajo_final_grupo_5.pdf",
+      "authors": ["Nicolás Andrade Ruano", "Paula Yépez Cueva"],
+      "status": "completado",
+      "error_message": null,
+      "references": [
+        {
+          "order": 1,
+          "text": "Beller Taboada, W. (2024). Universidad, racionalidad algorítmica y nuevas lógicas: una reflexión crítica sobre la educación superior en la era de la inteligencia artificial. Reencuentro. Análisis de problemas universitarios, 36(88), 13–26. https://doi.org/10.4067/s0718-07052019000300115",
+          "verdict": "contradiccion",
+          "different_fields": ["titulo", "autores", "anio", "contenedor", "volumen", "paginas"]
+        },
+        {
+          "order": 2,
+          "text": "Freire, D. (2023). Ética algorítmica para docentes principiantes. Boletín Andino de Tecnología Educativa, 7(2), 88–97.",
+          "verdict": "sin_respaldo",
+          "different_fields": []
+        },
+        {
+          "order": 3,
+          "text": "Rodriguez Acosta, M. A. (2021). La inteligencia artificial en la educación superior. Revista Científica, 32(2), 1–15. https://doi.org/10.54495/rev.cientifica.v32i2.406",
+          "verdict": "discrepancia",
+          "different_fields": ["anio"]
+        },
+        {
+          "order": 4,
+          "text": "Sandoval, H. y Ibarra, N. (2024). Tutores conversacionales y pensamiento crítico: evidencia en cinco facultades. Revista Nexo Universitario, 11(1), 40–63.",
+          "verdict": "sin_respaldo",
+          "different_fields": []
+        },
+        {
+          "order": 5,
+          "text": "Suarez Gomez, J. (2024). El futuro de la educación superior. Una mirada desde la inteligencia artificial. Fedumar Pedagogía y Educación, 10(1), 109–117. https://doi.org/10.31948/rev.fedumar10-1.art-10",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 6,
+          "text": "Sánchez Osorio, I. A. (2023). Inteligencia Artificial en la Educación Superior: Un Análisis Bibliométrico. Revista Educación Superior y Sociedad (ESS), 35(2), 156– 173. https://doi.org/10.26871/killkana_tecnica.v3i2.533",
+          "verdict": "contradiccion",
+          "different_fields": ["titulo", "autores", "anio", "contenedor", "volumen", "paginas"]
+        }
+      ]
+    },
+    {
+      "file_name": "Trabajo_final_grupo_6.pdf",
+      "authors": [],
+      "status": "error",
+      "error_message": "El PDF no tiene texto seleccionable (parece escaneado). Expórtalo desde Word o el editor original para que se pueda leer.",
+      "references": []
+    }
+  ]
+}

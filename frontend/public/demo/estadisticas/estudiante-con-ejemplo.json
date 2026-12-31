@@ -1,0 +1,15 @@
+{
+  "role": "estudiante",
+  "works": 3,
+  "references": 27,
+  "average_index": 59.79333333333333,
+  "counts": {
+    "verificada": 15,
+    "discrepancia": 7,
+    "contradiccion": 2,
+    "sin_respaldo": 2,
+    "no_verificable": 1,
+    "error_consulta": 0
+  },
+  "most_different_field": "anio"
+}

@@ -1,0 +1,1277 @@
+{
+  "analysis_id": "c6f80ae0-76c7-5536-a663-7b534ace0d15",
+  "document_id": "8fb0458f-5285-5a63-9abd-b2b3fb7de845",
+  "file_name": "Trabajo_final_grupo_2.pdf",
+  "created_at": "2026-12-15T10:03:00Z",
+  "finished_at": "2026-12-15T10:03:04.868000Z",
+  "duration_ms": 4868,
+  "norm": "APA",
+  "engine": "anystyle",
+  "total_references": 7,
+  "index": 28.57,
+  "index_level": "bajo",
+  "counts": {
+    "verificada": 2,
+    "discrepancia": 3,
+    "contradiccion": 1,
+    "sin_respaldo": 1,
+    "no_verificable": 0,
+    "error_consulta": 0
+  },
+  "most_different_fields": [
+    {
+      "field": "anio",
+      "references": 2
+    },
+    {
+      "field": "autores",
+      "references": 2
+    },
+    {
+      "field": "volumen",
+      "references": 2
+    },
+    {
+      "field": "contenedor",
+      "references": 1
+    },
+    {
+      "field": "paginas",
+      "references": 1
+    },
+    {
+      "field": "titulo",
+      "references": 1
+    }
+  ],
+  "references": [
+    {
+      "order": 1,
+      "page": 3,
+      "norm": "APA",
+      "text": "Carvajal, C. M. (2020). Evaluación de accesibilidad web de las universidades chilenas. Formación universitaria, 13(5), 69–76. https://doi.org/10.4067/s0718-50062020000500069",
+      "segments": [
+        {
+          "text": "Carvajal, C. M.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2020",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Evaluación de accesibilidad web de las universidades chilenas",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Formación universitaria",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 13(5), 69–76. https://doi.org/10.4067/s0718-50062020000500069",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Evaluación de accesibilidad web de las universidades chilenas",
+          "official": "Evaluación de accesibilidad web de las universidades chilenas",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Carvajal",
+          "official": "Carvajal",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2020",
+          "official": "2020",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9732,
+          "neutral": 0.0149,
+          "contradiction": 0.0119
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9903,
+          "neutral": 0.0062,
+          "contradiction": 0.0035
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9845,
+          "neutral": 0.012,
+          "contradiction": 0.0034
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9891,
+          "neutral": 0.0085,
+          "contradiction": 0.0024
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Carvajal, C. M. (2020). Evaluación de accesibilidad web de las universidades chilenas. Formación universitaria, 13(5), 69–76. https://doi.org/10.4067/s0718-50062020000500069",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Carvajal, C. M.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2020",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Evaluación de accesibilidad web de las universidades chilenas",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Formación universitaria",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "13",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "5",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "69–76",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.4067/s0718-50062020000500069",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 2,
+      "page": 3,
+      "norm": "APA",
+      "text": "Castellanos, P. N. (2020). Accesibilidad Digital para páginas web universitarias del Ecuador. ComHumanitas: revista científica de comunicación, 14(2), 127–154. https://doi.org/10.31207/rch.v14i2.408",
+      "segments": [
+        {
+          "text": "Castellanos, P. N.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2020",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Accesibilidad Digital para páginas web universitarias del Ecuador",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "ComHumanitas: revista científica de comunicación",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 14(2), 127–154. https://doi.org/10.31207/rch.v14i2.408",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Accesibilidad Digital para páginas web universitarias del Ecuador",
+          "official": "Accesibilidad Digital para páginas web universitarias del Ecuador",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Castellanos",
+          "official": "Castellanos",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2020",
+          "official": "2023",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9831,
+          "neutral": 0.0107,
+          "contradiction": 0.0061
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9904,
+          "neutral": 0.0072,
+          "contradiction": 0.0024
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0008,
+          "neutral": 0.0023,
+          "contradiction": 0.997
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9857,
+          "neutral": 0.0103,
+          "contradiction": 0.004
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2020",
+          "official": "2023"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Castellanos, P. N. (2023). Accesibilidad Digital para páginas web universitarias del Ecuador. ComHumanitas: revista científica de comunicación, 14(2), 127–154. https://doi.org/10.31207/rch.v14i2.408",
+        "changed_fields": ["anio"],
+        "segments": [
+          {
+            "text": "Castellanos, P. N.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2023",
+            "field": "anio",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Accesibilidad Digital para páginas web universitarias del Ecuador",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "ComHumanitas: revista científica de comunicación",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "14",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "127–154",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.31207/rch.v14i2.408",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 3,
+      "page": 3,
+      "norm": "APA",
+      "text": "Chiriboga Casanova, W., Medina Medina, N. y Paderewski Rodriguez, P. (2024). Análisis de accesibilidad en los sitios web de las universidades ecuatorianas. Revista InGenio, 7(2), 137–157. https://doi.org/10.30827/eticanet.v2i18.11891",
+      "segments": [
+        {
+          "text": "Chiriboga Casanova, W., Medina Medina, N. y Paderewski Rodriguez, P.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Análisis de accesibilidad en los sitios web de las universidades ecuatorianas",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Revista InGenio",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 7(2), 137–157. https://doi.org/10.30827/eticanet.v2i18.11891",
+          "field": null
+        }
+      ],
+      "verdict": "contradiccion",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Análisis de accesibilidad en los sitios web de las universidades ecuatorianas",
+          "official": "Comercio electrónico como herramienta complementaria en las pymes en México",
+          "matches": false,
+          "similarity": 0.355
+        },
+        {
+          "field": "autores",
+          "given": "Chiriboga Casanova; Medina Medina; Paderewski Rodriguez",
+          "official": "Hernández Mendoza; Hernández Mendoza; Guzmán",
+          "matches": false,
+          "similarity": 0.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2018",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "contenedor",
+          "given": "Revista InGenio",
+          "official": "Etic@net. Revista científica electrónica de Educación y Comunicación en la Sociedad del Conocimiento",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "volumen",
+          "given": "7",
+          "official": "18",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "paginas",
+          "given": "137–157",
+          "official": "245-273",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.0017,
+          "neutral": 0.0195,
+          "contradiction": 0.9788
+        },
+        {
+          "field": "autores",
+          "entailment": 0.0008,
+          "neutral": 0.0015,
+          "contradiction": 0.9977
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0006,
+          "neutral": 0.0027,
+          "contradiction": 0.9967
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.0037,
+          "neutral": 0.0025,
+          "contradiction": 0.9939
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "OTRA_OBRA",
+          "severity": "critico",
+          "message": "El DOI citado corresponde a otra obra en Crossref.",
+          "field": "doi",
+          "given": "10.30827/eticanet.v2i18.11891",
+          "official": "Comercio electrónico como herramienta complementaria en las pymes en México"
+        },
+        {
+          "code": "TITULO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El título no coincide con el registro de Crossref.",
+          "field": "titulo",
+          "given": "Análisis de accesibilidad en los sitios web de las universidades ecuatorianas",
+          "official": "Comercio electrónico como herramienta complementaria en las pymes en México"
+        },
+        {
+          "code": "AUTORES_DISTINTOS",
+          "severity": "advertencia",
+          "message": "Uno o más autores citados no figuran en el registro de Crossref.",
+          "field": "autores",
+          "given": "Chiriboga Casanova; Medina Medina; Paderewski Rodriguez",
+          "official": "Hernández Mendoza; Hernández Mendoza; Guzmán"
+        },
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2024",
+          "official": "2018"
+        },
+        {
+          "code": "CONTENEDOR_DISTINTO",
+          "severity": "advertencia",
+          "message": "La revista, el libro o el congreso no coincide con el registro de Crossref.",
+          "field": "contenedor",
+          "given": "Revista InGenio",
+          "official": "Etic@net. Revista científica electrónica de Educación y Comunicación en la Sociedad del Conocimiento"
+        },
+        {
+          "code": "VOLUMEN_DISTINTO",
+          "severity": "advertencia",
+          "message": "El volumen no coincide con el registro de Crossref.",
+          "field": "volumen",
+          "given": "7",
+          "official": "18"
+        },
+        {
+          "code": "PAGINAS_DISTINTAS",
+          "severity": "advertencia",
+          "message": "Las páginas no coinciden con el registro de Crossref.",
+          "field": "paginas",
+          "given": "137–157",
+          "official": "245-273"
+        }
+      ],
+      "format_findings": [],
+      "corrected": null
+    },
+    {
+      "order": 4,
+      "page": 3,
+      "norm": "APA",
+      "text": "Cortés Fandiño, J. E. y Solano Salinas, R. (2022). Accesibilidad en los sitios web de las entidades públicas colombianas. Revista Española de Discapacidad, 10(1), 147– 183. https://doi.org/10.5569/2340-5104.10.01.07",
+      "segments": [
+        {
+          "text": "Cortés Fandiño, J. E. y Solano Salinas, R.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Accesibilidad en los sitios web de las entidades públicas colombianas",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Revista Española de Discapacidad",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 10(1), 147– 183. https://doi.org/10.5569/2340-5104.10.01.07",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Accesibilidad en los sitios web de las entidades públicas colombianas",
+          "official": "Accesibilidad en los sitios web de las entidades públicas colombianas",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Cortés Fandiño; Solano Salinas",
+          "official": "Cortés Fandiño; Solano Salinas",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2022",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9545,
+          "neutral": 0.0255,
+          "contradiction": 0.02
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9878,
+          "neutral": 0.0085,
+          "contradiction": 0.0037
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9626,
+          "neutral": 0.0306,
+          "contradiction": 0.0068
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9854,
+          "neutral": 0.0112,
+          "contradiction": 0.0034
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Cortés Fandiño, J. E. y Solano Salinas, R. (2022). Accesibilidad en los sitios web de las entidades públicas colombianas. Revista Española de Discapacidad, 10(1), 147–183. https://doi.org/10.5569/2340-5104.10.01.07",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Cortés Fandiño, J. E. y Solano Salinas, R.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2022",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Accesibilidad en los sitios web de las entidades públicas colombianas",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista Española de Discapacidad",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "10",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "147–183",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.5569/2340-5104.10.01.07",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "page": 3,
+      "norm": "APA",
+      "text": "Escobar, D. A., Montoya, J. A. y Moncada, C. A. (2019). Estudio de la Localización Espacial de Universidades mediante un Análisis de Accesibilidad Geográfica. El Caso de Manizales y Villamaría, en Colombia. Información tecnológica, 41(6), 325–336. https://doi.org/10.4067/s0718-07642019000600325",
+      "segments": [
+        {
+          "text": "Escobar, D. A., Montoya, J. A. y Moncada, C. A.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2019",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Estudio de la Localización Espacial de Universidades mediante un Análisis de Accesibilidad Geográfica. El Caso de Manizales y Villamaría, en Colombia",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Información tecnológica",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 41(6), 325–336. https://doi.org/10.4067/s0718-07642019000600325",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Estudio de la Localización Espacial de Universidades mediante un Análisis de Accesibilidad Geográfica. El Caso de Manizales y Villamaría, en Colombia",
+          "official": "Estudio de la Localización Espacial de Universidades mediante un Análisis de Accesibilidad Geográfica. El Caso de Manizales y Villamaría, en Colombia",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Escobar; Montoya; Moncada",
+          "official": "Escobar; Montoya; Moncada",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2019",
+          "official": "2019",
+          "matches": true,
+          "similarity": null
+        },
+        {
+          "field": "volumen",
+          "given": "41",
+          "official": "30",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9804,
+          "neutral": 0.0128,
+          "contradiction": 0.0068
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9809,
+          "neutral": 0.0116,
+          "contradiction": 0.0074
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9768,
+          "neutral": 0.0184,
+          "contradiction": 0.0048
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9857,
+          "neutral": 0.0096,
+          "contradiction": 0.0047
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "VOLUMEN_DISTINTO",
+          "severity": "advertencia",
+          "message": "El volumen no coincide con el registro de Crossref.",
+          "field": "volumen",
+          "given": "41",
+          "official": "30"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Escobar, D. A., Montoya, J. A. y Moncada, C. A. (2019). Estudio de la Localización Espacial de Universidades mediante un Análisis de Accesibilidad Geográfica. El Caso de Manizales y Villamaría, en Colombia. Información tecnológica, 30(6), 325–336. https://doi.org/10.4067/s0718-07642019000600325",
+        "changed_fields": ["volumen"],
+        "segments": [
+          {
+            "text": "Escobar, D. A., Montoya, J. A. y Moncada, C. A.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2019",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Estudio de la Localización Espacial de Universidades mediante un Análisis de Accesibilidad Geográfica. El Caso de Manizales y Villamaría, en Colombia",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Información tecnológica",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "30",
+            "field": "volumen",
+            "italic": true,
+            "changed": true
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "6",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "325–336",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.4067/s0718-07642019000600325",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 6,
+      "page": 3,
+      "norm": "APA",
+      "text": "Larrea, B. y Valverde, L. (2019). Análisis de la accesibilidad de los portales web de las instituciones educativas en la ciudad de Cuenca, Ecuador. Cátedra, 2(2), 55–75. https://doi.org/10.29166/catedra.v2i2.1646",
+      "segments": [
+        {
+          "text": "Larrea, B. y Valverde, L.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2019",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Análisis de la accesibilidad de los portales web de las instituciones educativas en la ciudad de Cuenca",
+          "field": "titulo"
+        },
+        {
+          "text": ", ",
+          "field": null
+        },
+        {
+          "text": "Ecuador. Cátedra",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 2(2), 55–75. https://doi.org/10.29166/catedra.v2i2.1646",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Análisis de la accesibilidad de los portales web de las instituciones educativas en la ciudad de Cuenca",
+          "official": "Análisis de la accesibilidad de los portales web de las instituciones educativas en la ciudad de Cuenca",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Larrea; Valverde",
+          "official": "Campoverde Molina; Valverde",
+          "matches": false,
+          "similarity": 0.5
+        },
+        {
+          "field": "anio",
+          "given": "2019",
+          "official": "2019",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9856,
+          "neutral": 0.0087,
+          "contradiction": 0.0057
+        },
+        {
+          "field": "autores",
+          "entailment": 0.783,
+          "neutral": 0.0171,
+          "contradiction": 0.2
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9817,
+          "neutral": 0.0146,
+          "contradiction": 0.0037
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9712,
+          "neutral": 0.0188,
+          "contradiction": 0.01
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "AUTORES_DISTINTOS",
+          "severity": "advertencia",
+          "message": "Uno o más autores citados no figuran en el registro de Crossref.",
+          "field": "autores",
+          "given": "Larrea; Valverde",
+          "official": "Campoverde Molina; Valverde"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Campoverde Molina, M. y Valverde, L. (2019). Análisis de la accesibilidad de los portales web de las instituciones educativas en la ciudad de Cuenca, Ecuador. Cátedra, 2(2), 55–75. https://doi.org/10.29166/catedra.v2i2.1646",
+        "changed_fields": ["autores"],
+        "segments": [
+          {
+            "text": "Campoverde Molina, M. y Valverde, L.",
+            "field": "autores",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2019",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Análisis de la accesibilidad de los portales web de las instituciones educativas en la ciudad de Cuenca, Ecuador",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Cátedra",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "55–75",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.29166/catedra.v2i2.1646",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 7,
+      "page": 3,
+      "norm": "APA",
+      "text": "Pazmiño, R. (2023). Lectores de pantalla y trámites en línea: un diagnóstico inédito. Revista Interfaz Abierta, 2(3), 5–19.",
+      "segments": [
+        {
+          "text": "Pazmiño, R.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2023",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Lectores de pantalla y trámites en línea: un diagnóstico inédito",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Revista Interfaz Abierta",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 2(3), 5–19.",
+          "field": null
+        }
+      ],
+      "verdict": "sin_respaldo",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [],
+      "nli": [],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": null
+    }
+  ]
+}

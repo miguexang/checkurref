@@ -1,0 +1,110 @@
+{
+  "items": [
+    {
+      "id": "384470cf-45b0-522f-8412-f842391d0317",
+      "name": "Andrea Figueroa Solís",
+      "email": "andrea.figueroa@example.com",
+      "role": "estudiante",
+      "active": true,
+      "created_at": "2026-11-09T14:00:00Z"
+    },
+    {
+      "id": "2f2a9323-9e91-56ca-995d-8bc8d1c5e17c",
+      "name": "Bruno Carrasco Vela",
+      "email": "bruno.carrasco@example.com",
+      "role": "estudiante",
+      "active": false,
+      "created_at": "2026-11-10T14:00:00Z"
+    },
+    {
+      "id": "8570d1ab-d4dd-5131-937d-d4b1c5db54ab",
+      "name": "Camila Ordóñez Rivas",
+      "email": "camila.ordonez@example.com",
+      "role": "estudiante",
+      "active": true,
+      "created_at": "2026-11-05T14:00:00Z"
+    },
+    {
+      "id": "d352397a-9706-5aa7-9851-ecb2f2c9250c",
+      "name": "Diego Salvatierra Peña",
+      "email": "diego.salvatierra@example.com",
+      "role": "estudiante",
+      "active": true,
+      "created_at": "2026-11-06T14:00:00Z"
+    },
+    {
+      "id": "04f3a683-5cba-57a7-80b2-3a871ee0e7e2",
+      "name": "Gabriel Ortega Ruales",
+      "email": "gabriel.ortega@example.com",
+      "role": "admin",
+      "active": true,
+      "created_at": "2026-11-04T14:00:00Z"
+    },
+    {
+      "id": "fb6c0570-fb76-56cf-a21c-cff9a104e28d",
+      "name": "Hernán Izurieta Campos",
+      "email": "hernan.izurieta@example.com",
+      "role": "docente",
+      "active": true,
+      "created_at": "2026-11-11T14:00:00Z"
+    },
+    {
+      "id": "d1bc6339-71f2-53e3-99f8-cea17a592dac",
+      "name": "Lucía Benavides Mora",
+      "email": "lucia.benavides@example.com",
+      "role": "estudiante",
+      "active": true,
+      "created_at": "2026-11-07T14:00:00Z"
+    },
+    {
+      "id": "de6d4f67-9213-511b-95c3-545f69abae19",
+      "name": "Mateo Villalta Ponce",
+      "email": "mateo.villalta@example.com",
+      "role": "estudiante",
+      "active": true,
+      "created_at": "2026-11-12T14:00:00Z"
+    },
+    {
+      "id": "651fde02-02c6-5e11-89da-cf953866c397",
+      "name": "Rosa Elena Murillo Vega",
+      "email": "rosa.murillo@example.com",
+      "role": "docente",
+      "active": true,
+      "created_at": "2026-11-03T14:00:00Z"
+    },
+    {
+      "id": "39850cc3-1f79-5064-b9a8-795415c37cb1",
+      "name": "Sofía Granda Molina",
+      "email": "sofia.granda@example.com",
+      "role": "estudiante",
+      "active": true,
+      "created_at": "2026-11-13T14:00:00Z"
+    },
+    {
+      "id": "819b937a-d1bd-5560-8f09-d9c5a0d225f4",
+      "name": "Tomás Echeverría Luna",
+      "email": "tomas.echeverria@example.com",
+      "role": "estudiante",
+      "active": true,
+      "created_at": "2026-11-08T14:00:00Z"
+    },
+    {
+      "id": "3ee2ba0e-d220-5dbf-81c1-0dcbdb96a09a",
+      "name": "Valeria Cedeño Lara",
+      "email": "valeria.cedeno@example.com",
+      "role": "estudiante",
+      "active": true,
+      "created_at": "2026-11-02T14:00:00Z"
+    }
+  ],
+  "page": 1,
+  "page_size": 20,
+  "total": 12,
+  "total_pages": 1,
+  "counts": {
+    "todos": 12,
+    "estudiante": 9,
+    "docente": 2,
+    "admin": 1
+  }
+}

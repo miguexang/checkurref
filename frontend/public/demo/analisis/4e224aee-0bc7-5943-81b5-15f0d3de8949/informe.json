@@ -1,0 +1,1457 @@
+{
+  "analysis_id": "4e224aee-0bc7-5943-81b5-15f0d3de8949",
+  "document_id": "3de1f597-23f1-5c9b-8c0f-632f8ec56c63",
+  "file_name": "Trabajo_final_grupo_4.pdf",
+  "created_at": "2026-12-15T10:04:00Z",
+  "finished_at": "2026-12-15T10:04:03.452000Z",
+  "duration_ms": 3452,
+  "norm": "IEEE",
+  "engine": "anystyle",
+  "total_references": 6,
+  "index": 83.33,
+  "index_level": "medio",
+  "counts": {
+    "verificada": 5,
+    "discrepancia": 1,
+    "contradiccion": 0,
+    "sin_respaldo": 0,
+    "no_verificable": 0,
+    "error_consulta": 0
+  },
+  "most_different_fields": [
+    {
+      "field": "anio",
+      "references": 1
+    }
+  ],
+  "references": [
+    {
+      "order": 1,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[1] M. F. Estupiñán, C. Dussan, F. Rojas y J. González, “Telemedicina en cáncer: nuevas alternativas,” Investigaciones en Seguridad Social y Salud, vol. 21, no. 1, pp. 32–44, 2019, doi: 10.56085/20277970.15.",
+      "segments": [
+        {
+          "text": "[1] ",
+          "field": null
+        },
+        {
+          "text": "M. F. Estupiñán, C. Dussan, F. Rojas y J. González",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Telemedicina en cáncer: nuevas alternativas",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Investigaciones en Seguridad Social y Salud",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 21, no. 1, pp. 32–44, ",
+          "field": null
+        },
+        {
+          "text": "2019",
+          "field": "anio"
+        },
+        {
+          "text": ", doi: 10.56085/20277970.15.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Telemedicina en cáncer: nuevas alternativas",
+          "official": "Telemedicina en cáncer: nuevas alternativas",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Estupiñán; Dussan; Rojas; González",
+          "official": "Estupiñán; Dussan; Rojas; González",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2019",
+          "official": "2019",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9783,
+          "neutral": 0.0139,
+          "contradiction": 0.0078
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9849,
+          "neutral": 0.0096,
+          "contradiction": 0.0055
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9605,
+          "neutral": 0.0328,
+          "contradiction": 0.0067
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9826,
+          "neutral": 0.0141,
+          "contradiction": 0.0033
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "[1] M. F. Estupiñán, C. Dussan, F. Rojas y J. González, “Telemedicina en cáncer: nuevas alternativas,” Investigaciones en Seguridad Social y Salud, vol. 21, no. 1, pp. 32–44, 2019, doi: 10.56085/20277970.15.",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "[1] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "M. F. Estupiñán, C. Dussan, F. Rojas y J. González",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Telemedicina en cáncer: nuevas alternativas",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Investigaciones en Seguridad Social y Salud",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "21",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "32–44",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2019",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.56085/20277970.15",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 2,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[2] S. Villarroel y S. Medina, “Telemedicina en Chile: uso, desarrollo y controversias en una red de salud pública del sur del país,” Revista Chilena de Salud Pública, vol. 26, no. 1, pp. 48–57, 2022, doi: 10.5354/0719-5281.2022.69151.",
+      "segments": [
+        {
+          "text": "[2] ",
+          "field": null
+        },
+        {
+          "text": "S. Villarroel y S. Medina",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Telemedicina en Chile: uso, desarrollo y controversias en una red de salud pública del sur del país",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Revista Chilena de Salud Pública",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 26, no. 1, pp. 48–57, ",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": ", doi: 10.5354/0719-5281.2022.69151.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Telemedicina en Chile: uso, desarrollo y controversias en una red de salud pública del sur del país",
+          "official": "Telemedicina en Chile: uso, desarrollo y controversias en una red de salud pública del sur del país",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Villarroel; Medina",
+          "official": "Villarroel; Medina",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2022",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9842,
+          "neutral": 0.0102,
+          "contradiction": 0.0056
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9901,
+          "neutral": 0.0073,
+          "contradiction": 0.0026
+        },
+        {
+          "field": "anio",
+          "entailment": 0.977,
+          "neutral": 0.0195,
+          "contradiction": 0.0035
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9851,
+          "neutral": 0.0114,
+          "contradiction": 0.0036
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "[2] S. Villarroel y S. Medina, “Telemedicina en Chile: uso, desarrollo y controversias en una red de salud pública del sur del país,” Revista Chilena de Salud Pública, vol. 26, no. 1, pp. 48–57, 2022, doi: 10.5354/0719-5281.2022.69151.",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "[2] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "S. Villarroel y S. Medina",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Telemedicina en Chile: uso, desarrollo y controversias en una red de salud pública del sur del país",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista Chilena de Salud Pública",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "26",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "48–57",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2022",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.5354/0719-5281.2022.69151",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 3,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[3] S. Abente, P. Galvan y C. A. Arbo, “Telemedicina aplicada a la epilepsia,” Revista de salud publica del Paraguay, vol. 13, no. 2, pp. 29–33, 2023, doi: 10.18004/rspp.2023.agost.06.",
+      "segments": [
+        {
+          "text": "[3] ",
+          "field": null
+        },
+        {
+          "text": "S. Abente, P. Galvan y C. A. Arbo",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Telemedicina aplicada a la epilepsia",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Revista de salud publica del Paraguay",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 13, no. 2, pp. 29–33, ",
+          "field": null
+        },
+        {
+          "text": "2023",
+          "field": "anio"
+        },
+        {
+          "text": ", doi: 10.18004/rspp.2023.agost.06.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Telemedicina aplicada a la epilepsia",
+          "official": "Telemedicina aplicada a la epilepsia",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Abente; Galvan; Arbo",
+          "official": "Abente; Galvan; Arbo",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2023",
+          "official": "2023",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9607,
+          "neutral": 0.0194,
+          "contradiction": 0.02
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9801,
+          "neutral": 0.0103,
+          "contradiction": 0.0096
+        },
+        {
+          "field": "anio",
+          "entailment": 0.975,
+          "neutral": 0.0208,
+          "contradiction": 0.0041
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9847,
+          "neutral": 0.0112,
+          "contradiction": 0.0041
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "[3] S. Abente, P. Galvan y C. A. Arbo, “Telemedicina aplicada a la epilepsia,” Revista de salud publica del Paraguay, vol. 13, no. 2, pp. 29–33, 2023, doi: 10.18004/rspp.2023.agost.06.",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "[3] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "S. Abente, P. Galvan y C. A. Arbo",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Telemedicina aplicada a la epilepsia",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista de salud publica del Paraguay",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "13",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "29–33",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2023",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.18004/rspp.2023.agost.06",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[4] E. I. Badell Madrid, C. E. Hernández Rivero y F. Cárdenas Rojas, “Telemedicina como herramienta de apoyo a la lactancia: Telelactancia,” Revista de Salud Pública, vol. 25, no. 1, pp. 1–8, 2021, doi: 10.15446/rsap.v25n1.104258.",
+      "segments": [
+        {
+          "text": "[4] ",
+          "field": null
+        },
+        {
+          "text": "E. I. Badell Madrid, C. E. Hernández Rivero y F. Cárdenas Rojas",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Telemedicina como herramienta de apoyo a la lactancia: Telelactancia",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Revista de Salud Pública",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 25, no. 1, pp. 1–8, ",
+          "field": null
+        },
+        {
+          "text": "2021",
+          "field": "anio"
+        },
+        {
+          "text": ", doi: 10.15446/rsap.v25n1.104258.",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Telemedicina como herramienta de apoyo a la lactancia: Telelactancia",
+          "official": "Telemedicina como herramienta de apoyo a la lactancia: Telelactancia",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Madrid; Rivero; Rojas",
+          "official": "Madrid; Rivero; Rojas",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2021",
+          "official": "2023",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9784,
+          "neutral": 0.0146,
+          "contradiction": 0.0069
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9736,
+          "neutral": 0.0101,
+          "contradiction": 0.0162
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0011,
+          "neutral": 0.0044,
+          "contradiction": 0.9946
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9778,
+          "neutral": 0.0131,
+          "contradiction": 0.0091
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2021",
+          "official": "2023"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "[4] E. I. B. Madrid, C. E. H. Rivero, y F. C. Rojas, “Telemedicina como herramienta de apoyo a la lactancia: Telelactancia,” Revista de Salud Pública, vol. 25, no. 1, pp. 1–8, 2023, doi: 10.15446/rsap.v25n1.104258.",
+        "changed_fields": ["anio"],
+        "segments": [
+          {
+            "text": "[4] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "E. I. B. Madrid, C. E. H. Rivero, y F. C. Rojas",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Telemedicina como herramienta de apoyo a la lactancia: Telelactancia",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista de Salud Pública",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "25",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1–8",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2023",
+            "field": "anio",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.15446/rsap.v25n1.104258",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[5] A. Zamora-Ilarionov y E. Galán-Rodas, “Funcionalidades organizacionales esenciales para la adopción de la telemedicina en la práctica clínica,” Revista Hispanoamericana de Ciencias de la Salud, vol. 8, no. 2, pp. 41–43, 2022, doi:10.56239/rhcs.2022.82.546.",
+      "segments": [
+        {
+          "text": "[5] ",
+          "field": null
+        },
+        {
+          "text": "A. Zamora-Ilarionov y E. Galán-Rodas",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Funcionalidades organizacionales esenciales para la adopción de la telemedicina en la práctica clínica",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Revista Hispanoamericana de Ciencias de la Salud",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 8, no. 2, pp. 41–43, ",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": ", doi:10.56239/rhcs.2022.82.546.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Funcionalidades organizacionales esenciales para la adopción de la telemedicina en la práctica clínica",
+          "official": "Funcionalidades organizacionales esenciales para la adopción de la telemedicina en la práctica clínica",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Zamora-Ilarionov; Galán-Rodas",
+          "official": "Zamora-Ilarionov; Galán-Rodas",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2022",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9782,
+          "neutral": 0.0122,
+          "contradiction": 0.0097
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9817,
+          "neutral": 0.0083,
+          "contradiction": 0.01
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9819,
+          "neutral": 0.0151,
+          "contradiction": 0.003
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9845,
+          "neutral": 0.011,
+          "contradiction": 0.0045
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "[5] A. Zamora-Ilarionov y E. Galán-Rodas, “Funcionalidades organizacionales esenciales para la adopción de la telemedicina en la práctica clínica,” Revista Hispanoamericana de Ciencias de la Salud, vol. 8, no. 2, pp. 41–43, 2022, doi: 10.56239/rhcs.2022.82.546.",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "[5] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "A. Zamora-Ilarionov y E. Galán-Rodas",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Funcionalidades organizacionales esenciales para la adopción de la telemedicina en la práctica clínica",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista Hispanoamericana de Ciencias de la Salud",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "8",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "41–43",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2022",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.56239/rhcs.2022.82.546",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 6,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[6] S. Sevilla-Fuentes y M. L. Hernández Medel, “Telemedicina y humanización de la atención médica en la pandemia Covid-19,” Salud Pública de México, vol. 62, no. 5, sep-oct, pp. 459–461, 2020.",
+      "segments": [
+        {
+          "text": "[6] ",
+          "field": null
+        },
+        {
+          "text": "S. Sevilla-Fuentes y M. L. Hernández Medel",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Telemedicina y humanización de la atención médica en la pandemia Covid-19",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Salud Pública de México",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 62, no. 5, sep-oct, pp. 459–461, ",
+          "field": null
+        },
+        {
+          "text": "2020",
+          "field": "anio"
+        },
+        {
+          "text": ".",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Telemedicina y humanización de la atención médica en la pandemia Covid-19",
+          "official": "Telemedicina y humanización de la atención médica en la pandemia Covid-19",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Sevilla-Fuentes; Medel",
+          "official": "Sevilla-Fuentes; Medel",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2020",
+          "official": "2020",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9574,
+          "neutral": 0.0241,
+          "contradiction": 0.0185
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9852,
+          "neutral": 0.0081,
+          "contradiction": 0.0067
+        },
+        {
+          "field": "anio",
+          "entailment": 0.964,
+          "neutral": 0.025,
+          "contradiction": 0.011
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9834,
+          "neutral": 0.0133,
+          "contradiction": 0.0033
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [
+        {
+          "code": "IEEE_DOI_FALTANTE",
+          "severity": "advertencia",
+          "message": "La obra tiene un DOI registrado: en IEEE se incluye cuando se conoce.",
+          "field": "doi",
+          "given": "Sin DOI",
+          "official": "doi: 10.21149/11540"
+        }
+      ],
+      "corrected": {
+        "text": "[6] S. Sevilla-Fuentes y M. L. H. Medel, “Telemedicina y humanización de la atención médica en la pandemia Covid-19,” Salud Pública de México, vol. 62, no. 5, sep-oct, pp. –, 459–461, 2020, doi: 10.21149/11540.",
+        "changed_fields": ["numero", "doi"],
+        "segments": [
+          {
+            "text": "[6] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "S. Sevilla-Fuentes y M. L. H. Medel",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Telemedicina y humanización de la atención médica en la pandemia Covid-19",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Salud Pública de México",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "62",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "5, sep-oct",
+            "field": "numero",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "–, 459–461",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2020",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.21149/11540",
+            "field": "doi",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    }
+  ]
+}

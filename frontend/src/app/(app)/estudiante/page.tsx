@@ -1,6 +1,7 @@
 import { RolePage } from "@/features/auth/components/role-page";
 import { RecentWorksLoader } from "@/features/documents/components/recent-works-loader";
 import { RecentWorksSkeleton } from "@/features/documents/components/recent-works";
+import { DemoUpload } from "@/features/documents/components/demo-upload";
 import { StudentUpload } from "@/features/documents/components/student-upload";
 import {
   StatisticsLoader,
@@ -8,6 +9,7 @@ import {
 } from "@/features/stats/components/statistics-loader";
 import { PageSection, PageSectionSkeleton } from "@/shared/components/page-section";
 import { Skeleton } from "@/shared/components/ui/skeleton";
+import { isDemo } from "@/shared/demo/mode";
 
 /**
  * Inicio del estudiante y subida del trabajo (maqueta 10, HU-04 y HU-18). Mismo orden
@@ -26,7 +28,7 @@ export default function StudentHomePage() {
       }
     >
       <PageSection eyebrow="Estudiante" title="Revisa tus referencias antes de entregar">
-        <StudentUpload />
+        {isDemo() ? <DemoUpload /> : <StudentUpload />}
         <StatisticsLoader quiet />
         <RecentWorksLoader />
       </PageSection>

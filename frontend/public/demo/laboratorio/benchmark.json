@@ -1,0 +1,145 @@
+{
+  "gold_set": {
+    "total": 150,
+    "real": 100,
+    "apa": 50,
+    "ieee": 50
+  },
+  "runs": [
+    {
+      "executed_at": "2026-10-29T15:00:00Z",
+      "engines": [
+        {
+          "engine": "anystyle",
+          "version": "1.6.0",
+          "samples": 100,
+          "key_f1": 0.95,
+          "fields": [
+            {
+              "field": "autores",
+              "precision": 0.93,
+              "recall": 0.86,
+              "f1": 0.89
+            },
+            {
+              "field": "anio",
+              "precision": 1.0,
+              "recall": 0.98,
+              "f1": 0.99
+            },
+            {
+              "field": "titulo",
+              "precision": 0.91,
+              "recall": 0.9,
+              "f1": 0.9
+            },
+            {
+              "field": "contenedor",
+              "precision": 0.78,
+              "recall": 0.78,
+              "f1": 0.78
+            },
+            {
+              "field": "editorial",
+              "precision": 0.79,
+              "recall": 0.68,
+              "f1": 0.73
+            },
+            {
+              "field": "volumen",
+              "precision": 0.91,
+              "recall": 0.91,
+              "f1": 0.91
+            },
+            {
+              "field": "numero",
+              "precision": 0.94,
+              "recall": 0.89,
+              "f1": 0.91
+            },
+            {
+              "field": "paginas",
+              "precision": 0.98,
+              "recall": 0.98,
+              "f1": 0.98
+            },
+            {
+              "field": "doi",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          ]
+        },
+        {
+          "engine": "spacy",
+          "version": null,
+          "samples": 100,
+          "key_f1": 0.84,
+          "fields": [
+            {
+              "field": "autores",
+              "precision": 0.95,
+              "recall": 0.75,
+              "f1": 0.84
+            },
+            {
+              "field": "anio",
+              "precision": 0.89,
+              "recall": 0.92,
+              "f1": 0.91
+            },
+            {
+              "field": "titulo",
+              "precision": 0.6,
+              "recall": 0.61,
+              "f1": 0.6
+            },
+            {
+              "field": "contenedor",
+              "precision": 0.95,
+              "recall": 0.67,
+              "f1": 0.79
+            },
+            {
+              "field": "editorial",
+              "precision": 0.75,
+              "recall": 0.55,
+              "f1": 0.63
+            },
+            {
+              "field": "volumen",
+              "precision": 1.0,
+              "recall": 0.85,
+              "f1": 0.92
+            },
+            {
+              "field": "numero",
+              "precision": 1.0,
+              "recall": 0.78,
+              "f1": 0.88
+            },
+            {
+              "field": "paginas",
+              "precision": 1.0,
+              "recall": 0.77,
+              "f1": 0.87
+            },
+            {
+              "field": "doi",
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            }
+          ]
+        }
+      ],
+      "selected_engine": "anystyle",
+      "tie": false,
+      "difference": 0.11
+    }
+  ],
+  "engine_in_use": "anystyle",
+  "key_fields": ["titulo", "autores", "anio", "doi"],
+  "tie_margin": 0.05
+}

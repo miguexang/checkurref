@@ -1,0 +1,119 @@
+{
+  "name": "Seguridad Informática · Primer avance",
+  "works": [
+    {
+      "file_name": "Avance_equipo_A.pdf",
+      "authors": ["Sofía Granda Molina", "Joaquín Paredes Silva"],
+      "status": "completado",
+      "error_message": null,
+      "references": [
+        {
+          "order": 1,
+          "text": "Briones-Velez, L. y Suasti-Alcivar, K. (2024). Consumo de ancho de banda en internet de las cosas en las conexiones domésticas. 593 Digital Publisher CEIT, 9(3), 852–861. https://doi.org/10.33386/593dp.2024.3.2395",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 2,
+          "text": "Gonzalez Cárdenas, L. F. (2024). Violación al Derecho Humano de la Protección de Datos Personales por la Vulnerabilidad de la Ciberseguridad en las Instituciones Públicas del Estado Mexicano. Ciencia Latina Revista Científica Multidisciplinar, 8(3), 892–907. https://doi.org/10.37811/cl_rcm.v8i3.11294",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 3,
+          "text": "Núñez Robinson, R. (2025). El fenómeno de la interconectividad y la ciberseguridad. Análisis Jurídico - Político, 7(13), 15–43. https://doi.org/10.22490/26655489.8268",
+          "verdict": "discrepancia",
+          "different_fields": ["titulo"]
+        },
+        {
+          "order": 4,
+          "text": "Valentin Huiza, H. (2024). Postura de Ciberseguridad en Instituciones Educativas Digitales: Una Evaluación Usando el CyberSecurity Rubric basado en el NIST CSF 2.0. Revista de investigación de Sistemas e Informática, 17(2), 205–219. https://doi.org/10.15381/risi.v17i2.29671",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 5,
+          "text": "Vallejo Ballesteros, H. F., Guevara Iñiguez, E. y Medina Velasco, S. R. (2018). Minería de Datos. RECIMUNDO, 2(Esp), 339–349.",
+          "verdict": "verificada",
+          "different_fields": []
+        }
+      ]
+    },
+    {
+      "file_name": "Avance_equipo_B.pdf",
+      "authors": ["Renata Cifuentes Oña"],
+      "status": "completado",
+      "error_message": null,
+      "references": [
+        {
+          "order": 1,
+          "text": "[1] P. D. C. Jaramillo Flores, “Modelos de aprendizaje automático para predecir la deserción estudiantil: mapeo sistemático documental de métricas, contextos y prácticas de reporte,” Revista Multidisciplinaria Perspectivas Investigativas, vol. 5, no. 4, pp. 49–55, 2025, doi: 10.62574/rmpi.v5i4.545.",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 2,
+          "text": "[2] L. E. Contreras, H. J. Fuentes y J. I. Rodríguez, “Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático,” Formación universitaria, vol. 13, no. 5, pp. 233–246, 2020, doi: 10.4067/s0718-50062020000500233.",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 3,
+          "text": "[3] J. C. Martínez y S. P. Mateus, “Propuesta de un Modelo Predictivo utilizando Aprendizaje Profundo para el análisis de deserción estudiantil en Universidades Colombianas Virtuales,” Revista Innovación y Desarrollo Sostenible, vol. 1, no. 1, pp. 51–57, 2022, doi: 10.47185/27113760.v1n1.8.",
+          "verdict": "discrepancia",
+          "different_fields": ["anio"]
+        },
+        {
+          "order": 4,
+          "text": "[4] R. Del Carpio-Mendoza, “Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura,” 593 Digital Publisher CEIT, vol. 9, no. 6, pp. 1038–1054, 2024, doi:10.33386/593dp.2024.6.2797.",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 5,
+          "text": "[5] A. Puertas y R. S. Valencia, “Generación de conjuntos de datos de preguntas frecuentes sobre reglamento estudiantil mediante aprendizaje automático y procesamiento de lenguaje natural,” Formación universitaria, vol. 18, no. 1, pp. 33–42, 2025, doi: 10.4067/s0718-50062025000100033.",
+          "verdict": "verificada",
+          "different_fields": []
+        }
+      ]
+    },
+    {
+      "file_name": "Avance_equipo_C.pdf",
+      "authors": ["Martín Useche Bravo", "Daniela Rosero Paz"],
+      "status": "completado",
+      "error_message": null,
+      "references": [
+        {
+          "order": 1,
+          "text": "Alcaraz Martínez, R. y Massaguer Busqueta, L. (2021). ¿Qué papel juega el diseño gráfico en la accesibilidad web?. grafica, 9(18), 95–104. https://doi.org/10.35564/jmbe.2023.0025",
+          "verdict": "contradiccion",
+          "different_fields": ["titulo", "autores", "anio", "contenedor", "volumen", "paginas"]
+        },
+        {
+          "order": 2,
+          "text": "Bellido Santa María, J. B. (2022). Automatización de pruebas de accesibilidad en la web. Ciencia Latina Revista Científica Multidisciplinar, 6(4), 3671–3688. https://doi.org/10.37811/cl_rcm.v6i4.2878",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 3,
+          "text": "García, G., Maldonado Vásquez, A. M. y Morales-Trujillo, M. E. (2021). Eva-Web: una herramienta para evaluar la accesibilidad de sitios web. SAHUARUS. REVISTA ELECTRÓNICA DE MATEMÁTICAS. ISSN: 2448-5365, 8(2), 45–57. https://doi.org/10.36788/sah.v5i2.103",
+          "verdict": "discrepancia",
+          "different_fields": ["volumen"]
+        },
+        {
+          "order": 4,
+          "text": "Noriega Armendáriz, R., Balderrama Armendáriz, C. O. y Maldonado Macias, A. A. (2024). Estrategias de accesibilidad web para personas mayores. MADGU. Mundo, Arquitectura, Diseño Gráfico y Urbanismo, 7(13), 71–92. https://doi.org/10.36800/madgu.v7i13.117",
+          "verdict": "verificada",
+          "different_fields": []
+        },
+        {
+          "order": 5,
+          "text": "Pagnoni, V. y Mariño, S. I. (2019). Calidad de contenidos en dominios de educación. Evaluación de la Accesibilidad Web mediada por validadores automáticos. EDMETIC, 8(1), 107–127. https://doi.org/10.21071/edmetic.v8i1.10221",
+          "verdict": "verificada",
+          "different_fields": []
+        }
+      ]
+    }
+  ]
+}

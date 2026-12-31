@@ -1,0 +1,13 @@
+{
+  "analysis_id": "a0efa735-9c9b-5cc9-a560-80ec6460bcac",
+  "document_id": "28b7fbfc-ebc6-5be6-b464-881de7ee2f3c",
+  "file_name": "Trabajo_final_grupo_6.pdf",
+  "created_at": "2026-12-15T10:06:00Z",
+  "status": "error",
+  "progress": 0,
+  "total_references": null,
+  "norm": null,
+  "index": null,
+  "index_level": null,
+  "error_message": "El PDF no tiene texto seleccionable (parece escaneado). Expórtalo desde Word o el editor original para que se pueda leer."
+}

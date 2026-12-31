@@ -49,5 +49,7 @@ export async function compareEngines(
     };
   }
   const comparison = response.status === 200 ? toLabComparison(response.body) : null;
-  return comparison ? { kind: "ready", comparison } : { kind: "error", message: COMPARE_ERROR };
+  return comparison
+    ? { kind: "ready", comparison }
+    : { kind: "error", message: detailOf(response.body) ?? COMPARE_ERROR };
 }

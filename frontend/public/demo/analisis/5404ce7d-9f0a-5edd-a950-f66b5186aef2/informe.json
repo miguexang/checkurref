@@ -1,0 +1,1465 @@
+{
+  "analysis_id": "5404ce7d-9f0a-5edd-a950-f66b5186aef2",
+  "document_id": "18305546-a9f7-56ee-aa19-37752e672751",
+  "file_name": "Gamificacion_en_el_aula.pdf",
+  "created_at": "2026-12-02T09:12:00Z",
+  "finished_at": "2026-12-02T09:12:04.948000Z",
+  "duration_ms": 4948,
+  "norm": "APA",
+  "engine": "anystyle",
+  "total_references": 8,
+  "index": 62.5,
+  "index_level": "medio",
+  "counts": {
+    "verificada": 5,
+    "discrepancia": 2,
+    "contradiccion": 0,
+    "sin_respaldo": 1,
+    "no_verificable": 0,
+    "error_consulta": 0
+  },
+  "most_different_fields": [
+    {
+      "field": "anio",
+      "references": 1
+    },
+    {
+      "field": "volumen",
+      "references": 1
+    }
+  ],
+  "references": [
+    {
+      "order": 1,
+      "page": 3,
+      "norm": "APA",
+      "text": "Cardenas Cuesta, D. P. y Chacon Guerrero, G. A. (2023). Gamificación para la Enseñanza y Aprendizaje de las Matemáticas basado en la Solución de Problemas en Estudiantes con Necesidades Educativas Especiales (NEE). Góndola, Enseñanza y Aprendizaje de las Ciencias, 18(3), 496–511.",
+      "segments": [
+        {
+          "text": "Cardenas Cuesta, D. P. y Chacon Guerrero, G. A.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2023",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Gamificación para la Enseñanza y Aprendizaje de las Matemáticas basado en la Solución de Problemas en Estudiantes con Necesidades Educativas Especiales (NEE)",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Góndola, Enseñanza y Aprendizaje de las Ciencias",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 18(3), 496–511.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Gamificación para la Enseñanza y Aprendizaje de las Matemáticas basado en la Solución de Problemas en Estudiantes con Necesidades Educativas Especiales (NEE)",
+          "official": "Gamificación para la Enseñanza y Aprendizaje de las Matemáticas basado en la Solución de Problemas en Estudiantes con Necesidades Educativas Especiales (NEE)",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Cardenas Cuesta; Chacon Guerrero",
+          "official": "Cardenas Cuesta; Chacon Guerrero",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2023",
+          "official": "2023",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9804,
+          "neutral": 0.0124,
+          "contradiction": 0.0072
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9887,
+          "neutral": 0.0086,
+          "contradiction": 0.0027
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9772,
+          "neutral": 0.0189,
+          "contradiction": 0.0039
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9716,
+          "neutral": 0.0214,
+          "contradiction": 0.007
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [
+        {
+          "code": "APA_DOI_FALTANTE",
+          "severity": "advertencia",
+          "message": "La obra tiene un DOI registrado y la referencia no lo incluye.",
+          "field": "doi",
+          "given": "Sin DOI",
+          "official": "https://doi.org/10.14483/23464712.21036"
+        }
+      ],
+      "corrected": {
+        "text": "Cardenas Cuesta, D. P. y Chacon Guerrero, G. A. (2023). Gamificación para la Enseñanza y Aprendizaje de las Matemáticas basado en la Solución de Problemas en Estudiantes con Necesidades Educativas Especiales (NEE). Góndola, Enseñanza y Aprendizaje de las Ciencias, 18(3), 496–511. https://doi.org/10.14483/23464712.21036",
+        "changed_fields": ["doi"],
+        "segments": [
+          {
+            "text": "Cardenas Cuesta, D. P. y Chacon Guerrero, G. A.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2023",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Gamificación para la Enseñanza y Aprendizaje de las Matemáticas basado en la Solución de Problemas en Estudiantes con Necesidades Educativas Especiales (NEE)",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Góndola, Enseñanza y Aprendizaje de las Ciencias",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "18",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "496–511",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.14483/23464712.21036",
+            "field": "doi",
+            "italic": false,
+            "changed": true
+          }
+        ]
+      }
+    },
+    {
+      "order": 2,
+      "page": 3,
+      "norm": "APA",
+      "text": "Cordero-Cordero, G., Guevara-Vizcaíno, C. y Erazo-Álvarez, C. (2022). Kahoot! como herramienta de gamificación del aprendizaje: una experiencia con estudiantes de Medicina. 593 Digital Publisher CEIT, 7(4-2), 328–341. https://doi.org/10.33386/593dp.2022.4-2.1426",
+      "segments": [
+        {
+          "text": "Cordero-Cordero, G., Guevara-Vizcaíno, C. y Erazo-Álvarez, C.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Kahoot! como herramienta de gamificación del aprendizaje: una experiencia con estudiantes de Medicina",
+          "field": "titulo"
+        },
+        {
+          "text": ". 593 Digital Publisher CEIT, 7(4-2), 328–341. https://doi.org/10.33386/593dp.2022.4-2.1426",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Kahoot! como herramienta de gamificación del aprendizaje: una experiencia con estudiantes de Medicina",
+          "official": "Kahoot! como herramienta de gamificación del aprendizaje: una experiencia con estudiantes de Medicina",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Cordero-Cordero; Guevara-Vizcaíno; Erazo-Álvarez",
+          "official": "Cordero-Cordero; Guevara-Vizcaíno; Erazo-Álvarez",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2022",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9841,
+          "neutral": 0.0118,
+          "contradiction": 0.0041
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9823,
+          "neutral": 0.0096,
+          "contradiction": 0.0081
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9631,
+          "neutral": 0.0299,
+          "contradiction": 0.0071
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Cordero-Cordero, G., Guevara-Vizcaíno, C. y Erazo-Álvarez, C. (2022). Kahoot! como herramienta de gamificación del aprendizaje: una experiencia con estudiantes de Medicina. 593 Digital Publisher CEIT, 7(4-2), 328–341. https://doi.org/10.33386/593dp.2022.4-2.1426",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Cordero-Cordero, G., Guevara-Vizcaíno, C. y Erazo-Álvarez, C.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2022",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Kahoot! como herramienta de gamificación del aprendizaje: una experiencia con estudiantes de Medicina",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "593 Digital Publisher CEIT",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "7",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "4-2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "328–341",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.33386/593dp.2022.4-2.1426",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 3,
+      "page": 3,
+      "norm": "APA",
+      "text": "Dávila Morán, R. C. (2023). Implementación de estrategias de gamificación para mejorar el aprendizaje autónomo en estudiantes de Ingeniería Agroindustrial. Revista de la Universidad del Zulia, 15(42), 504–520. https://doi.org/10.46925//rdluz.42.28",
+      "segments": [
+        {
+          "text": "Dávila Morán, R. C.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2023",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Implementación de estrategias de gamificación para mejorar el aprendizaje autónomo en estudiantes de Ingeniería Agroindustrial",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Revista de la Universidad del Zulia",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 15(42), 504–520. https://doi.org/10.46925//rdluz.42.28",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Implementación de estrategias de gamificación para mejorar el aprendizaje autónomo en estudiantes de Ingeniería Agroindustrial",
+          "official": "Implementación de estrategias de gamificación para mejorar el aprendizaje autónomo en estudiantes de Ingeniería Agroindustrial",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Dávila Morán",
+          "official": "Dávila Morán",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2023",
+          "official": "2023",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9755,
+          "neutral": 0.0135,
+          "contradiction": 0.011
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9902,
+          "neutral": 0.0071,
+          "contradiction": 0.0027
+        },
+        {
+          "field": "anio",
+          "entailment": 0.988,
+          "neutral": 0.0096,
+          "contradiction": 0.0024
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9833,
+          "neutral": 0.0098,
+          "contradiction": 0.0069
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Dávila Morán, R. C. (2023). Implementación de estrategias de gamificación para mejorar el aprendizaje autónomo en estudiantes de Ingeniería Agroindustrial. Revista de la Universidad del Zulia, 15(42), 504–520. https://doi.org/10.46925//rdluz.42.28",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Dávila Morán, R. C.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2023",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Implementación de estrategias de gamificación para mejorar el aprendizaje autónomo en estudiantes de Ingeniería Agroindustrial",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista de la Universidad del Zulia",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "15",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "42",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "504–520",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.46925//rdluz.42.28",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "page": 3,
+      "norm": "APA",
+      "text": "Guamangallo Naula, G. M. (2024). La gamificación en el proceso de enseñanza -aprendizaje de los estudiantes universitarios de actividad física y deporte: Revisión sistemática. MENTOR revista de investigación educativa y deportiva, 6(9), 1325–1347. https://doi.org/10.56200/mried.v3i9.8559",
+      "segments": [
+        {
+          "text": "Guamangallo Naula, G. M.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "La gamificación en el proceso de enseñanza -aprendizaje de los estudiantes universitarios de actividad física y deporte: Revisión sistemática",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "MENTOR revista de investigación educativa y deportiva",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 6(9), 1325–1347. https://doi.org/10.56200/mried.v3i9.8559",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "La gamificación en el proceso de enseñanza -aprendizaje de los estudiantes universitarios de actividad física y deporte: Revisión sistemática",
+          "official": "La gamificación en el proceso de enseñanza -aprendizaje de los estudiantes universitarios de actividad física y deporte: Revisión sistemática",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Guamangallo Naula",
+          "official": "Guamangallo Naula",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2024",
+          "matches": true,
+          "similarity": null
+        },
+        {
+          "field": "volumen",
+          "given": "6",
+          "official": "3",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9852,
+          "neutral": 0.0091,
+          "contradiction": 0.0057
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9906,
+          "neutral": 0.0071,
+          "contradiction": 0.0023
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9859,
+          "neutral": 0.0115,
+          "contradiction": 0.0026
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9889,
+          "neutral": 0.0083,
+          "contradiction": 0.0028
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "VOLUMEN_DISTINTO",
+          "severity": "advertencia",
+          "message": "El volumen no coincide con el registro de Crossref.",
+          "field": "volumen",
+          "given": "6",
+          "official": "3"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Guamangallo Naula, G. M. (2024). La gamificación en el proceso de enseñanza -aprendizaje de los estudiantes universitarios de actividad física y deporte: Revisión sistemática. MENTOR revista de investigación educativa y deportiva, 3(9), 1325–1347. https://doi.org/10.56200/mried.v3i9.8559",
+        "changed_fields": ["volumen"],
+        "segments": [
+          {
+            "text": "Guamangallo Naula, G. M.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2024",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "La gamificación en el proceso de enseñanza -aprendizaje de los estudiantes universitarios de actividad física y deporte: Revisión sistemática",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "MENTOR revista de investigación educativa y deportiva",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "volumen",
+            "italic": true,
+            "changed": true
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "9",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1325–1347",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.56200/mried.v3i9.8559",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "page": 3,
+      "norm": "APA",
+      "text": "Infante Plaza, A. A. (2022). La gamificación como una herramienta necesaria en el aprendizaje de los estudiantes. Espíritu Emprendedor TES, 7(4), 74–91. https://doi.org/10.33970/eetes.v7.n4.2023.360",
+      "segments": [
+        {
+          "text": "Infante Plaza, A. A.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "La gamificación como una herramienta necesaria en el aprendizaje de los estudiantes",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Espíritu Emprendedor TES",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 7(4), 74–91. https://doi.org/10.33970/eetes.v7.n4.2023.360",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "La gamificación como una herramienta necesaria en el aprendizaje de los estudiantes",
+          "official": "La gamificación como una herramienta necesaria en el aprendizaje de los estudiantes",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Infante Plaza",
+          "official": "Infante Plaza",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2023",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9717,
+          "neutral": 0.016,
+          "contradiction": 0.0123
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9873,
+          "neutral": 0.0078,
+          "contradiction": 0.0049
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0035,
+          "neutral": 0.0111,
+          "contradiction": 0.9855
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.986,
+          "neutral": 0.0102,
+          "contradiction": 0.0038
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2022",
+          "official": "2023"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Infante Plaza, A. A. (2023). La gamificación como una herramienta necesaria en el aprendizaje de los estudiantes. Espíritu Emprendedor TES, 7(4), 74–91. https://doi.org/10.33970/eetes.v7.n4.2023.360",
+        "changed_fields": ["anio"],
+        "segments": [
+          {
+            "text": "Infante Plaza, A. A.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2023",
+            "field": "anio",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "La gamificación como una herramienta necesaria en el aprendizaje de los estudiantes",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Espíritu Emprendedor TES",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "7",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "4",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "74–91",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.33970/eetes.v7.n4.2023.360",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 6,
+      "page": 3,
+      "norm": "APA",
+      "text": "Martínez Villalobos, G. y Ríos Herrera, J. F. (2019). Gamificación como estrategia de aprendizaje en la formación de estudiantes de Ingeniería. Estudios pedagógicos (Valdivia), 45(3), 115–125. https://doi.org/10.4067/s0718-07052019000300115",
+      "segments": [
+        {
+          "text": "Martínez Villalobos, G. y Ríos Herrera, J. F.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2019",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Gamificación como estrategia de aprendizaje en la formación de estudiantes de Ingeniería",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Estudios pedagógicos (Valdivia",
+          "field": "contenedor"
+        },
+        {
+          "text": "), 45(3), 115–125. https://doi.org/10.4067/s0718-07052019000300115",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Gamificación como estrategia de aprendizaje en la formación de estudiantes de Ingeniería",
+          "official": "Gamificación como estrategia de aprendizaje en la formación de estudiantes de Ingeniería",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Martínez Villalobos; Ríos Herrera",
+          "official": "Martínez Villalobos; Ríos Herrera",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2019",
+          "official": "2019",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9791,
+          "neutral": 0.0133,
+          "contradiction": 0.0076
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9905,
+          "neutral": 0.0073,
+          "contradiction": 0.0021
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9811,
+          "neutral": 0.0149,
+          "contradiction": 0.004
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.987,
+          "neutral": 0.0099,
+          "contradiction": 0.003
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Martínez Villalobos, G. y Ríos Herrera, J. F. (2019). Gamificación como estrategia de aprendizaje en la formación de estudiantes de Ingeniería. Estudios pedagógicos (Valdivia), 45(3), 115–125. https://doi.org/10.4067/s0718-07052019000300115",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Martínez Villalobos, G. y Ríos Herrera, J. F.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2019",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Gamificación como estrategia de aprendizaje en la formación de estudiantes de Ingeniería",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Estudios pedagógicos (Valdivia)",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "45",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "115–125",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.4067/s0718-07052019000300115",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 7,
+      "page": 3,
+      "norm": "APA",
+      "text": "Montenegro, S. y Arteaga, V. (2021). Insignias digitales y permanencia estudiantil en cursos nocturnos. Cuadernos de Didáctica Activa, 4(1), 12–29.",
+      "segments": [
+        {
+          "text": "Montenegro, S. y Arteaga, V.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2021",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Insignias digitales y permanencia estudiantil en cursos nocturnos",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Cuadernos de Didáctica Activa",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 4(1), 12–29.",
+          "field": null
+        }
+      ],
+      "verdict": "sin_respaldo",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [],
+      "nli": [],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": null
+    },
+    {
+      "order": 8,
+      "page": 3,
+      "norm": "APA",
+      "text": "Zambrano Solórzano, L. E., Vélez Loor, J. M. y Zambrano Acosta, J. M. (2022). Gamificación como estrategia didáctica para el desarrollo del aprendizaje significativo en estudiantes de educación inicial. MQRInvestigar, 6(4), 24–45. https://doi.org/10.56048/mqr20225.6.4.2022.24-45",
+      "segments": [
+        {
+          "text": "Zambrano Solórzano, L. E., Vélez Loor, J. M. y Zambrano Acosta, J. M.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Gamificación como estrategia didáctica para el desarrollo del aprendizaje significativo en estudiantes de educación inicial",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "MQRInvestigar",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 6(4), 24–45. https://doi.org/10.56048/mqr20225.6.4.2022.24-45",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Gamificación como estrategia didáctica para el desarrollo del aprendizaje significativo en estudiantes de educación inicial",
+          "official": "Gamificación como estrategia didáctica para el desarrollo del aprendizaje significativo en estudiantes de educación inicial",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Zambrano Solórzano; Vélez Loor; Zambrano Acosta",
+          "official": "Zambrano Solórzano; Vélez Loor; Zambrano Acosta",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2022",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9874,
+          "neutral": 0.0081,
+          "contradiction": 0.0044
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9902,
+          "neutral": 0.0069,
+          "contradiction": 0.0029
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9821,
+          "neutral": 0.0146,
+          "contradiction": 0.0033
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9866,
+          "neutral": 0.0101,
+          "contradiction": 0.0033
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Zambrano Solórzano, L. E., Vélez Loor, J. M. y Zambrano Acosta, J. M. (2022). Gamificación como estrategia didáctica para el desarrollo del aprendizaje significativo en estudiantes de educación inicial. MQRInvestigar, 6(4), 24–45. https://doi.org/10.56048/mqr20225.6.4.2022.24-45",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Zambrano Solórzano, L. E., Vélez Loor, J. M. y Zambrano Acosta, J. M.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2022",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Gamificación como estrategia didáctica para el desarrollo del aprendizaje significativo en estudiantes de educación inicial",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "MQRInvestigar",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "6",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "4",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "24–45",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.56048/mqr20225.6.4.2022.24-45",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    }
+  ]
+}

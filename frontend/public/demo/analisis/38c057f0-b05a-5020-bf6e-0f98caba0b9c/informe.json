@@ -1,0 +1,1213 @@
+{
+  "analysis_id": "38c057f0-b05a-5020-bf6e-0f98caba0b9c",
+  "document_id": "69b11951-9166-5e73-80f7-aa4f0170087e",
+  "file_name": "Avance_equipo_B.pdf",
+  "created_at": "2026-12-04T16:31:00Z",
+  "finished_at": "2026-12-04T16:31:01.934000Z",
+  "duration_ms": 1934,
+  "norm": "IEEE",
+  "engine": "anystyle",
+  "total_references": 5,
+  "index": 80.0,
+  "index_level": "medio",
+  "counts": {
+    "verificada": 4,
+    "discrepancia": 1,
+    "contradiccion": 0,
+    "sin_respaldo": 0,
+    "no_verificable": 0,
+    "error_consulta": 0
+  },
+  "most_different_fields": [
+    {
+      "field": "anio",
+      "references": 1
+    }
+  ],
+  "references": [
+    {
+      "order": 1,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[1] P. D. C. Jaramillo Flores, “Modelos de aprendizaje automático para predecir la deserción estudiantil: mapeo sistemático documental de métricas, contextos y prácticas de reporte,” Revista Multidisciplinaria Perspectivas Investigativas, vol. 5, no. 4, pp. 49–55, 2025, doi: 10.62574/rmpi.v5i4.545.",
+      "segments": [
+        {
+          "text": "[1] ",
+          "field": null
+        },
+        {
+          "text": "P. D. C. Jaramillo Flores",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Modelos de aprendizaje automático para predecir la deserción estudiantil: mapeo sistemático documental de métricas, contextos y prácticas de reporte",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Revista Multidisciplinaria Perspectivas Investigativas",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 5, no. 4, pp. 49–55, ",
+          "field": null
+        },
+        {
+          "text": "2025",
+          "field": "anio"
+        },
+        {
+          "text": ", doi: 10.62574/rmpi.v5i4.545.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Modelos de aprendizaje automático para predecir la deserción estudiantil: mapeo sistemático documental de métricas, contextos y prácticas de reporte",
+          "official": "Modelos de aprendizaje automático para predecir la deserción estudiantil: mapeo sistemático documental de métricas, contextos y prácticas de reporte",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Flores",
+          "official": "Flores",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2025",
+          "official": "2025",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9863,
+          "neutral": 0.0095,
+          "contradiction": 0.0043
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9881,
+          "neutral": 0.0072,
+          "contradiction": 0.0048
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9847,
+          "neutral": 0.0128,
+          "contradiction": 0.0026
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9852,
+          "neutral": 0.0104,
+          "contradiction": 0.0044
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "[1] P. D. C. J. Flores, “Modelos de aprendizaje automático para predecir la deserción estudiantil: mapeo sistemático documental de métricas, contextos y prácticas de reporte,” Revista Multidisciplinaria Perspectivas Investigativas, vol. 5, no. 4, pp. 49–55, 2025, doi: 10.62574/rmpi.v5i4.545.",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "[1] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "P. D. C. J. Flores",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Modelos de aprendizaje automático para predecir la deserción estudiantil: mapeo sistemático documental de métricas, contextos y prácticas de reporte",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista Multidisciplinaria Perspectivas Investigativas",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "5",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "4",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "49–55",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2025",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.62574/rmpi.v5i4.545",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 2,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[2] L. E. Contreras, H. J. Fuentes y J. I. Rodríguez, “Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático,” Formación universitaria, vol. 13, no. 5, pp. 233–246, 2020, doi: 10.4067/s0718-50062020000500233.",
+      "segments": [
+        {
+          "text": "[2] ",
+          "field": null
+        },
+        {
+          "text": "L. E. Contreras, H. J. Fuentes y J. I. Rodríguez",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Formación universitaria",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 13, no. 5, pp. 233–246, ",
+          "field": null
+        },
+        {
+          "text": "2020",
+          "field": "anio"
+        },
+        {
+          "text": ", doi: 10.4067/s0718-50062020000500233.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático",
+          "official": "Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Contreras; Fuentes; Rodríguez",
+          "official": "Contreras; Fuentes; Rodríguez",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2020",
+          "official": "2020",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9838,
+          "neutral": 0.0109,
+          "contradiction": 0.0053
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9883,
+          "neutral": 0.0081,
+          "contradiction": 0.0036
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9777,
+          "neutral": 0.0172,
+          "contradiction": 0.005
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9836,
+          "neutral": 0.0112,
+          "contradiction": 0.0052
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "[2] L. E. Contreras, H. J. Fuentes y J. I. Rodríguez, “Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático,” Formación universitaria, vol. 13, no. 5, pp. 233–246, 2020, doi: 10.4067/s0718-50062020000500233.",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "[2] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "L. E. Contreras, H. J. Fuentes y J. I. Rodríguez",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Predicción del rendimiento académico como indicador de éxito/fracaso de los estudiantes de ingeniería, mediante aprendizaje automático",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Formación universitaria",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "13",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "5",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "233–246",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2020",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.4067/s0718-50062020000500233",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 3,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[3] J. C. Martínez y S. P. Mateus, “Propuesta de un Modelo Predictivo utilizando Aprendizaje Profundo para el análisis de deserción estudiantil en Universidades Colombianas Virtuales,” Revista Innovación y Desarrollo Sostenible, vol. 1, no. 1, pp. 51–57, 2022, doi: 10.47185/27113760.v1n1.8.",
+      "segments": [
+        {
+          "text": "[3] ",
+          "field": null
+        },
+        {
+          "text": "J. C. Martínez y S. P. Mateus",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Propuesta de un Modelo Predictivo utilizando Aprendizaje Profundo para el análisis de deserción estudiantil en Universidades Colombianas Virtuales",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Revista Innovación y Desarrollo Sostenible",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 1, no. 1, pp. 51–57, ",
+          "field": null
+        },
+        {
+          "text": "2022",
+          "field": "anio"
+        },
+        {
+          "text": ", doi: 10.47185/27113760.v1n1.8.",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Propuesta de un Modelo Predictivo utilizando Aprendizaje Profundo para el análisis de deserción estudiantil en Universidades Colombianas Virtuales",
+          "official": "Propuesta de un Modelo Predictivo utilizando Aprendizaje Profundo para el análisis de deserción estudiantil en Universidades Colombianas Virtuales",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Martínez; Mateus",
+          "official": "Martínez; Mateus",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2022",
+          "official": "2020",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9764,
+          "neutral": 0.0158,
+          "contradiction": 0.0077
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9903,
+          "neutral": 0.0069,
+          "contradiction": 0.0028
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0215,
+          "neutral": 0.0807,
+          "contradiction": 0.8978
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9874,
+          "neutral": 0.0091,
+          "contradiction": 0.0035
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2022",
+          "official": "2020"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "[3] J. C. Martínez y S. P. Mateus, “Propuesta de un Modelo Predictivo utilizando Aprendizaje Profundo para el análisis de deserción estudiantil en Universidades Colombianas Virtuales,” Revista Innovación y Desarrollo Sostenible, vol. 1, no. 1, pp. 51–57, 2020, doi: 10.47185/27113760.v1n1.8.",
+        "changed_fields": ["anio"],
+        "segments": [
+          {
+            "text": "[3] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "J. C. Martínez y S. P. Mateus",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Propuesta de un Modelo Predictivo utilizando Aprendizaje Profundo para el análisis de deserción estudiantil en Universidades Colombianas Virtuales",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista Innovación y Desarrollo Sostenible",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "51–57",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2020",
+            "field": "anio",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.47185/27113760.v1n1.8",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[4] R. Del Carpio-Mendoza, “Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura,” 593 Digital Publisher CEIT, vol. 9, no. 6, pp. 1038–1054, 2024, doi:10.33386/593dp.2024.6.2797.",
+      "segments": [
+        {
+          "text": "[4] ",
+          "field": null
+        },
+        {
+          "text": "R. Del Carpio-Mendoza",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "593 Digital Publisher CEIT",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 9, no. 6, pp. 1038–1054, ",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": ", doi:10.33386/593dp.2024.6.2797.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura",
+          "official": "Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Carpio-Mendoza",
+          "official": "Carpio-Mendoza",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2024",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9795,
+          "neutral": 0.0153,
+          "contradiction": 0.0052
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9853,
+          "neutral": 0.008,
+          "contradiction": 0.0067
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9756,
+          "neutral": 0.019,
+          "contradiction": 0.0054
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9875,
+          "neutral": 0.0098,
+          "contradiction": 0.0027
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "[4] R. D. Carpio-Mendoza, “Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura,” 593 Digital Publisher CEIT, vol. 9, no. 6, pp. 1038–1054, 2024, doi: 10.33386/593dp.2024.6.2797.",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "[4] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "R. D. Carpio-Mendoza",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Predicción del rendimiento académico utilizando modelos de aprendizaje automático: Una revisión sistemática de la literatura",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "593 Digital Publisher CEIT",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "9",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "6",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1038–1054",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2024",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.33386/593dp.2024.6.2797",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[5] A. Puertas y R. S. Valencia, “Generación de conjuntos de datos de preguntas frecuentes sobre reglamento estudiantil mediante aprendizaje automático y procesamiento de lenguaje natural,” Formación universitaria, vol. 18, no. 1, pp. 33–42, 2025, doi: 10.4067/s0718-50062025000100033.",
+      "segments": [
+        {
+          "text": "[5] ",
+          "field": null
+        },
+        {
+          "text": "A. Puertas y R. S. Valencia",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Generación de conjuntos de datos de preguntas frecuentes sobre reglamento estudiantil mediante aprendizaje automático y procesamiento de lenguaje natural",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Formación universitaria",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 18, no. 1, pp. 33–42, ",
+          "field": null
+        },
+        {
+          "text": "2025",
+          "field": "anio"
+        },
+        {
+          "text": ", doi: 10.4067/s0718-50062025000100033.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Generación de conjuntos de datos de preguntas frecuentes sobre reglamento estudiantil mediante aprendizaje automático y procesamiento de lenguaje natural",
+          "official": "Generación de conjuntos de datos de preguntas frecuentes sobre reglamento estudiantil mediante aprendizaje automático y procesamiento de lenguaje natural",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Puertas; Valencia",
+          "official": "Puertas; Valencia",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2025",
+          "official": "2025",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9819,
+          "neutral": 0.0107,
+          "contradiction": 0.0074
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9763,
+          "neutral": 0.0137,
+          "contradiction": 0.01
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9858,
+          "neutral": 0.0114,
+          "contradiction": 0.0029
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.982,
+          "neutral": 0.0124,
+          "contradiction": 0.0056
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "[5] A. Puertas y R. S. Valencia, “Generación de conjuntos de datos de preguntas frecuentes sobre reglamento estudiantil mediante aprendizaje automático y procesamiento de lenguaje natural,” Formación universitaria, vol. 18, no. 1, pp. 33–42, 2025, doi: 10.4067/s0718-50062025000100033.",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "[5] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "A. Puertas y R. S. Valencia",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Generación de conjuntos de datos de preguntas frecuentes sobre reglamento estudiantil mediante aprendizaje automático y procesamiento de lenguaje natural",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Formación universitaria",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "18",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "33–42",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2025",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.4067/s0718-50062025000100033",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    }
+  ]
+}

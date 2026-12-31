@@ -1,0 +1,131 @@
+[
+  {
+    "label": "APA, artículo de revista",
+    "reference": "Martínez Villalobos, G. y Ríos Herrera, J. F. (2019). Gamificación como estrategia de aprendizaje en la formación de estudiantes de Ingeniería. Estudios pedagógicos (Valdivia), 45(3), 115–125. https://doi.org/10.4067/s0718-07052019000300115",
+    "comparison": {
+      "engines": [
+        {
+          "engine": "anystyle",
+          "elapsed_ms": 1108,
+          "error": null,
+          "fields": {
+            "autores": "Martínez Villalobos, G.; Ríos Herrera, J.F.",
+            "anio": "2019",
+            "titulo": "Gamificación como estrategia de aprendizaje en la formación de estudiantes de Ingeniería",
+            "contenedor": "Estudios pedagógicos (Valdivia",
+            "editorial": null,
+            "volumen": "45",
+            "numero": "3",
+            "paginas": "115–125",
+            "doi": "10.4067/s0718-07052019000300115"
+          }
+        },
+        {
+          "engine": "spacy",
+          "elapsed_ms": 1,
+          "error": null,
+          "fields": {
+            "autores": "Martínez Villalobos, G.; Ríos Herrera, J. F.",
+            "anio": "2019",
+            "titulo": "Gamificación como estrategia de aprendizaje en la formación de estudiantes de Ingeniería",
+            "contenedor": "Estudios pedagógicos (Valdivia)",
+            "editorial": null,
+            "volumen": "45",
+            "numero": "3",
+            "paginas": "115–125",
+            "doi": "10.4067/s0718-07052019000300115"
+          }
+        }
+      ],
+      "different_fields": ["contenedor"],
+      "compared_fields": 8,
+      "matching_fields": 7
+    }
+  },
+  {
+    "label": "IEEE, título entre comillas angulares",
+    "reference": "D. Nuñez-Agurto, E. Benavides-Astudillo, G. Rodríguez y D. Salazar, «Propuesta de una Plataforma de Bajo Costo Basada en Internet de las Cosas para Agricultura Inteligente», Cumbres, vol. 6, no. 1, pp. 53–66, 2020, doi: 10.48190/cumbres.v6n1a5.",
+    "comparison": {
+      "engines": [
+        {
+          "engine": "anystyle",
+          "elapsed_ms": 1080,
+          "error": null,
+          "fields": {
+            "autores": "Nuñez-Agurto, D.; Benavides-Astudillo, E.; Rodríguez, G.; Salazar, D.",
+            "anio": "2020",
+            "titulo": "Propuesta de una Plataforma de Bajo Costo Basada en Internet de las Cosas para Agricultura Inteligente»",
+            "contenedor": "Cumbres",
+            "editorial": null,
+            "volumen": "6",
+            "numero": "1",
+            "paginas": "53–66",
+            "doi": "10.48190/cumbres.v6n1a5."
+          }
+        },
+        {
+          "engine": "spacy",
+          "elapsed_ms": 1,
+          "error": null,
+          "fields": {
+            "autores": "Nuñez-Agurto, D.; Benavides-Astudillo, E.; Rodríguez, G.; Salazar, D.",
+            "anio": "2020",
+            "titulo": "«Propuesta de una Plataforma de Bajo Costo Basada en Internet de las Cosas para Agricultura Inteligente»",
+            "contenedor": null,
+            "editorial": null,
+            "volumen": "6",
+            "numero": "1",
+            "paginas": "53–66",
+            "doi": "10.48190/cumbres.v6n1a5"
+          }
+        }
+      ],
+      "different_fields": ["contenedor"],
+      "compared_fields": 8,
+      "matching_fields": 7
+    }
+  },
+  {
+    "label": "IEEE, título entre comillas tipográficas",
+    "reference": "S. Villarroel y S. Medina, “Telemedicina en Chile: uso, desarrollo y controversias en una red de salud pública del sur del país,” Revista Chilena de Salud Pública, vol. 26, no. 1, pp. 48–57, 2022, doi: 10.5354/0719-5281.2022.69151.",
+    "comparison": {
+      "engines": [
+        {
+          "engine": "anystyle",
+          "elapsed_ms": 1054,
+          "error": null,
+          "fields": {
+            "autores": "Villarroel, S.; Medina, S.",
+            "anio": "2022",
+            "titulo": "Telemedicina en Chile: uso, desarrollo y controversias en una red de salud pública del sur del país",
+            "contenedor": "Revista Chilena de Salud Pública",
+            "editorial": null,
+            "volumen": "26",
+            "numero": "1",
+            "paginas": "48–57",
+            "doi": "10.5354/0719-5281.2022.69151."
+          }
+        },
+        {
+          "engine": "spacy",
+          "elapsed_ms": 1,
+          "error": null,
+          "fields": {
+            "autores": "Villarroel, S.; Medina, S.",
+            "anio": "2022",
+            "titulo": "Telemedicina en Chile: uso, desarrollo y controversias en una red de salud pública del sur del país",
+            "contenedor": "Revista Chilena de Salud Pública",
+            "editorial": null,
+            "volumen": "26",
+            "numero": "1",
+            "paginas": "48–57",
+            "doi": "10.5354/0719-5281.2022.69151"
+          }
+        }
+      ],
+      "different_fields": [],
+      "compared_fields": 8,
+      "matching_fields": 8
+    }
+  }
+]

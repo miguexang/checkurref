@@ -1,0 +1,1653 @@
+{
+  "analysis_id": "9962f88f-f9c2-5226-8f6a-1270d1d7746d",
+  "document_id": "47d47a55-428f-57f6-adb8-9f7c47a60add",
+  "file_name": "Proyecto_riego_IoT.pdf",
+  "created_at": "2026-12-09T18:41:00Z",
+  "finished_at": "2026-12-09T18:41:04.055000Z",
+  "duration_ms": 4055,
+  "norm": "IEEE",
+  "engine": "anystyle",
+  "total_references": 7,
+  "index": 71.43,
+  "index_level": "medio",
+  "counts": {
+    "verificada": 5,
+    "discrepancia": 1,
+    "contradiccion": 1,
+    "sin_respaldo": 0,
+    "no_verificable": 0,
+    "error_consulta": 0
+  },
+  "most_different_fields": [
+    {
+      "field": "anio",
+      "references": 2
+    },
+    {
+      "field": "autores",
+      "references": 1
+    },
+    {
+      "field": "contenedor",
+      "references": 1
+    },
+    {
+      "field": "paginas",
+      "references": 1
+    },
+    {
+      "field": "titulo",
+      "references": 1
+    },
+    {
+      "field": "volumen",
+      "references": 1
+    }
+  ],
+  "references": [
+    {
+      "order": 1,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[1] M. Espinoza-Garcia, G. Álvarez-Martínez y D. Chora-García, “La perfecta combinación de la internet de las cosas y la agricultura de precisión,” Killkana Técnica, vol. 3, no. 2, pp. 31–38, 2019, doi: 10.26871/killkana_tecnica.v3i2.533.",
+      "segments": [
+        {
+          "text": "[1] ",
+          "field": null
+        },
+        {
+          "text": "M. Espinoza-Garcia, G. Álvarez-Martínez y D. Chora-García",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "La perfecta combinación de la internet de las cosas y la agricultura de precisión",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Killkana Técnica",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 3, no. 2, pp. 31–38, ",
+          "field": null
+        },
+        {
+          "text": "2019",
+          "field": "anio"
+        },
+        {
+          "text": ", doi: 10.26871/killkana_tecnica.v3i2.533.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "La perfecta combinación de la internet de las cosas y la agricultura de precisión",
+          "official": "La perfecta combinación de la internet de las cosas y la agricultura de precisión",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Espinoza-Garcia; Álvarez-Martínez; Chora-García",
+          "official": "Espinoza-Garcia; Álvarez-Martínez; Chora-García",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2019",
+          "official": "2019",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9702,
+          "neutral": 0.0148,
+          "contradiction": 0.015
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9855,
+          "neutral": 0.009,
+          "contradiction": 0.0055
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9741,
+          "neutral": 0.0196,
+          "contradiction": 0.0063
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9736,
+          "neutral": 0.0133,
+          "contradiction": 0.0131
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "[1] M. Espinoza-Garcia, G. Álvarez-Martínez y D. Chora-García, “La perfecta combinación de la internet de las cosas y la agricultura de precisión,” Killkana Técnica, vol. 3, no. 2, pp. 31–38, 2019, doi: 10.26871/killkana_tecnica.v3i2.533.",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "[1] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "M. Espinoza-Garcia, G. Álvarez-Martínez y D. Chora-García",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "La perfecta combinación de la internet de las cosas y la agricultura de precisión",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Killkana Técnica",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "31–38",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2019",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.26871/killkana_tecnica.v3i2.533",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 2,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[2] C. C. Acero Catacora y E. Lanchipa Valencia, “Implementación de un sistema de internet de las cosas para optimizar la gestión del agua en la agricultura de la Región Tacna,” INGENIERÍA INVESTIGA, vol. 3, no. 1, pp. 519–533, 2021, doi:10.47796/ing.v3i1.478.",
+      "segments": [
+        {
+          "text": "[2] ",
+          "field": null
+        },
+        {
+          "text": "C. C. Acero Catacora y E. Lanchipa Valencia",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Implementación de un sistema de internet de las cosas para optimizar la gestión del agua en la agricultura de la Región Tacna",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "INGENIERÍA INVESTIGA",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 3, no. 1, pp. 519–533, ",
+          "field": null
+        },
+        {
+          "text": "2021",
+          "field": "anio"
+        },
+        {
+          "text": ", doi:10.47796/ing.v3i1.478.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Implementación de un sistema de internet de las cosas para optimizar la gestión del agua en la agricultura de la Región Tacna",
+          "official": "Implementación de un sistema de internet de las cosas para optimizar la gestión del agua en la agricultura de la Región Tacna",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Catacora; Valencia",
+          "official": "Catacora; Valencia",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2021",
+          "official": "2021",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.985,
+          "neutral": 0.0101,
+          "contradiction": 0.0049
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9586,
+          "neutral": 0.0098,
+          "contradiction": 0.0316
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9825,
+          "neutral": 0.0145,
+          "contradiction": 0.003
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9761,
+          "neutral": 0.0151,
+          "contradiction": 0.0088
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "[2] C. C. A. Catacora y E. L. Valencia, “Implementación de un sistema de internet de las cosas para optimizar la gestión del agua en la agricultura de la Región Tacna,” INGENIERÍA INVESTIGA, vol. 3, no. 1, pp. 519–533, 2021, doi: 10.47796/ing.v3i1.478.",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "[2] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "C. C. A. Catacora y E. L. Valencia",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Implementación de un sistema de internet de las cosas para optimizar la gestión del agua en la agricultura de la Región Tacna",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "INGENIERÍA INVESTIGA",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "519–533",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2021",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.47796/ing.v3i1.478",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 3,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[3] D. Nuñez-Agurto, E. Benavides-Astudillo, G. Rodríguez y D. Salazar, “Propuesta de una Plataforma de Bajo Costo Basada en Internet de las Cosas para Agricultura Inteligente,” Cumbres, vol. 6, no. 1, pp. 53–66, 2021, doi: 10.48190/cumbres.v6n1a5.",
+      "segments": [
+        {
+          "text": "[3] ",
+          "field": null
+        },
+        {
+          "text": "D. Nuñez-Agurto, E. Benavides-Astudillo, G. Rodríguez y D. Salazar",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Propuesta de una Plataforma de Bajo Costo Basada en Internet de las Cosas para Agricultura Inteligente",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Cumbres",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 6, no. 1, pp. 53–66, ",
+          "field": null
+        },
+        {
+          "text": "2021",
+          "field": "anio"
+        },
+        {
+          "text": ", doi: 10.48190/cumbres.v6n1a5.",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Propuesta de una Plataforma de Bajo Costo Basada en Internet de las Cosas para Agricultura Inteligente",
+          "official": "Propuesta de una Plataforma de Bajo Costo Basada en Internet de las Cosas para Agricultura Inteligente",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Nuñez-Agurto; Benavides-Astudillo; Rodríguez; Salazar",
+          "official": "Nuñez-Agurto; Benavides-Astudillo; Rodríguez; Salazar",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2021",
+          "official": "2020",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.984,
+          "neutral": 0.0117,
+          "contradiction": 0.0043
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9666,
+          "neutral": 0.0149,
+          "contradiction": 0.0185
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0032,
+          "neutral": 0.0201,
+          "contradiction": 0.9767
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9771,
+          "neutral": 0.0156,
+          "contradiction": 0.0072
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2021",
+          "official": "2020"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "[3] D. Nuñez-Agurto, E. Benavides-Astudillo, G. Rodríguez y D. Salazar, “Propuesta de una Plataforma de Bajo Costo Basada en Internet de las Cosas para Agricultura Inteligente,” Cumbres, vol. 6, no. 1, pp. 53–66, 2020, doi: 10.48190/cumbres.v6n1a5.",
+        "changed_fields": ["anio"],
+        "segments": [
+          {
+            "text": "[3] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "D. Nuñez-Agurto, E. Benavides-Astudillo, G. Rodríguez y D. Salazar",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Propuesta de una Plataforma de Bajo Costo Basada en Internet de las Cosas para Agricultura Inteligente",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Cumbres",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "6",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "53–66",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2020",
+            "field": "anio",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.48190/cumbres.v6n1a5",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[4] D. Ramírez, “Integración del internet de las cosas en los procesos logísticos de máquinas dispensadoras,” Revista CINTEX, vol. 23, no. 1, pp. 25–30, 2018, doi:10.33131/24222208.309.",
+      "segments": [
+        {
+          "text": "[4] ",
+          "field": null
+        },
+        {
+          "text": "D. Ramírez",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Integración del internet de las cosas en los procesos logísticos de máquinas dispensadoras",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Revista CINTEX",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 23, no. 1, pp. 25–30, ",
+          "field": null
+        },
+        {
+          "text": "2018",
+          "field": "anio"
+        },
+        {
+          "text": ", doi:10.33131/24222208.309.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Integración del internet de las cosas en los procesos logísticos de máquinas dispensadoras",
+          "official": "Integración del internet de las cosas en los procesos logísticos de máquinas dispensadoras",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Ramírez",
+          "official": "Ramírez",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2018",
+          "official": "2018",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9823,
+          "neutral": 0.0113,
+          "contradiction": 0.0064
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9892,
+          "neutral": 0.0084,
+          "contradiction": 0.0025
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9821,
+          "neutral": 0.0127,
+          "contradiction": 0.0052
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9814,
+          "neutral": 0.009,
+          "contradiction": 0.0096
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "[4] D. Ramírez, “Integración del internet de las cosas en los procesos logísticos de máquinas dispensadoras,” Revista CINTEX, vol. 23, no. 1, pp. 25–30, 2018, doi: 10.33131/24222208.309.",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "[4] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "D. Ramírez",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Integración del internet de las cosas en los procesos logísticos de máquinas dispensadoras",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista CINTEX",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "23",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "25–30",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2018",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.33131/24222208.309",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[5] C. Rodriguez Rodriguez y J. F. Arboleda Huaman, “Internet de las cosas en la agricultura: Estado actual y perspectivas futuras,” Revista peruana de computación y sistemas, vol. 7, no. 2, pp. 111–125, 2025, doi: 10.18004/rspp.2023.agost.06.",
+      "segments": [
+        {
+          "text": "[5] ",
+          "field": null
+        },
+        {
+          "text": "C. Rodriguez Rodriguez y J. F. Arboleda Huaman",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Internet de las cosas en la agricultura: Estado actual y perspectivas futuras",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Revista peruana de computación y sistemas",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 7, no. 2, pp. 111–125, ",
+          "field": null
+        },
+        {
+          "text": "2025",
+          "field": "anio"
+        },
+        {
+          "text": ", doi: 10.18004/rspp.2023.agost.06.",
+          "field": null
+        }
+      ],
+      "verdict": "contradiccion",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Internet de las cosas en la agricultura: Estado actual y perspectivas futuras",
+          "official": "Telemedicina aplicada a la epilepsia",
+          "matches": false,
+          "similarity": 0.393
+        },
+        {
+          "field": "autores",
+          "given": "Rodriguez; Huaman",
+          "official": "Abente; Galvan; Arbo",
+          "matches": false,
+          "similarity": 0.0
+        },
+        {
+          "field": "anio",
+          "given": "2025",
+          "official": "2023",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "contenedor",
+          "given": "Revista peruana de computación y sistemas",
+          "official": "Revista de salud publica del Paraguay",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "volumen",
+          "given": "7",
+          "official": "13",
+          "matches": false,
+          "similarity": null
+        },
+        {
+          "field": "paginas",
+          "given": "111–125",
+          "official": "29-33",
+          "matches": false,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.0006,
+          "neutral": 0.0022,
+          "contradiction": 0.9972
+        },
+        {
+          "field": "autores",
+          "entailment": 0.0051,
+          "neutral": 0.0034,
+          "contradiction": 0.9915
+        },
+        {
+          "field": "anio",
+          "entailment": 0.0013,
+          "neutral": 0.0094,
+          "contradiction": 0.9893
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.0005,
+          "neutral": 0.0015,
+          "contradiction": 0.998
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "OTRA_OBRA",
+          "severity": "critico",
+          "message": "El DOI citado corresponde a otra obra en Crossref.",
+          "field": "doi",
+          "given": "10.18004/rspp.2023.agost.06",
+          "official": "Telemedicina aplicada a la epilepsia"
+        },
+        {
+          "code": "TITULO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El título no coincide con el registro de Crossref.",
+          "field": "titulo",
+          "given": "Internet de las cosas en la agricultura: Estado actual y perspectivas futuras",
+          "official": "Telemedicina aplicada a la epilepsia"
+        },
+        {
+          "code": "AUTORES_DISTINTOS",
+          "severity": "advertencia",
+          "message": "Uno o más autores citados no figuran en el registro de Crossref.",
+          "field": "autores",
+          "given": "Rodriguez; Huaman",
+          "official": "Abente; Galvan; Arbo"
+        },
+        {
+          "code": "ANIO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El año de publicación no coincide con el registro de Crossref.",
+          "field": "anio",
+          "given": "2025",
+          "official": "2023"
+        },
+        {
+          "code": "CONTENEDOR_DISTINTO",
+          "severity": "advertencia",
+          "message": "La revista, el libro o el congreso no coincide con el registro de Crossref.",
+          "field": "contenedor",
+          "given": "Revista peruana de computación y sistemas",
+          "official": "Revista de salud publica del Paraguay"
+        },
+        {
+          "code": "VOLUMEN_DISTINTO",
+          "severity": "advertencia",
+          "message": "El volumen no coincide con el registro de Crossref.",
+          "field": "volumen",
+          "given": "7",
+          "official": "13"
+        },
+        {
+          "code": "PAGINAS_DISTINTAS",
+          "severity": "advertencia",
+          "message": "Las páginas no coinciden con el registro de Crossref.",
+          "field": "paginas",
+          "given": "111–125",
+          "official": "29-33"
+        }
+      ],
+      "format_findings": [],
+      "corrected": null
+    },
+    {
+      "order": 6,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[6] L. Briones-Velez y K. Suasti-Alcivar, “Consumo de ancho de banda en internet de las cosas en las conexiones domésticas,” 593 Digital Publisher CEIT, vol. 9, no. 3, pp. 852–861, 2024.",
+      "segments": [
+        {
+          "text": "[6] ",
+          "field": null
+        },
+        {
+          "text": "L. Briones-Velez y K. Suasti-Alcivar",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Consumo de ancho de banda en internet de las cosas en las conexiones domésticas",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "593 Digital Publisher CEIT",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 9, no. 3, pp. 852–861, ",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": ".",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Consumo de ancho de banda en internet de las cosas en las conexiones domésticas",
+          "official": "Consumo de ancho de banda en internet de las cosas en las conexiones domésticas",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Briones-Velez; Suasti-Alcivar",
+          "official": "Briones-Velez; Suasti-Alcivar",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2024",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.982,
+          "neutral": 0.0113,
+          "contradiction": 0.0067
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9831,
+          "neutral": 0.0109,
+          "contradiction": 0.006
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9819,
+          "neutral": 0.0148,
+          "contradiction": 0.0033
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9861,
+          "neutral": 0.0118,
+          "contradiction": 0.0021
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [
+        {
+          "code": "IEEE_DOI_FALTANTE",
+          "severity": "advertencia",
+          "message": "La obra tiene un DOI registrado: en IEEE se incluye cuando se conoce.",
+          "field": "doi",
+          "given": "Sin DOI",
+          "official": "doi: 10.33386/593dp.2024.3.2395"
+        }
+      ],
+      "corrected": {
+        "text": "[6] L. Briones-Velez y K. Suasti-Alcivar, “Consumo de ancho de banda en internet de las cosas en las conexiones domésticas,” 593 Digital Publisher CEIT, vol. 9, no. 3, pp. 852–861, 2024, doi: 10.33386/593dp.2024.3.2395.",
+        "changed_fields": ["doi"],
+        "segments": [
+          {
+            "text": "[6] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "L. Briones-Velez y K. Suasti-Alcivar",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Consumo de ancho de banda en internet de las cosas en las conexiones domésticas",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "593 Digital Publisher CEIT",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "9",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "852–861",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2024",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.33386/593dp.2024.3.2395",
+            "field": "doi",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 7,
+      "page": 3,
+      "norm": "IEEE",
+      "text": "[7] G. Fernández López, “Implementación de Software de Código Abierto en la Internet de las Cosas,” Revista Boaciencia. Negocios e Tecnología, vol. 3, no. 1, pp. 64– 84, 2023, doi: 10.59801/tyn.v3i1.105.",
+      "segments": [
+        {
+          "text": "[7] ",
+          "field": null
+        },
+        {
+          "text": "G. Fernández López",
+          "field": "autores"
+        },
+        {
+          "text": ", “",
+          "field": null
+        },
+        {
+          "text": "Implementación de Software de Código Abierto en la Internet de las Cosas",
+          "field": "titulo"
+        },
+        {
+          "text": ",” ",
+          "field": null
+        },
+        {
+          "text": "Revista Boaciencia. Negocios e Tecnología",
+          "field": "contenedor"
+        },
+        {
+          "text": ", vol. 3, no. 1, pp. 64– 84, ",
+          "field": null
+        },
+        {
+          "text": "2023",
+          "field": "anio"
+        },
+        {
+          "text": ", doi: 10.59801/tyn.v3i1.105.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Implementación de Software de Código Abierto en la Internet de las Cosas",
+          "official": "Implementación de Software de Código Abierto en la Internet de las Cosas",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "López",
+          "official": "López",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2023",
+          "official": "2023",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9615,
+          "neutral": 0.021,
+          "contradiction": 0.0175
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9857,
+          "neutral": 0.0101,
+          "contradiction": 0.0042
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9825,
+          "neutral": 0.0147,
+          "contradiction": 0.0028
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9847,
+          "neutral": 0.012,
+          "contradiction": 0.0032
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "[7] G. F. López, “Implementación de Software de Código Abierto en la Internet de las Cosas,” Revista Boaciencia. Negocios e Tecnología, vol. 3, no. 1, pp. 64–84, 2023, doi: 10.59801/tyn.v3i1.105.",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "[7] ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "G. F. López",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "“",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Implementación de Software de Código Abierto en la Internet de las Cosas",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ",” ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista Boaciencia. Negocios e Tecnología",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "vol. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "volumen",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "no. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "1",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "pp. ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "64–84",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2023",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "doi: ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "10.59801/tyn.v3i1.105",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ".",
+            "field": null,
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1008 @@
+{
+  "analysis_id": "4de4c14c-896d-5400-9af3-c4e34e4d0ae3",
+  "document_id": "a07848e7-3420-5295-bce6-15f5351fd534",
+  "file_name": "Avance_equipo_A.pdf",
+  "created_at": "2026-12-04T16:30:00Z",
+  "finished_at": "2026-12-04T16:30:05.244000Z",
+  "duration_ms": 5244,
+  "norm": "APA",
+  "engine": "anystyle",
+  "total_references": 5,
+  "index": 80.0,
+  "index_level": "medio",
+  "counts": {
+    "verificada": 4,
+    "discrepancia": 1,
+    "contradiccion": 0,
+    "sin_respaldo": 0,
+    "no_verificable": 0,
+    "error_consulta": 0
+  },
+  "most_different_fields": [
+    {
+      "field": "titulo",
+      "references": 1
+    }
+  ],
+  "references": [
+    {
+      "order": 1,
+      "page": 3,
+      "norm": "APA",
+      "text": "Briones-Velez, L. y Suasti-Alcivar, K. (2024). Consumo de ancho de banda en internet de las cosas en las conexiones domésticas. 593 Digital Publisher CEIT, 9(3), 852–861. https://doi.org/10.33386/593dp.2024.3.2395",
+      "segments": [
+        {
+          "text": "Briones-Velez, L. y Suasti-Alcivar, K.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Consumo de ancho de banda en internet de las cosas en las conexiones domésticas",
+          "field": "titulo"
+        },
+        {
+          "text": ". 593 Digital Publisher CEIT, 9(3), 852–861. https://doi.org/10.33386/593dp.2024.3.2395",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Consumo de ancho de banda en internet de las cosas en las conexiones domésticas",
+          "official": "Consumo de ancho de banda en internet de las cosas en las conexiones domésticas",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Briones-Velez; Suasti-Alcivar",
+          "official": "Briones-Velez; Suasti-Alcivar",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2024",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9826,
+          "neutral": 0.0108,
+          "contradiction": 0.0067
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9837,
+          "neutral": 0.0106,
+          "contradiction": 0.0057
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9831,
+          "neutral": 0.0135,
+          "contradiction": 0.0034
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Briones-Velez, L. y Suasti-Alcivar, K. (2024). Consumo de ancho de banda en internet de las cosas en las conexiones domésticas. 593 Digital Publisher CEIT, 9(3), 852–861. https://doi.org/10.33386/593dp.2024.3.2395",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Briones-Velez, L. y Suasti-Alcivar, K.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2024",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Consumo de ancho de banda en internet de las cosas en las conexiones domésticas",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "593 Digital Publisher CEIT",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "9",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "852–861",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.33386/593dp.2024.3.2395",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 2,
+      "page": 3,
+      "norm": "APA",
+      "text": "Gonzalez Cárdenas, L. F. (2024). Violación al Derecho Humano de la Protección de Datos Personales por la Vulnerabilidad de la Ciberseguridad en las Instituciones Públicas del Estado Mexicano. Ciencia Latina Revista Científica Multidisciplinar, 8(3), 892–907. https://doi.org/10.37811/cl_rcm.v8i3.11294",
+      "segments": [
+        {
+          "text": "Gonzalez Cárdenas, L. F.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Violación al Derecho Humano de la Protección de Datos Personales por la Vulnerabilidad de la Ciberseguridad en las Instituciones Públicas del Estado Mexicano",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Ciencia Latina Revista Científica Multidisciplinar",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 8(3), 892–907. https://doi.org/10.37811/cl_rcm.v8i3.11294",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Violación al Derecho Humano de la Protección de Datos Personales por la Vulnerabilidad de la Ciberseguridad en las Instituciones Públicas del Estado Mexicano",
+          "official": "Violación al Derecho Humano de la Protección de Datos Personales por la Vulnerabilidad de la Ciberseguridad en las Instituciones Públicas del Estado Mexicano",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Gonzalez Cárdenas",
+          "official": "Gonzalez Cárdenas",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2024",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9418,
+          "neutral": 0.0264,
+          "contradiction": 0.0318
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9903,
+          "neutral": 0.0069,
+          "contradiction": 0.0027
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9809,
+          "neutral": 0.0159,
+          "contradiction": 0.0032
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9826,
+          "neutral": 0.0136,
+          "contradiction": 0.0038
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Gonzalez Cárdenas, L. F. (2024). Violación al Derecho Humano de la Protección de Datos Personales por la Vulnerabilidad de la Ciberseguridad en las Instituciones Públicas del Estado Mexicano. Ciencia Latina Revista Científica Multidisciplinar, 8(3), 892–907. https://doi.org/10.37811/cl_rcm.v8i3.11294",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Gonzalez Cárdenas, L. F.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2024",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Violación al Derecho Humano de la Protección de Datos Personales por la Vulnerabilidad de la Ciberseguridad en las Instituciones Públicas del Estado Mexicano",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Ciencia Latina Revista Científica Multidisciplinar",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "8",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "3",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "892–907",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.37811/cl_rcm.v8i3.11294",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 3,
+      "page": 3,
+      "norm": "APA",
+      "text": "Núñez Robinson, R. (2025). El fenómeno de la interconectividad y la ciberseguridad. Análisis Jurídico - Político, 7(13), 15–43. https://doi.org/10.22490/26655489.8268",
+      "segments": [
+        {
+          "text": "Núñez Robinson, R.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2025",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "El fenómeno de la interconectividad y la ciberseguridad",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Análisis Jurídico - Político",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 7(13), 15–43. https://doi.org/10.22490/26655489.8268",
+          "field": null
+        }
+      ],
+      "verdict": "discrepancia",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "El fenómeno de la interconectividad y la ciberseguridad",
+          "official": "El fenómeno de la interconectividad y la ciberseguridad: una introducción al objetodel derecho de la ciberseguridad",
+          "matches": false,
+          "similarity": 0.651
+        },
+        {
+          "field": "autores",
+          "given": "Núñez Robinson",
+          "official": "Núñez Robinson",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2025",
+          "official": "2025",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9393,
+          "neutral": 0.0241,
+          "contradiction": 0.0367
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9894,
+          "neutral": 0.0085,
+          "contradiction": 0.002
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9851,
+          "neutral": 0.0118,
+          "contradiction": 0.0032
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9844,
+          "neutral": 0.0106,
+          "contradiction": 0.005
+        }
+      ],
+      "veracity_findings": [
+        {
+          "code": "TITULO_DISTINTO",
+          "severity": "advertencia",
+          "message": "El título no coincide con el registro de Crossref.",
+          "field": "titulo",
+          "given": "El fenómeno de la interconectividad y la ciberseguridad",
+          "official": "El fenómeno de la interconectividad y la ciberseguridad: una introducción al objetodel derecho de la ciberseguridad"
+        }
+      ],
+      "format_findings": [],
+      "corrected": {
+        "text": "Núñez Robinson, R. (2025). El fenómeno de la interconectividad y la ciberseguridad: una introducción al objetodel derecho de la ciberseguridad. Análisis Jurídico - Político, 7(13), 15–43. https://doi.org/10.22490/26655489.8268",
+        "changed_fields": ["titulo"],
+        "segments": [
+          {
+            "text": "Núñez Robinson, R.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2025",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "El fenómeno de la interconectividad y la ciberseguridad: una introducción al objetodel derecho de la ciberseguridad",
+            "field": "titulo",
+            "italic": false,
+            "changed": true
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Análisis Jurídico - Político",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "7",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "13",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "15–43",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.22490/26655489.8268",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 4,
+      "page": 3,
+      "norm": "APA",
+      "text": "Valentin Huiza, H. (2024). Postura de Ciberseguridad en Instituciones Educativas Digitales: Una Evaluación Usando el CyberSecurity Rubric basado en el NIST CSF 2.0. Revista de investigación de Sistemas e Informática, 17(2), 205–219. https://doi.org/10.15381/risi.v17i2.29671",
+      "segments": [
+        {
+          "text": "Valentin Huiza, H.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2024",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Postura de Ciberseguridad en Instituciones Educativas Digitales: Una Evaluación Usando el CyberSecurity Rubric basado en el NIST CSF 2.0",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "Revista de investigación de Sistemas e Informática",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 17(2), 205–219. https://doi.org/10.15381/risi.v17i2.29671",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "doi_directo",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Postura de Ciberseguridad en Instituciones Educativas Digitales: Una Evaluación Usando el CyberSecurity Rubric basado en el NIST CSF 2.0",
+          "official": "Postura de Ciberseguridad en Instituciones Educativas Digitales: Una Evaluación Usando el CyberSecurity Rubric basado en el NIST CSF 2.0",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Valentin Huiza",
+          "official": "Valentin Huiza",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2024",
+          "official": "2024",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9851,
+          "neutral": 0.0096,
+          "contradiction": 0.0053
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9906,
+          "neutral": 0.0073,
+          "contradiction": 0.0021
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9817,
+          "neutral": 0.0157,
+          "contradiction": 0.0026
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9838,
+          "neutral": 0.0113,
+          "contradiction": 0.005
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [],
+      "corrected": {
+        "text": "Valentin Huiza, H. (2024). Postura de Ciberseguridad en Instituciones Educativas Digitales: Una Evaluación Usando el CyberSecurity Rubric basado en el NIST CSF 2.0. Revista de investigación de Sistemas e Informática, 17(2), 205–219. https://doi.org/10.15381/risi.v17i2.29671",
+        "changed_fields": [],
+        "segments": [
+          {
+            "text": "Valentin Huiza, H.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2024",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Postura de Ciberseguridad en Instituciones Educativas Digitales: Una Evaluación Usando el CyberSecurity Rubric basado en el NIST CSF 2.0",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Revista de investigación de Sistemas e Informática",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "17",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "205–219",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.15381/risi.v17i2.29671",
+            "field": "doi",
+            "italic": false,
+            "changed": false
+          }
+        ]
+      }
+    },
+    {
+      "order": 5,
+      "page": 3,
+      "norm": "APA",
+      "text": "Vallejo Ballesteros, H. F., Guevara Iñiguez, E. y Medina Velasco, S. R. (2018). Minería de Datos. RECIMUNDO, 2(Esp), 339–349.",
+      "segments": [
+        {
+          "text": "Vallejo Ballesteros, H. F., Guevara Iñiguez, E. y Medina Velasco, S. R.",
+          "field": "autores"
+        },
+        {
+          "text": " (",
+          "field": null
+        },
+        {
+          "text": "2018",
+          "field": "anio"
+        },
+        {
+          "text": "). ",
+          "field": null
+        },
+        {
+          "text": "Minería de Datos",
+          "field": "titulo"
+        },
+        {
+          "text": ". ",
+          "field": null
+        },
+        {
+          "text": "RECIMUNDO",
+          "field": "contenedor"
+        },
+        {
+          "text": ", 2(Esp), 339–349.",
+          "field": null
+        }
+      ],
+      "verdict": "verificada",
+      "strategy": "busqueda_bibliografica",
+      "comparisons": [
+        {
+          "field": "titulo",
+          "given": "Minería de Datos",
+          "official": "Minería de Datos",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "autores",
+          "given": "Vallejo Ballesteros; Guevara Iñiguez; Medina Velasco",
+          "official": "Vallejo Ballesteros; Guevara Iñiguez; Medina Velasco",
+          "matches": true,
+          "similarity": 1.0
+        },
+        {
+          "field": "anio",
+          "given": "2018",
+          "official": "2018",
+          "matches": true,
+          "similarity": null
+        }
+      ],
+      "nli": [
+        {
+          "field": "titulo",
+          "entailment": 0.9839,
+          "neutral": 0.0096,
+          "contradiction": 0.0065
+        },
+        {
+          "field": "autores",
+          "entailment": 0.9851,
+          "neutral": 0.0095,
+          "contradiction": 0.0054
+        },
+        {
+          "field": "anio",
+          "entailment": 0.9736,
+          "neutral": 0.0191,
+          "contradiction": 0.0073
+        },
+        {
+          "field": "contenedor",
+          "entailment": 0.9846,
+          "neutral": 0.0102,
+          "contradiction": 0.0052
+        }
+      ],
+      "veracity_findings": [],
+      "format_findings": [
+        {
+          "code": "APA_DOI_FALTANTE",
+          "severity": "advertencia",
+          "message": "La obra tiene un DOI registrado y la referencia no lo incluye.",
+          "field": "doi",
+          "given": "Sin DOI",
+          "official": "https://doi.org/10.26820/recimundo/2.esp.2018.339-349"
+        }
+      ],
+      "corrected": {
+        "text": "Vallejo Ballesteros, H. F., Guevara Iñiguez, E. y Medina Velasco, S. R. (2018). Minería de Datos. RECIMUNDO, 2(Esp), 339–349. https://doi.org/10.26820/recimundo/2.esp.2018.339-349",
+        "changed_fields": ["doi"],
+        "segments": [
+          {
+            "text": "Vallejo Ballesteros, H. F., Guevara Iñiguez, E. y Medina Velasco, S. R.",
+            "field": "autores",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": " (",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "2018",
+            "field": "anio",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "). ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Minería de Datos",
+            "field": "titulo",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "RECIMUNDO",
+            "field": "contenedor",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "2",
+            "field": "volumen",
+            "italic": true,
+            "changed": false
+          },
+          {
+            "text": "(",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "Esp",
+            "field": "numero",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ")",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ", ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "339–349",
+            "field": "paginas",
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": ". ",
+            "field": null,
+            "italic": false,
+            "changed": false
+          },
+          {
+            "text": "https://doi.org/10.26820/recimundo/2.esp.2018.339-349",
+            "field": "doi",
+            "italic": false,
+            "changed": true
+          }
+        ]
+      }
+    }
+  ]
+}

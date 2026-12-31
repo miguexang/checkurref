@@ -6,12 +6,16 @@ import { AccessCard } from "./access-card";
 import { GoogleSignInButton } from "./google-sign-in-button";
 import { SignOutButton } from "./user-badge";
 import { cardStyles } from "@/shared/components/ui/card-styles";
+import { isDemo } from "@/shared/demo/mode";
+import { DemoAccessCard } from "./demo-access-card";
 
 /**
  * Tarjeta de acceso de la página pública. Si ya hay sesión, muestra la cuenta
  * y un enlace al inicio en lugar del botón de Google.
  */
 export async function LandingAccessCard() {
+  if (isDemo()) return <DemoAccessCard />;
+
   const profile = await getCurrentProfile();
   if (!profile) return <AccessCard />;
 
@@ -41,6 +45,14 @@ export async function LandingAccessCard() {
  * directamente el acceso con Google, sin pasar por la tarjeta.
  */
 export async function ReviewWorkAction({ children }: { children: string }) {
+  if (isDemo()) {
+    return (
+      <Link href={homePathForRole("estudiante")} className={buttonStyles()}>
+        {children}
+      </Link>
+    );
+  }
+
   const profile = await getCurrentProfile();
   if (!profile) return <ReviewWorkActionFallback>{children}</ReviewWorkActionFallback>;
 
